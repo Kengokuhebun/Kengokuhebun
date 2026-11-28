@@ -20,3 +20,7 @@ Campaign Glowling_R3_BFCM_Statics_ABO (ids in ads/bfcm-statics/build-ids.json). 
 Ads (copy, headline, description locked to the winner): BF_img1_sticky-banner (4:5), BF_img2_black-neon (4:5, designed graphic, hypothesis), BF_vid3_V1remake (V1 swipe remake with offer + Ends Cyber Monday pills from 1.5s).
 
 LAUNCHED 2026-11-27 ~20:00 UTC: BFCM statics ad set budget raised to £40/day, campaign + ad set + 3 ads set ACTIVE. Total exposure now ~£130/day (CBO £90 + ABO £40). Pre-flight verified: page, link, SHOP_NOW, UTMs, locked copy, pixel purchase optimisation, end 2026-12-01 05:00 UTC.
+
+## 2026-11-28 read and step 2
+Cumulative Meta-reported: V1 £187.62 / 5 purchases / ROAS 1.46; L1 £37.70 / 2 / 3.12; BF_img2_black-neon £20.67 / 3 / 8.16; RS_01 £114.58 / 2 / 0.72; BF_vid3 £14.20 / 0; BF_img1 £5.37 / 0; L2-L4 unreadable. All purchases click-attributed. CBO last ~2.5 days ROAS ~1.8, cumulative ~1.0. ATC inflated by free-item cart lines; judge on IC and purchases. Shopify order count not cross-checked (connector points at a different store).
+Applied: CBO £90 -> £110; BFCM ABO ad set £40 -> £50; RS_01 and BF_vid3 PAUSED. Total exposure ~£160/day. Stop rule unchanged (blended ROAS under ~1.1 after ~£150).
