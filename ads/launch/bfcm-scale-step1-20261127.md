@@ -27,3 +27,5 @@ Applied: CBO £90 -> £110; BFCM ABO ad set £40 -> £50; RS_01 and BF_vid3 PAUS
 
 ## Urgency test (2026-11-28)
 New ad set Glowling_R3_BFCM_Urgency3 (120252887623420104) in the BFCM ABO campaign, £12/day (about £4 per ad), US/CA/AU, ends 2026-12-01 05:00 UTC. Ads (locked copy, img2 DNA, one change each): BF_urgA_red-pill (red "Ends Cyber Monday" pill), BF_urgB_red-pill-website (red pill + "Only on our website"), BF_urgC_warehouse (warehouse scene + same pill text). No "selling out fast" claim: not brand-truth. Exposure now ~£172/day.
+
+2026-11-28: urgency ad set Glowling_R3_BFCM_Urgency3 budget £12 -> £30/day. Exposure now ~£190/day (CBO £110 + statics £50 + urgency £30).
