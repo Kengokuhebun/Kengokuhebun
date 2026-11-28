@@ -20,3 +20,10 @@ V1 £206.94 / 5 / ROAS 1.33. L1 £49.07 / 2 / 2.40 (Shopify 23 sessions, 3 order
 ## Flags
 - Canada: 7 sessions reached checkout, 1 completed. Check CA checkout (shipping, tax, payment methods) before spending more there. [UNVERIFIED cause]
 - NZ is in the R2 CBO targeting; ROAS 2.17 is below the unconfirmed NZ breakeven.
+
+## Canada diagnosis (2026-11-28 evening)
+Order #1016 (CA, NL, 21:12Z): CAD 206.93 (£110.90), 6 boards (4 paid + 2 free), 3 marker packs, free "Standard" shipping, tax 0. Prices, bundle maths and shipping correct; first visit L1_proof-stack.
+Config checked via Admin API: CA delivery zone has free shipping (5-10 days); CA market ACTIVE in CAD; wallets Shop Pay, Apple Pay, Google Pay; no CA-specific faults found.
+Live test (Playwright, ?country=CA, no payment): PDP shows CAD, cart 3 boards = $89.98 CAD (2 paid, 1 free), checkout loads in CAD with all provinces, express checkout (Shop Pay, PayPal, Google Pay), card, Shop Pay, PayPal. Shipping rates appear after address entry. No fault found. (The test fired one InitiateCheckout from a non-customer session.)
+Abandoned checkouts with contact details: only 2 CA records ever (16 Nov test, 24 Nov £89.98 CAD). So most CA checkout visits left before entering an email, which points to low-intent traffic or first-screen drop, not a payment or shipping-rate error. [INFERRED]
+Result: nothing to fix. CA = 1 order (10 units) on ~£86 spend, ROAS ~1.3 on n=1. Rule: if CA reaches ~£100 spend with no second order, exclude CA from the CBO.
