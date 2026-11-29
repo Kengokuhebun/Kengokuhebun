@@ -34,3 +34,5 @@ New ad set Glowling_R3_BFCM_Urgency3 (120252887623420104) in the BFCM ABO campai
 
 ## L1 snipe set (built PAUSED, 2026-11-29)
 Ad set Glowling_R3_L1Snipe4 (120252898896800104), £40/day, US/CA/AU, ends 2026-12-01 05:00 UTC. Ads: L1_control_snipe (live L1 creative), S1_L1-on-redpill-image (image variable), S2_L1-number-hook (opening line variable; paragraph 3 de-duplicated), S3_L1-short (360 words, length variable). Copy by Sonnet 4.6 in ads/longform-snipe/copy-s2-s3.md. Plan and kill rules: ads/teardown/winners-snipe-20261129.md.
+
+LAUNCHED 2026-11-29: Glowling_R3_L1Snipe4 and its 4 ads set ACTIVE at £40/day (added on top, nothing cut). Exposure ~£250/day (CBO £110 + statics £70 + urgency £30 + snipe £40). Read rule: pause any variant at £30 with no initiated checkout; winner needs 3+ purchases and CPA below control. L1 story provenance still unconfirmed.
