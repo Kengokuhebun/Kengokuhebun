@@ -38,3 +38,5 @@ Ad set Glowling_R3_L1Snipe4 (120252898896800104), £40/day, US/CA/AU, ends 2026-
 LAUNCHED 2026-11-29: Glowling_R3_L1Snipe4 and its 4 ads set ACTIVE at £40/day (added on top, nothing cut). Exposure ~£250/day (CBO £110 + statics £70 + urgency £30 + snipe £40). Read rule: pause any variant at £30 with no initiated checkout; winner needs 3+ purchases and CPA below control. L1 story provenance still unconfirmed.
 
 2026-11-29 reallocation (net zero): V1_selfie-sticky PAUSED (ROAS 1.21, below breakeven); BFCM statics ad set £70 -> £40 (img2 £63 today, 0 checkouts); urgency ad set £30 -> £60 (urgA 3 purchases / £33, urgB 1 / £8; small n). CBO left at £110. Exposure ~£250/day.
+
+2026-11-30 scale step: CBO £110 -> £140 (L1 held ROAS 2.40 at £122 on 29 Nov; 2-day account ROAS ~2.16 on Shopify net sales); BFCM statics ad set £40 -> £20 (img2 cooling). Urgency £60 and snipe £40 unchanged. Exposure ~£260/day. Reminder: every asset saying "Ends Cyber Monday" must be replaced or paused on 1 Dec.
