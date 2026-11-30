@@ -58,3 +58,11 @@ Files to paste (Custom Liquid sections):
 Tested in a mock store (no script errors, no stale wording, no "included markers"); clone add-to-cart posts the clone variant.
 NOT used: PDP-C, PDP-D (no demand support).
 Free tracing book logic is unchanged (one per order); the paid book is a separate cart upsell.
+
+---
+## LIVE TEST 2026-11-30 (late), US/CA/AU/GB/NZ
+Template `offer-e` assigned to the clone product (templateSuffix set via API). Tested live on tryglowling.store, carts only, no payments:
+- B (`?view=offer-b`): 3 named tiers, correct prices in all 5 regions, markers sold separately, both upsells, adds the original board; 6 boards pay 4 (4 paid + 2 free) + 1 free book.
+- E (`/products/glowling-led-drawing-board-1`, with or without `?view=offer-e`): clone variant 56135515930951 added; prices US 39.99/79.98, CA 49.99/99.98, AU 54.99/109.98, GB 34.99/69.98, NZ 62.99/125.98; both upsells; no stale wording.
+- Checkout: 6 boards + free book + extra book loads in every region with the exact expected total for B and E (US 145.95 / 165.95, CA 187.95 / 207.95, AU 208.95 / 228.95, GB 124.95 / 144.95, NZ 229.95 / 261.95).
+- Default page (A): NOT yet pasted by the user; still has the old Black Friday / Cyber Monday wording and no book upsell.
