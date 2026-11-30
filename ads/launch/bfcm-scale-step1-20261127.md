@@ -50,3 +50,5 @@ LAUNCHED 2026-11-29: Glowling_R3_L1Snipe4 and its 4 ads set ACTIVE at £40/day (
 2026-11-30 bridge ON: L1_Dec, BF_evgE1, BF_evgE2 set ACTIVE; urgency ad set end_time extended to 2026-12-06 23:00 UTC and budget cut £60 -> £30; old urgA/B/C PAUSED. Old L1 still active (pause once L1_Dec has purchases or ~24h). Statics and snipe ad sets still end 2026-12-01 05:00 UTC. CBO £220.
 
 2026-11-30 S1_Dec drafted PAUSED: ad set Glowling_R3_NeonL1Dec (£50/day, to 2026-12-06 23:00 UTC, US/CA/AU) with one ad, L1_Dec body on the black-neon "Free shipping" image. Rationale: black-neon family = 16 purchases / £306 / ROAS ~3.1; stack with L1 body untested without a deadline pill.
+
+2026-11-30 S1_Dec ON: Glowling_R3_NeonL1Dec and S1_Dec ACTIVE at £50/day to 2026-12-06 23:00 UTC. Read at ~£25; pause if no initiated checkout by £30. Exposure ~£300/day with CBO £220, urgency £30, neon £50.
