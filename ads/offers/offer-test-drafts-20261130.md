@@ -24,3 +24,6 @@ Read on revenue per session and profit per session. About 200 sessions an arm (a
 - Supplier quote for 7 to 10 boards and confirmation they can ship them in one parcel.
 - Shopify implementation of tiered free boards (second discount or a bundle app); theme changes on the live theme need a duplicate theme, then publish.
 - Per-market prices for O3 and O2 (UK, CA, AU) and NZ margin remain unconfirmed.
+
+## CORRECTION 2026-11-30
+The claim "orders already average about 4 boards" was wrong (it came from Shopify's quantity_ordered, which includes the free book and marker packs). Real data: 75% of orders are exactly 3 boards, 19% are 1, max is 6 (once), average about 2.7. O2 (10-for-6) and O4 (free marker set with 6+) are not supported by demand and are dropped. Remaining candidates: O1 named ladder, O3 price up.

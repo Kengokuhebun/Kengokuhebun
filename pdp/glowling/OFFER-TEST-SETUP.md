@@ -32,3 +32,9 @@ Verify each in a real cart before sending ads: 10 boards should show 4 free (pay
 
 ## Cost and margin (US, from supplier sheet; 10-board cost extrapolated and UNVERIFIED)
 6-pack free marker set: about 57.9% margin, breakeven ROAS about 1.73. 10-pack (10 for the price of 6): about 59.8%, about 1.67.
+
+---
+## CORRECTION 2026-11-30 (supersedes the C and D arms above)
+Order data (48 orders, #1001-#1048): boards per order: 3 boards 36 (75%), 1 board 9 (19%), 2 boards 1, 4 boards 1, 6 boards 1. Max 6 boards in one order; average about 2.7 boards. Marker pack on 27 of 48 orders (56%).
+The earlier statements "orders average about 4 boards" and "70 boards in 17 orders" were wrong: Shopify's quantity_ordered counts the free tracing book and marker packs as units. Arms C (10-pack) and D (free markers with 6-pack) had no demand support (1 of 48 orders reaches 6 boards) and should NOT be used. Files PDP-C and PDP-D are kept for reference only.
+Supported arms: A control, B ladder (aimed at the 19% single-board buyers), E price test (waits on MangoERP). Marker attach (56%) is a later AOV test that must not give the pack away.
