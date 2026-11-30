@@ -16,3 +16,19 @@ MangoERP fulfils from the order notification. Both pages sell the same product a
 
 ## Tested (mock store, USD/GBP/CAD/AUD)
 No script errors; no stale wording; B tiers price correctly (US: $34.99 / $69.98 strike $104.97 / $139.96 strike $209.94); selecting the 6-pack posts quantity 6 plus one tracing book to /cart/add.js. Real-store cart check (fresh sessions): 3 pay 2, 4 pay 3, 6 pay 4.
+
+---
+## Added 2026-11-30: arms C and D
+
+- `PDP-C-ladder-10pack-december.html`: B plus a 4th tier, Big Family 10-Pack, "Buy 6, Get 4 FREE" ($209.94 vs $349.90, tags: 3-pack MOST POPULAR, 10-pack BEST VALUE). Template name suggestion: `offer-c`. Needs a NEW Shopify automatic discount (below) and a supplier quote for 10 boards before ads point to it.
+- `PDP-D-ladder-free-markers-december.html`: B plus a free 8-colour marker set added automatically with the 6-pack. Template name suggestion: `offer-d`. Needs a NEW Shopify automatic discount (below).
+- Arm E (price test, e.g. $39.99) is NOT built: it needs a different price, which means a new variant or product, so it waits for MangoERP to confirm how new items are handled.
+
+## Discounts to create (Shopify admin > Discounts > Create discount > Automatic > Buy X get Y)
+C: "Buy 6, Get 4 FREE". Customer buys: minimum quantity 6, product Glowling LED Drawing Board. Customer gets: quantity 4, same product, 100% off. Uncheck all combinations (it must not stack with Buy 2, Get 1 FREE; Shopify should apply whichever is better for the customer, to be verified).
+D: "Free marker set with 6 boards". Customer buys: minimum quantity 6, product Glowling LED Drawing Board. Customer gets: quantity 1, product Neon Marker Pen Pack, 100% off. This must combine with the existing "Buy 2, Get 1 FREE" (allow product discounts to combine on BOTH).
+
+Verify each in a real cart before sending ads: 10 boards should show 4 free (pay 6); 6 boards with the marker set should show 4 paid + 2 free boards + marker pack free.
+
+## Cost and margin (US, from supplier sheet; 10-board cost extrapolated and UNVERIFIED)
+6-pack free marker set: about 57.9% margin, breakeven ROAS about 1.73. 10-pack (10 for the price of 6): about 59.8%, about 1.67.
