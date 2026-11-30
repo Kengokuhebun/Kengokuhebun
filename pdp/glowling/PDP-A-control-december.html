@@ -158,9 +158,9 @@
   <div class="gw-quote"><img class="gw-av" src="https://randomuser.me/api/portraits/thumb/women/65.jpg" alt="Jess M." loading="lazy" width="46" height="46"><div><span class="gw-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><q>I can finally get through a shower without the TV on. My 4-year-old drags the board to the bathroom doorway and draws me rockets until I&rsquo;m done. It doesn&rsquo;t fix every afternoon, but it&rsquo;s the first thing I reach for now instead of the iPad.</q><small><b>Jess M.</b> &middot; Ohio, USA</small></div></div>
 
   <div class="gw-acc">
-   <details open><summary>Description</summary><div class="c"><p><b>Glow time, not screen time.</b></p><p>Glowling is a clear acrylic board on a lit stand. Your child draws with neon markers and the lines glow against the panel. There&rsquo;s no app, no internet and nothing to watch. It only does something when they pick up a marker.</p></div></details>
+   <details open><summary>Description</summary><div class="c"><p><b>Glow time, not screen time.</b></p><p>Glowling is a clear acrylic board on a lit stand. Your child draws with neon markers (sold separately) and the lines glow against the panel. There&rsquo;s no app, no internet and nothing to watch. It only does something when they pick up a marker.</p></div></details>
    <details><summary>How to use</summary><div class="c"><p>1. Plug the USB cable into any phone charger or power bank.</p><p>2. Switch on and draw with the neon markers.</p><p>3. Wipe with a soft damp cloth and start again.</p></div></details>
-   <details><summary>What&rsquo;s in the box</summary><div class="c"><p>1 &times; LED drawing board, 8 &times; neon erasable markers, 1 &times; stand, 1 &times; USB cable, gift-ready packaging. Plus a FREE Glow Tracing Book with every order.</p></div></details>
+   <details><summary>What&rsquo;s in the box</summary><div class="c"><p>1 &times; LED drawing board, 1 &times; stand, 1 &times; USB cable, gift-ready packaging. Plus a FREE Glow Tracing Book with every order. Neon markers are sold separately.</p></div></details>
    <details><summary>Shipping &amp; returns</summary><div class="c"><p>We ship to the US, Canada, the UK and Australia with tracking. Delivery times for your country are shown at checkout.</p><p>Covered by our 30-day money-back guarantee.</p></div></details>
   </div>
  </div>
@@ -199,7 +199,7 @@
 
 <section class="gw-s"><div class="gw-cream"><h2 class="gw-h2">What&rsquo;s in the box</h2>
  <img class="gw-im gw-nar" data-s="Product_contents_flat_lay_arrang__2d201ecf.jpg" alt="Everything in the Glowling box" width="1024" height="1024">
- <ul class="gw-box"><li>1 &times; LED drawing board</li><li>8 &times; neon erasable markers</li><li>1 &times; stand</li><li>1 &times; USB cable</li><li>Gift-ready packaging</li><li><b>FREE Glow Tracing Book</b> with every order</li></ul>
+ <ul class="gw-box"><li>1 &times; LED drawing board</li><li>1 &times; stand</li><li>1 &times; USB cable</li><li>Gift-ready packaging</li><li><b>FREE Glow Tracing Book</b> with every order</li><li>Neon markers sold separately</li></ul>
 </div></section>
 
 <section class="gw-s"><h2 class="gw-h2">From dinner time to bedtime</h2>
@@ -223,7 +223,7 @@
 <section class="gw-s"><h2 class="gw-h2">Questions parents ask</h2><div class="gw-faq">
  <details><summary>What age is it for?</summary><p>Recommended for ages 3+. Younger children should be supervised with the markers.</p></details>
  <details><summary>Isn&rsquo;t a glowing board just another screen?</summary><p>No. There&rsquo;s no app, no internet and nothing to watch. The light only makes your child&rsquo;s own drawing glow, and it does nothing until they pick up a marker.</p></details>
- <details><summary>Will the board scratch or smear?</summary><p>Use only the included markers and wipe with a soft damp cloth, not paper towel or anything abrasive. Let it dry before the next drawing and it stays clear.</p></details>
+ <details><summary>Will the board scratch or smear?</summary><p>Use only neon erasable markers (sold separately) and wipe with a soft damp cloth, not paper towel or anything abrasive. Let it dry before the next drawing and it stays clear.</p></details>
  <details><summary>Do the markers wipe off easily?</summary><p>Yes. A soft damp cloth clears the board. Keep the caps on between drawings so the markers don&rsquo;t dry out.</p></details>
  <details><summary>How is it powered?</summary><p>By the USB cable, from a phone charger, laptop or power bank. No batteries needed.</p></details>
  <details><summary>Can it be used as a night light?</summary><p>Yes. Many families leave a drawing up and use the glow for the bedtime wind-down.</p></details>
@@ -306,7 +306,7 @@ function render(c){if(c.currency&&c.currency!==CUR){CUR=c.currency;paint()}
   var note=gift?'Free gift with your order':((it.line_level_discount_allocations||[]).map(function(d){return d.discount_application&&d.discount_application.title}).filter(Boolean).join(', ')||it.variant_title||'');
   h+='<div class="gw-li"><img src="'+img(it.image||it.featured_image)+'" alt=""><div class="m"><div class="n"><span>'+it.product_title+'</span>'+price+'</div><small>'+note+'</small>'+
   (gift?'':'<div class="gw-q"><button type="button" data-l="'+(k+1)+'" data-q="'+(it.quantity-1)+'" aria-label="Decrease">'+(it.quantity>1?'&minus;':ICN.trash)+'</button><span>'+it.quantity+'</span><button type="button" data-l="'+(k+1)+'" data-q="'+(it.quantity+1)+'" aria-label="Increase">+</button></div>')+'</div></div>'});
- if(pens&&pens.ok&&!hasPens)h+='<div class="gw-up"><h6>Add extra neon markers?</h6><div class="r"><img src="'+img(pens.img)+'" alt=""><span class="x">'+pens.t+'</span><span>'+M(pens.p)+'</span><button type="button" id="gw-pn">Add</button></div></div>';
+ if(pens&&pens.ok&&!hasPens)h+='<div class="gw-up"><h6>Add neon markers (sold separately)?</h6><div class="r"><img src="'+img(pens.img)+'" alt=""><span class="x">'+pens.t+'</span><span>'+M(pens.p)+'</span><button type="button" id="gw-pn">Add</button></div></div>';
  $('gw-db').innerHTML=h;
  $('gw-db').querySelectorAll('.gw-q button').forEach(function(b){b.onclick=function(){post('cart/change.js',{line:+b.dataset.l,quantity:+b.dataset.q}).then(gift_)}});
  if($('gw-pn'))$('gw-pn').onclick=function(){this.disabled=true;post('cart/add.js',{items:[{id:ID.pens,quantity:1}]})}}

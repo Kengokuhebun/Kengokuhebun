@@ -38,3 +38,8 @@ Verify each in a real cart before sending ads: 10 boards should show 4 free (pay
 Order data (48 orders, #1001-#1048): boards per order: 3 boards 36 (75%), 1 board 9 (19%), 2 boards 1, 4 boards 1, 6 boards 1. Max 6 boards in one order; average about 2.7 boards. Marker pack on 27 of 48 orders (56%).
 The earlier statements "orders average about 4 boards" and "70 boards in 17 orders" were wrong: Shopify's quantity_ordered counts the free tracing book and marker packs as units. Arms C (10-pack) and D (free markers with 6-pack) had no demand support (1 of 48 orders reaches 6 boards) and should NOT be used. Files PDP-C and PDP-D are kept for reference only.
 Supported arms: A control, B ladder (aimed at the 19% single-board buyers), E price test (waits on MangoERP). Marker attach (56%) is a later AOV test that must not give the pack away.
+
+---
+## UPDATE 2026-11-30 (evening): markers are NOT included
+PDP-A and PDP-B re-issued with marker wording fixed: What's in the box now lists board, stand, USB cable, gift-ready packaging, free tracing book, and "Neon markers sold separately"; the FAQ says "Use only neon erasable markers (sold separately)"; the Description says "draws with neon markers (sold separately)"; the cart upsell now reads "Add neon markers (sold separately)?". Still to confirm with the user: the exact box contents (board, stand, USB cable, anything else?).
+Ad copy still says "Eight fluorescent markers." in the product description sentence (L1, L1_Dec, S1_Dec, S2, S3). Proposed replacement sentence: "A clear acrylic panel on a white stand with a light inside, and a USB cable. The eight fluorescent markers are sold separately."
