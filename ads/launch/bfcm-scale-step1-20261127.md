@@ -42,3 +42,5 @@ LAUNCHED 2026-11-29: Glowling_R3_L1Snipe4 and its 4 ads set ACTIVE at £40/day (
 2026-11-30 scale step: CBO £110 -> £140 (L1 held ROAS 2.40 at £122 on 29 Nov; 2-day account ROAS ~2.16 on Shopify net sales); BFCM statics ad set £40 -> £20 (img2 cooling). Urgency £60 and snipe £40 unchanged. Exposure ~£260/day. Reminder: every asset saying "Ends Cyber Monday" must be replaced or paused on 1 Dec.
 
 2026-11-30 (Cyber Monday, early): CBO £140 -> £175 (L1 ROAS 3.37 at £137 on 29 Nov; 48h account ROAS ~2.5 on Shopify). Exposure ~£295/day. Statics, urgency and snipe ad sets auto-end 2026-12-01 05:00 UTC. L1 (in the CBO) has no end date and its body still says "From Black Friday through Cyber Monday". Open: December offer decision, replacement L1 and asset refresh.
+
+2026-11-30 (Cyber Monday, daytime): CBO £175 -> £220 now, not waiting for day-end, on user's call. Basis: L1 cumulative £290 / 17 purchases / ROAS 2.88 / CPA £17 (Superwinning by Origins definition); 48h Shopify ROAS ~2.4. Exposure ~£340/day until the BFCM ad sets end 2026-12-01 05:00 UTC. December offer migration and L1 replacement still to discuss.
