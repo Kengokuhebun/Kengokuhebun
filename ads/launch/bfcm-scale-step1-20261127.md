@@ -52,3 +52,5 @@ LAUNCHED 2026-11-29: Glowling_R3_L1Snipe4 and its 4 ads set ACTIVE at £40/day (
 2026-11-30 S1_Dec drafted PAUSED: ad set Glowling_R3_NeonL1Dec (£50/day, to 2026-12-06 23:00 UTC, US/CA/AU) with one ad, L1_Dec body on the black-neon "Free shipping" image. Rationale: black-neon family = 16 purchases / £306 / ROAS ~3.1; stack with L1 body untested without a deadline pill.
 
 2026-11-30 S1_Dec ON: Glowling_R3_NeonL1Dec and S1_Dec ACTIVE at £50/day to 2026-12-06 23:00 UTC. Read at ~£25; pause if no initiated checkout by £30. Exposure ~£300/day with CBO £220, urgency £30, neon £50.
+
+2026-11-30 OFFER TEST built PAUSED: campaign Glowling_R4_OfferTest_ABO (120252920008340104), three ABO ad sets at £40/day each (£120/day), US/CA/AU, ages 28-65, end 2026-12-10 06:00 UTC, same L1 copy (markers sold separately) and V1 sticky image. Arms: A control (default PDP), B ladder (?view=offer-b), E price (glowling-led-drawing-board-1, +14%; copy says $79.98 for three). Do NOT turn on A until the default PDP has been updated (still has old Cyber Monday wording). Read on revenue per session and profit per session; about £360 per arm over 9 days gives directional reads only.
