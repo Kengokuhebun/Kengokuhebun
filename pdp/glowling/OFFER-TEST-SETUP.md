@@ -43,3 +43,18 @@ Supported arms: A control, B ladder (aimed at the 19% single-board buyers), E pr
 ## UPDATE 2026-11-30 (evening): markers are NOT included
 PDP-A and PDP-B re-issued with marker wording fixed: What's in the box now lists board, stand, USB cable, gift-ready packaging, free tracing book, and "Neon markers sold separately"; the FAQ says "Use only neon erasable markers (sold separately)"; the Description says "draws with neon markers (sold separately)"; the cart upsell now reads "Add neon markers (sold separately)?". Still to confirm with the user: the exact box contents (board, stand, USB cable, anything else?).
 Ad copy still says "Eight fluorescent markers." in the product description sentence (L1, L1_Dec, S1_Dec, S2, S3). Proposed replacement sentence: "A clear acrylic panel on a white stand with a light inside, and a USB cable. The eight fluorescent markers are sold separately."
+
+---
+## BUILD 2026-11-30 (late): arm E price test and the extra tracing book (supersedes the earlier arm list)
+
+Created in Shopify (all hidden from search and collections, ACTIVE so carts work):
+- Clone board "Glowling LED Drawing Board" handle `glowling-led-drawing-board-1`, product 11639034741063, variant 56135515930951. Prices: UK 34.99, US 39.99, CA 49.99, AU 54.99, NZ 62.99 (about +14%). Own automatic discount "Buy 2, Get 1 FREE." (title must be unique), scoped to the clone only. Tested in real carts: US 3 boards $79.98, 6 boards $159.96; original product unchanged ($69.98 / $139.96).
+- "Extra Glow Tracing Book" handle `extra-glow-tracing-book`, product 11639042703687, variant 56135562985799. Prices: UK 4.99, US 5.99, CA 7.99, AU 8.99, NZ 9.99. COGS $3.30, about 37% margin at $5.99 before returns. Verified live in US/CA/AU/GB.
+
+Files to paste (Custom Liquid sections):
+- `PDP-A-control-december.html` (default product template): control, markers shown as sold separately, plus cart upsell "One tracing book for each child?" when 2+ boards are in the cart.
+- `PDP-B-ladder-december.html` (template `offer-b`, URL `?view=offer-b`): A plus the 1/3/6 ladder.
+- `PDP-E-price-december.html` (template `offer-e`): A pointed at the clone board. REQUIRED: after creating template `offer-e`, assign it to the clone product (Products > Glowling LED Drawing Board (the hidden copy) > Theme template > offer-e), otherwise its page would add the original board. E page URL: https://tryglowling.store/products/glowling-led-drawing-board-1
+Tested in a mock store (no script errors, no stale wording, no "included markers"); clone add-to-cart posts the clone variant.
+NOT used: PDP-C, PDP-D (no demand support).
+Free tracing book logic is unchanged (one per order); the paid book is a separate cart upsell.

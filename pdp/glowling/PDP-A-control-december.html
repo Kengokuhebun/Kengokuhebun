@@ -248,8 +248,8 @@
 (function(){
 /* ===== SETTINGS ===== */
 var P='https://cdn.shopify.com/s/files/1/1024/9479/8151/files/';
-var H={board:'glowling-led-drawing-board',gift:'glow-tracing-book',pens:'neon-marker-pen-pack'};
-var ID={board:55862345564487,gift:55862347301191,pens:55862347333959};          /* fallback variant IDs */
+var H={board:'glowling-led-drawing-board',gift:'glow-tracing-book',pens:'neon-marker-pen-pack',book2:'extra-glow-tracing-book'};
+var ID={board:55862345564487,gift:55862347301191,pens:55862347333959,book2:56135562985799};          /* fallback variant IDs */
 var PRICE={GBP:2999,USD:3499,CAD:4499,AUD:4999};                                  /* fallback, replaced by live prices */
 var FREE={GBP:4000,USD:5000,CAD:7000,AUD:7500};                                   /* free shipping threshold, in cents */
 var CUT={USD:'Dec 15',CAD:'Dec 12',GBP:'15 December',AUD:'18 December'};           /* last order date for holiday delivery */
@@ -258,7 +258,7 @@ var G=['Boy_drawing_on_glowing_board_161c9065.jpg','Promotional_graphic_for_draw
 /* ==================== */
 var $=function(i){return document.getElementById(i)};
 var S=window.Shopify||{},R=(S.routes&&S.routes.root)||'/';if(R.slice(-1)!=='/')R+='/';
-var CUR=(S.currency&&S.currency.active)||'GBP',RATE=+(S.currency&&S.currency.rate)||1,unit=PRICE[CUR]||Math.round(2999*RATE),qty=3,pens=null;
+var CUR=(S.currency&&S.currency.active)||'GBP',RATE=+(S.currency&&S.currency.rate)||1,unit=PRICE[CUR]||Math.round(2999*RATE),qty=3,pens=null,book2=null;
 function M(c){try{return new Intl.NumberFormat(LOC[CUR]||undefined,{style:'currency',currency:CUR}).format(c/100)}catch(e){return (c/100).toFixed(2)+' '+CUR}}
 var ICN={gift:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="gw-i" style="vertical-align:-3px"><path d="M20 12v10H4V12"/><rect x="2" y="7" width="20" height="5"/><path d="M12 22V7M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z"/></svg>',truck:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="gw-i" style="vertical-align:-3px"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>',cal:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="gw-i" style="vertical-align:-3px"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>',tada:'<svg viewBox="0 0 24 24" fill="currentColor" class="gw-i" style="vertical-align:-3px;color:#f5a623"><path d="M12 1l1.5 5.5L19 8l-5.5 1.5L12 15l-1.5-5.5L5 8l5.5-1.5z"/></svg>',trash:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="gw-i"><path d="M3 6h18M8 6V4a2 2 0 012-2h4a2 2 0 012 2v2M19 6l-1 14H6L5 6"/></svg>'};
 document.querySelectorAll('.gw img[data-s]').forEach(function(i){i.src=P+i.dataset.s+'?width=1200';i.loading='lazy'});
@@ -285,6 +285,7 @@ function pj(h){return fetch(R+'products/'+h+'.js',{headers:{Accept:'application/
 pj(H.board).then(function(p){var v=p.variants.filter(function(x){return x.available})[0]||p.variants[0];ID.board=v.id;unit=v.price;paint()}).catch(function(){});
 pj(H.gift).then(function(p){ID.gift=p.variants[0].id}).catch(function(){});
 pj(H.pens).then(function(p){var v=p.variants[0];ID.pens=v.id;pens={t:p.title,p:v.price,img:p.featured_image||'',ok:v.available}}).catch(function(){});
+pj(H.book2).then(function(p){var v=p.variants[0];ID.book2=v.id;book2={t:p.title,p:v.price,img:p.featured_image||'',ok:v.available}}).catch(function(){});
 paint();
 
 /* cart drawer */
@@ -300,16 +301,17 @@ function render(c){if(c.currency&&c.currency!==CUR){CUR=c.currency;paint()}
  $('gw-dt').textContent=n?'Your cart ('+n+')':'Your cart';$('gw-tot').textContent=M(t);$('gw-co').disabled=!n;
  if(f&&n){$('gw-fs').style.display='block';$('gw-fst').innerHTML=t>=f?ICN.tada+' You&rsquo;ve unlocked <b>FREE shipping</b>':'You&rsquo;re <b>'+M(f-t)+'</b> away from FREE shipping';$('gw-fsb').style.width=Math.min(100,t/f*100)+'%'}else $('gw-fs').style.display='none';
  if(!n){$('gw-db').innerHTML='<p class="gw-emp">Your cart is empty.</p><button class="gw-btn" type="button" id="gw-ea">Add Buy 2, Get 1 FREE</button>';$('gw-ea').onclick=function(){qty=3;add()};return}
- var h='',hasPens=false;
- c.items.forEach(function(it,k){var gift=it.variant_id===ID.gift||it.id===ID.gift;if(it.variant_id===ID.pens||it.id===ID.pens)hasPens=true;
+ var h='',hasPens=false,hasB2=false,nb=0;
+ c.items.forEach(function(it,k){var gift=it.variant_id===ID.gift||it.id===ID.gift;if(it.variant_id===ID.pens||it.id===ID.pens)hasPens=true;if(it.variant_id===ID.book2||it.id===ID.book2)hasB2=true;if(it.variant_id===ID.board)nb+=it.quantity;
   var price=gift||it.final_line_price===0?'<span class="f">FREE</span>':(it.original_line_price>it.final_line_price?'<span><s>'+M(it.original_line_price)+'</s>'+M(it.final_line_price)+'</span>':'<span>'+M(it.final_line_price)+'</span>');
   var note=gift?'Free gift with your order':((it.line_level_discount_allocations||[]).map(function(d){return d.discount_application&&d.discount_application.title}).filter(Boolean).join(', ')||it.variant_title||'');
   h+='<div class="gw-li"><img src="'+img(it.image||it.featured_image)+'" alt=""><div class="m"><div class="n"><span>'+it.product_title+'</span>'+price+'</div><small>'+note+'</small>'+
   (gift?'':'<div class="gw-q"><button type="button" data-l="'+(k+1)+'" data-q="'+(it.quantity-1)+'" aria-label="Decrease">'+(it.quantity>1?'&minus;':ICN.trash)+'</button><span>'+it.quantity+'</span><button type="button" data-l="'+(k+1)+'" data-q="'+(it.quantity+1)+'" aria-label="Increase">+</button></div>')+'</div></div>'});
  if(pens&&pens.ok&&!hasPens)h+='<div class="gw-up"><h6>Add neon markers (sold separately)?</h6><div class="r"><img src="'+img(pens.img)+'" alt=""><span class="x">'+pens.t+'</span><span>'+M(pens.p)+'</span><button type="button" id="gw-pn">Add</button></div></div>';
+ if(book2&&book2.ok&&nb>=2&&!hasB2)h+='<div class="gw-up"><h6>One tracing book for each child?</h6><div class="r"><img src="'+img(book2.img)+'" alt=""><span class="x">'+book2.t+'</span><span>'+M(book2.p)+'</span><button type="button" id="gw-bk">Add</button></div></div>';
  $('gw-db').innerHTML=h;
  $('gw-db').querySelectorAll('.gw-q button').forEach(function(b){b.onclick=function(){post('cart/change.js',{line:+b.dataset.l,quantity:+b.dataset.q}).then(gift_)}});
- if($('gw-pn'))$('gw-pn').onclick=function(){this.disabled=true;post('cart/add.js',{items:[{id:ID.pens,quantity:1}]})}}
+ if($('gw-pn'))$('gw-pn').onclick=function(){this.disabled=true;post('cart/add.js',{items:[{id:ID.pens,quantity:1}]})};if($('gw-bk'))$('gw-bk').onclick=function(){this.disabled=true;post('cart/add.js',{items:[{id:ID.book2,quantity:1}]})}}
 function load(){return fetch(R+'cart.js',{headers:{Accept:'application/json'}}).then(function(r){return r.json()}).then(function(c){render(c);return c}).catch(function(){})}
 function post(u,b){return fetch(R+u,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(b)}).then(function(r){if(!r.ok)throw 0;return load()})}
 /* remove the free book if no boards are left in the cart */
