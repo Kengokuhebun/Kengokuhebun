@@ -66,3 +66,19 @@ LAUNCHED 2026-11-29: Glowling_R3_L1Snipe4 and its 4 ads set ACTIVE at £40/day (
 - Image rules learned: every board must match the real product (clear acrylic panel in white base strip, white rear stand with rounded light box on wing-shaped foot); generate boards from the store product photo (not from a held-board photo). Dinner scene: adults converse with each other, kids are a side detail.
 - Open: deadline ad uses placeholder "DEC __"/"[DATE]" until the supplier confirms cut-offs; man image vs mum-first-person copy mismatch; people in family/dinner images are AI-generated (provenance risk).
 - 2026-12-01 (later): dinner image redone. Edits from the old composition kept producing two boards per child (flat panel + upright panel) because the kids faced their boards toward the camera end. Fixed by regenerating from scratch with the store's own board-in-use photo as the reference: kids at the FAR end facing camera, one board each with the stand in front; five distinct adults conversing along the sides. Final = `ads/iterations/final/livingroom.jpg` (raw `din_e2.png`). Older dinner versions in `final/v3_superseded/`. Still no Meta changes; drafts in Meta remain PAUSED with the superseded dinner image until approval.
+
+## 2026-12-01 17:24 UTC: iteration test, stage 1 LAUNCHED (4 arms) + two pauses
+User decisions: pause S1_Dec and BF_evgE1; leave offer test as is; run 4 arms at £30/day.
+- Paused: S1_Dec (its ad set Glowling_R3_NeonL1Dec, 120252918285750104, only ad in it). BF_evgE1 ad was already paused (shares ad set Glowling_R3_BFCM_Urgency3 with the still-ACTIVE BF_evgE2; only the ad was touched).
+- Earlier today (user "pause"): five Black Friday/Cyber Monday ad sets past their end time but still ACTIVE were paused (S1_L1-on-redpill-image, S3_L1-short, S2_L1-number-hook, L1_control_snipe [first four share one ad set], BF_img2_black-neon).
+- Campaign Glowling_R5_IterationTest_ABO (120252933690280104) ACTIVE. Live arms, each £30/day (3000p), end 2026-12-03T06:00Z, US/CA/AU 28-65, purchase-optimised, dest `...glowling-led-drawing-board?view=offer-a`, clean L1 copy (markers sold separately):
+  1. L1_Iter_ChristmasSale (renamed from Deadline_NEEDS_DATE): V1 photo + "Christmas Sale / Buy 2, Get 1 FREE" pill; copy "Right now it is our Christmas Sale: Buy 2, Get 1 Free." No dates.
+  2. L1_Iter_Carousel_Hook1: carA_1 ("My 5-year-old asks for this by name."), carA_2 ("Plug it in. Hand over the markers. That is the whole setup."), car_3 (offer card; headline "Christmas Sale: Buy 2, Get 1 FREE"). Boards generated from the real product photo.
+  3. L1_Iter_Cast_WomanKids: woman_kids.jpg.
+  4. L1_Iter_W_PostXmasLivingRoom: new night family dinner (final/livingroom.jpg).
+- Still PAUSED in the same campaign: Ctrl_CleanL1, Carousel_PriceHook, Cast_Family, Cast_Man (round 2 candidates). Benchmark for reads = existing L1_OfferA_control (R4 offer test, left unchanged).
+- Verified by read-back before launch: 0 problems (images, copy, link, CTA, budget, end time, goal, ABO, targeting, UTM). After launch all 4 ad/adset ACTIVE; the other 4 PAUSED.
+- Rules (user-approved): kill arm at >= £25 spend with 0 ATC and >= 12 clicks; at £50 advance only with >= 4 ATC and >= 1 IC; no purchase-based calls before £150/arm; total test cap ~£250 without OK. Reasoning: at ~£1.80/click and ~3% click->purchase, 100 clicks (~£170) per arm is the minimum for a directional read.
+- Scheduled check-ins (send_later): 2026-12-01 23:30Z (kill rule), 2026-12-02 14:00Z (advance check), 2026-12-03 07:00Z (stage-1 verdict).
+- Context: today (to 17:00Z) account spend £333 / 5 purchases / £272 (ROAS 0.82) vs yesterday same hour £240 / 13 / £681. Old L1 CBO had 0 ATC from 47 clicks today (Shopify agrees: 1/61 sessions). Fulfilment queue risk (orders not yet picked up) still open: no scaling until supplier confirms.
+- Not yet done: slow re-test of the live pages (only CA verified), customer delay email draft, supplier reply.

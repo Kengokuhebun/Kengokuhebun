@@ -98,11 +98,12 @@
    },
    "Deadline_NEEDS_DATE": {
     "adset": "120252933692370104",
-    "ad": "120252933695120104"
+    "ad": "120252933695120104",
+    "creative": "1448095073971331"
    },
    "Carousel_Hook1": {
     "adset": "120252933695850104",
-    "creative": "1867756307589229",
+    "creative": "1724581992613615",
     "ad": "120252933698920104"
    },
    "Carousel_PriceHook": {
@@ -127,9 +128,15 @@
    },
    "W_PostXmasLivingRoom": {
     "adset": "120252933873840104",
-    "creative": "1579834160849059",
+    "creative": "29459638206998041",
     "ad": "120252933874420104"
    }
-  }
+  },
+  "launch_set": [
+   "Deadline_NEEDS_DATE",
+   "Carousel_Hook1",
+   "Cast_WomanKids",
+   "W_PostXmasLivingRoom"
+  ]
  }
 }
