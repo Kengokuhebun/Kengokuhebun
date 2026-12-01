@@ -45,3 +45,39 @@ Glowling | [support email]
 ---
 ## Dated version (use ONLY after the supplier confirms): replace the "We don't have a confirmed collection date yet..." paragraph with:
 "Our supplier has confirmed your parcel will be collected by [CONFIRMED DATE]. Delivery then takes about [CONFIRMED DAYS] days, so we expect it to arrive between [DATE] and [DATE]."
+
+---
+# CHILL VERSIONS (user's preferred tone: no panic). Use these instead of the above.
+Honesty guardrails kept: never says "shipped"; no delivery date promised; tracking "Info received" explained as normal; soft route to cancel/refund only on the oldest order.
+
+## All other orders
+Subject: Your Glowling order [order number] is being prepared
+
+Hi [First name],
+
+Thanks again for your order! Just a quick note to let you know it's all confirmed and we're getting it ready to head out to you.
+
+Your tracking number is [tracking number]. It might say "Info received" for now, which is completely normal at this stage. It'll start moving once the carrier picks up your parcel.
+
+We'll send you another email as soon as it's on its way. Once it's moving, delivery usually takes about 1 to 2 weeks.
+
+If you have any questions at all, or want to change anything, just reply to this email and we'll sort it.
+
+Thanks for your patience!
+[Your name]
+Glowling
+
+## Order #1001 only (ordered 17 Nov, oldest)
+Subject: Your Glowling order #1001
+
+Hi [First name],
+
+Thank you so much for your patience with your order. I know it's been a little while since you ordered on 17 November, so I wanted to check in personally.
+
+It's all confirmed and being prepared to go out to you. Your tracking number is WNBAA0538585010YQ. It shows "Info received" for now, which is normal at this stage, and it'll start moving once the carrier collects the parcel. I'll email you as soon as it's on its way.
+
+If you have any questions, or you'd rather cancel and be refunded, just reply and I'll sort it straight away.
+
+Thanks again,
+[Your name]
+Glowling
