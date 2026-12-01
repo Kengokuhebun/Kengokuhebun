@@ -20,3 +20,10 @@ latest_order = Dec 24 - max transit - dispatch lead - buffer
 1. User: send Lydia the questions (dispatch date, per-country last dispatch for Christmas, inbound applies to all or this batch, pre-stock option); track #1001 (WNBAA0538585010YQ) on a public tracker for real transit evidence.
 2. Replace the PDP `CUT` dates with supplier-confirmed (or conservative) dates, or remove the date line, before more Christmas-urgency traffic. User pastes the theme code.
 3. Hold the deadline ad (Glowling_R5_Deadline_NEEDS_DATE) until a confirmed date exists. It stays PAUSED in Meta.
+
+## Update 2026-12-01 (later): tracking evidence for #1001
+- User tracked WNBAA0538585010YQ (#1001, GB, ordered 2026-11-17): Wanb Express status "Info received / Parcel Data Received" 2026-11-30 21:52, "waiting to be picked up by the carrier", synced 2026-12-01 12:57 GMT. No pickup/transit scan 14 days after the order.
+- Shopify events for #1001: only the order confirmation email (2026-11-17). MangoERP marked items fulfilled and archived the order 2026-12-01 02:36. NO shipping confirmation email was sent, so the customer has had no message for 14 days.
+- Verified: Shopify "Fulfilled" != shipped. NOT verified: the other ~40 labelled orders (same batches 11-27, 11-30, 12-01) are likely in the same state. Suggested test tracks: #1003 WNBAA0535527887YQ (labelled 11-27 03:59, shows typical label-to-pickup lag) and #1002 WNBAA0538584138YQ (US, labelled 11-30).
+- Realistic arrival for orders still awaiting pickup: pickup by ~12-06, transit 5-12 days => ~Dec 11-18. Christmas delivery is possible but not safe for orders placed from now on.
+- Decisions pending (user): proactive delay email to affected customers; change live delivery promises; hold scaling and Christmas-urgency creatives until the supplier confirms pickup dates and pre-stock.
