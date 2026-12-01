@@ -81,3 +81,22 @@ If you have any questions, or you'd rather cancel and be refunded, just reply an
 Thanks again,
 [Your name]
 Glowling
+
+---
+# FINAL (user-approved wording, no numbers/dates/estimates; signed "Founder of Glowling")
+Subject: Your Glowling order [order number] is confirmed
+
+Hi [First name],
+
+Thank you for your order! We just wanted to let you know it's confirmed and we're getting it ready to head out to you.
+
+There's nothing you need to do. As soon as it's on its way, we'll send you an email with your tracking so you can follow it all the way to your door.
+
+If you ever have a question, just reply to this email and we'll be happy to help.
+
+Thanks so much for choosing Glowling!
+Founder of Glowling
+
+Order #1001 only: replace the first line with "Thank you so much for your patience with your order."
+
+REMINDER (must do): the email promises a tracking email once it's on its way. Shopify sent no shipping emails (MangoERP marks fulfilled without notifying). After carrier pickup, someone must send the tracking update manually or MangoERP must be set to notify. Do not send the dated/number versions above.
