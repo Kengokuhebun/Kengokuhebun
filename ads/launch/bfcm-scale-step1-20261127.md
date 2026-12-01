@@ -89,3 +89,12 @@ User decisions: pause S1_Dec and BF_evgE1; leave offer test as is; run 4 arms at
 - Cash picture (rough): net sales since Nov 17 £3,209 (59 orders, after BXGY discounts); ad spend £2,201; lifetime ROAS ~1.45 vs break-even ~1.76; est. product cost ~£1,380 + fees ~£110 -> about -£480 once everything has paid out. Meta owes £167 on the Visa. Payouts not visible (no read_shopify_payments scope): user to check Finance > Payouts.
 - Mistake caught by a safety assert: first run looked up the wrong campaign id (statics ABO); nothing was changed.
 - Early test reads (2.5h): ChristmasSale 4 clicks/3 ATC/1 purchase £113; Woman+kids 5/3/1 £53; dinner 3 clicks 0 ATC; carousel 4 clicks 0 ATC. Too early.
+
+## 2026-12-01 23:31 UTC: check-in 1 (kill rule), result: NO ARM PAUSED
+- Rule: >= £25 spent AND 0 ATC AND >= 12 link clicks. No arm met it (max spend £22.02).
+- Test arms so far (6h after launch, £74.12 total): ChristmasSale £16.91 / 13 clicks / 3 ATC / 2 IC / 1 purchase £113.05; WomanKids £18.59 / 13 / 3 / 2 / 1 purchase £53.15; Carousel_Hook1 £16.60 / 10 clicks / 0 ATC (close to the rule); Dinner £22.02 / only 3 clicks / 0 ATC (about £7 per click vs ~£1.30 for the two V1-photo arms; the rule's click clause may never trigger on it).
+- Benchmarks: OfferA £65.67 / 35 clicks / 12 ATC / 1 purchase £26.92; OfferB £59.73 / 32 / 14 / 1 £79.18; OfferE £65.77 / 37 / 10 / 1 £61.32 (all running ~60% over their £40 daily budget; Meta allows overspend).
+- Old L1 CBO: £119.87 today, 0 purchases, 4 ATC (budget already trimmed to £110 earlier today; a little over because the trim came mid-day).
+- Account today: £473.85 spend, 7 purchases, £438.19 revenue, ROAS 0.92. Includes ~£65 spent before S1_Dec / BF_evgE1 were paused.
+- Open question for user: add a click-efficiency clause (e.g. pause an arm at £30 spent with < 6 link clicks) so the dinner arm can't drift.
+- Separate incident logged in chat: One Click Upsell sent a "Payment due" invoice email on #1050 40s before its $24.50 upsell payment cleared; only 1 of 59 orders affected; order is fully paid.
