@@ -100,3 +100,22 @@ Founder of Glowling
 Order #1001 only: replace the first line with "Thank you so much for your patience with your order."
 
 REMINDER (must do): the email promises a tracking email once it's on its way. Shopify sent no shipping emails (MangoERP marks fulfilled without notifying). After carrier pickup, someone must send the tracking update manually or MangoERP must be set to notify. Do not send the dated/number versions above.
+
+---
+# FINAL v2 (supersedes FINAL above): tracking-follow-up promise REMOVED at user's request
+Subject: Your Glowling order [order number] is confirmed
+
+Hi [First name],
+
+Thank you for your order! We just wanted to let you know it's confirmed and we're getting it ready to head out to you.
+
+There's nothing you need to do on your side.
+
+If you ever have a question, just reply to this email and we'll be happy to help.
+
+Thanks so much for choosing Glowling!
+Founder of Glowling
+
+Order #1001 only: replace the first line with "Thank you so much for your patience with your order."
+
+NOTE: the email no longer promises a tracking email, so there is no follow-up obligation from this email. Separately, MangoERP still marks orders fulfilled without notifying customers (no shipping emails were sent), so customers receive no tracking from Shopify unless notifications are switched on. Recommended but optional.
