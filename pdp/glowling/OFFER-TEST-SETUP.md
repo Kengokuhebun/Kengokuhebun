@@ -71,3 +71,7 @@ Template `offer-e` assigned to the clone product (templateSuffix set via API). T
 ## FINAL CHECK 2026-11-30 (night)
 A (`?view=offer-a`) and B (`?view=offer-b`): PASS in US, CA, AU, GB, NZ: no stale wording, markers sold separately, correct board and price, both upsells, +extra book total correct, checkout shows the exact total, no script errors. A ad re-pointed to `?view=offer-a` (ad still paused).
 E (`/products/glowling-led-drawing-board-1`): FAIL right now. The `offer-e` template renders header and footer only (no product content), so its Custom Liquid section appears to have been removed or emptied after the earlier passing test. Fix: re-add Custom Liquid to offer-e and paste PDP-E-price-december.html, save, then retest. Do not turn on the E ad set until it passes.
+
+---
+## LIVE DEFAULT PAGE UPDATED 2026-12-01 (by the user) and verified
+Default page and the old myshopify link (redirect) pass in US/CA/AU/GB/NZ: no Cyber Monday / Black Friday / included-markers wording, banner "Buy 2, Get 1 FREE + a FREE tracing book", markers sold separately, correct board and prices (3 boards: US 69.98, CA 89.98, AU 99.98, GB 59.98, NZ 109.98), both upsells, +extra book totals match, checkout shows the exact total. Remaining console noise is Shop Pay's iframe being blocked in the automated browser (shop.app framing / 403), not a page error. Left as requested: stock faces and stars, order-by dates. A, B and E unchanged and passing.
