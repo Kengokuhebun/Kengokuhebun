@@ -82,3 +82,10 @@ User decisions: pause S1_Dec and BF_evgE1; leave offer test as is; run 4 arms at
 - Scheduled check-ins (send_later): 2026-12-01 23:30Z (kill rule), 2026-12-02 14:00Z (advance check), 2026-12-03 07:00Z (stage-1 verdict).
 - Context: today (to 17:00Z) account spend £333 / 5 purchases / £272 (ROAS 0.82) vs yesterday same hour £240 / 13 / £681. Old L1 CBO had 0 ATC from 47 clicks today (Shopify agrees: 1/61 sessions). Fulfilment queue risk (orders not yet picked up) still open: no scaling until supplier confirms.
 - Not yet done: slow re-test of the live pages (only CA verified), customer delay email draft, supplier reply.
+
+## 2026-12-01 ~20:30 UTC: old L1 CBO budget trimmed £220 -> £110/day (user: "Go")
+- Campaign Glowling_R2_BF26_RitualSwipe_CBO (120252790764970104): daily budget 22000 -> 11000 pence. Read back = 11000, status ACTIVE (effective IN_PROCESS right after the edit). £91.95 already spent today, so today stays under the new cap.
+- Why (user's cash-flow concern): L1_proof-stack lifetime £539 / 25 purchases / ROAS 2.36, but 23 of 25 purchases came Nov 29-30 (BFCM); today £81 -> 0 purchases, 2 ATC from 49 clicks (Shopify agrees: 1 of 61 sessions added to cart). Same L1 story in fresh ad sets still gets 28-45% ATC per click, so likely a stale audience in that ad set, not a dead message.
+- Cash picture (rough): net sales since Nov 17 £3,209 (59 orders, after BXGY discounts); ad spend £2,201; lifetime ROAS ~1.45 vs break-even ~1.76; est. product cost ~£1,380 + fees ~£110 -> about -£480 once everything has paid out. Meta owes £167 on the Visa. Payouts not visible (no read_shopify_payments scope): user to check Finance > Payouts.
+- Mistake caught by a safety assert: first run looked up the wrong campaign id (statics ABO); nothing was changed.
+- Early test reads (2.5h): ChristmasSale 4 clicks/3 ATC/1 purchase £113; Woman+kids 5/3/1 £53; dinner 3 clicks 0 ATC; carousel 4 clicks 0 ATC. Too early.
