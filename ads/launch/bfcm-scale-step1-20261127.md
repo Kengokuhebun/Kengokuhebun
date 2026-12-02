@@ -98,3 +98,9 @@ User decisions: pause S1_Dec and BF_evgE1; leave offer test as is; run 4 arms at
 - Account today: £473.85 spend, 7 purchases, £438.19 revenue, ROAS 0.92. Includes ~£65 spent before S1_Dec / BF_evgE1 were paused.
 - Open question for user: add a click-efficiency clause (e.g. pause an arm at £30 spent with < 6 link clicks) so the dinner arm can't drift.
 - Separate incident logged in chat: One Click Upsell sent a "Payment due" invoice email on #1050 40s before its $24.50 upsell payment cleared; only 1 of 59 orders affected; order is fully paid.
+
+## 2026-12-02 14:01 UTC: check-in 2 (stage-1 progress), result: NO ARM PAUSED (none at £50 yet)
+- Cumulative since launch: ChristmasSale £32.30 / 24 clicks / 6 ATC / 3 IC / 1 purchase £113.05 (£5.38 per ATC); Carousel_Hook1 £32.40 / 16 / 2 / 2 / 0 (£16.20 per ATC); Cast_WomanKids £35.10 / 19 / 3 / 2 / 1 purchase £53.15 (£11.70); Dinner £40.90 / only 5 clicks / 0 ATC (~£8 per click). Test total £140.70; projected expected ~£237, worst case ~£385 at the Dec 3 06:00 UTC end (cap £250, so worst case flagged to user).
+- Benchmarks (Dec 1-2): OfferA £93.32 / 53 clicks / 24 ATC / 5 IC / 1 purchase £26.92; OfferB £82.76 / 52 / 15 / 2 / 1 £79.18; OfferE £94.32 / 64 / 26 / 3 / 3 purchases £203.18 (best so far, n=3; E is the price-test page so margin differs); old L1_proof-stack £147 / 99 clicks / 12 ATC / 2 purchases; L1_Dec (clean copy in the same CBO) £42 / 31 clicks / 14 ATC / 2 purchases £86 (£3.03 per ATC vs £12.25 for the old ad: supports "old ad stale, message fine"); BF_evgE2 £49.92 / 2 purchases £113.
+- Account today (to 14:01 UTC): £214.34 spend, 6 purchases, £352.68 revenue, ROAS 1.65 (vs 0.92 for all of Dec 1).
+- Dinner arm will fail the £50 rule (0 ATC) as soon as it crosses £50; extra enforcement check scheduled 2026-12-02 22:30 UTC (the 07:00 Dec 3 verdict check stays).
