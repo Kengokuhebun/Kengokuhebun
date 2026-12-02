@@ -120,3 +120,10 @@ Changes (all pauses, nothing deleted; read back):
 - Expected lean spend ~£4/h: balance reaches ~£105 by Dec 3 noon (no £251 threshold charge before the £250 top-up), ~£240 by Dec 4 evening.
 - Evidence behind the keeps (small n): Offer E 3 purchases/£203 on £104 (ROAS 1.95, breakeven ~1.62); BF_evgE2 3 purchases/£161 on £57 (ROAS 2.83); WomanKids 2 purchases/£91 on £38 (ROAS 2.38). Paused for weak evidence: OfferA (ROAS 0.27), OfferB (0.84), Carousel (0 purchases), ChristmasSale (1 big order, 24% ATC/click). Old L1 paused only to fit the cash limit (lifetime ~£540+ spend, 15 purchases Nov 30-Dec 2, ROAS ~1.9, BFCM-driven).
 - Resume plan: when payout lands (Dec 4) and Wise has cover, re-enable in this order: old L1 CBO (at £110), ChristmasSale, then stage-2 stacks (WomanKids creative on page E; kids + Christmas Sale pill on page A).
+
+## 2026-12-02 22:31 UTC: check-in 2b (evening), result: NO ACTION NEEDED
+- Meta account status back to ACTIVE (grace period cleared); balance owed £20.70. The user's top-up cleared the payments.
+- Test arms final/cumulative: ChristmasSale (paused) £39.25 / 25 clicks / 6 ATC / 3 IC / 1 purchase £113.05; Carousel (paused) £36.64 / 16 / 2 / 2 / 0; Dinner (paused) £41.04 / 5 / 0 / 0 / 0; WomanKids (LIVE) £47.31 / 32 clicks / 13 ATC / 5 IC / 2 purchases £90.90 (ROAS 1.92, £3.64 per ATC), £2.69 below the £50 mark and already clears the advance test (>= 4 ATC, >= 1 IC). Test total £164.24 of the ~£250 cap.
+- Lean-mode keepers since Nov 30: OfferE £115.11 / 73 clicks / 26 ATC / 3 purchases £203.18 (ROAS 1.77; breakeven ~1.62); BF_evgE2 free-shipping £59.76 / 35 / 16 / 4 purchases £215.43 (ROAS 3.60).
+- Account Dec 2: £350.12 spend, 10 purchases, £546.75 revenue, ROAS 1.56. Lean spend now ~£2-7 per hour. Active ad sets: WomanKids £30, OfferE £40, Urgency3 (free-shipping ad) £30 = £100/day.
+- Nothing paused or changed by this check-in.
