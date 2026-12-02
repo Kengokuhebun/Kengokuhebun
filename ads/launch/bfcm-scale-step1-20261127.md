@@ -104,3 +104,9 @@ User decisions: pause S1_Dec and BF_evgE1; leave offer test as is; run 4 arms at
 - Benchmarks (Dec 1-2): OfferA £93.32 / 53 clicks / 24 ATC / 5 IC / 1 purchase £26.92; OfferB £82.76 / 52 / 15 / 2 / 1 £79.18; OfferE £94.32 / 64 / 26 / 3 / 3 purchases £203.18 (best so far, n=3; E is the price-test page so margin differs); old L1_proof-stack £147 / 99 clicks / 12 ATC / 2 purchases; L1_Dec (clean copy in the same CBO) £42 / 31 clicks / 14 ATC / 2 purchases £86 (£3.03 per ATC vs £12.25 for the old ad: supports "old ad stale, message fine"); BF_evgE2 £49.92 / 2 purchases £113.
 - Account today (to 14:01 UTC): £214.34 spend, 6 purchases, £352.68 revenue, ROAS 1.65 (vs 0.92 for all of Dec 1).
 - Dinner arm will fail the £50 rule (0 ATC) as soon as it crosses £50; extra enforcement check scheduled 2026-12-02 22:30 UTC (the 07:00 Dec 3 verdict check stays).
+
+## 2026-12-02 ~15:45 UTC: dinner arm paused (user: "Go")
+- Glowling_R5_W_PostXmasLivingRoom ad set PAUSED (read back). Reason: £41.04 spent for 5 clicks and 0 add-to-carts (~£8/click), would have failed the £50 rule anyway.
+- Account snapshot at 15:37 UTC: Dec 2 £247.59 / 8 orders / £438.87 / ROAS 1.77 (Shopify: 8 orders, £438.75 net); Dec 1 full day £500.94 / 8 / £493.96 / ROAS 0.99. Lifetime £2,550.33 spend, £3,690.68 revenue, ROAS 1.45; Meta balance owed £367.20.
+- Correction to earlier note: old L1_proof-stack was NOT dead: today £41.93 / 8 ATC / 2 purchases / ROAS 2.89 (yesterday's zero looks like a post-BFCM dip). CBO stays at £110.
+- Test arms cumulative (to 15:37 UTC): WomanKids £36.82 / 21 clicks / 6 ATC / 3 IC / 2 purchases £90.90; ChristmasSale £34.09 / 25 / 6 / 3 / 1 £113.05; Carousel £33.49 / 16 / 2 / 2 / 0; Dinner (now paused) £41.04 / 5 / 0 / 0 / 0. Test spend £145.44 of the ~£250 cap.
