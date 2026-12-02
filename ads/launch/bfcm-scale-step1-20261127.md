@@ -110,3 +110,13 @@ User decisions: pause S1_Dec and BF_evgE1; leave offer test as is; run 4 arms at
 - Account snapshot at 15:37 UTC: Dec 2 £247.59 / 8 orders / £438.87 / ROAS 1.77 (Shopify: 8 orders, £438.75 net); Dec 1 full day £500.94 / 8 / £493.96 / ROAS 0.99. Lifetime £2,550.33 spend, £3,690.68 revenue, ROAS 1.45; Meta balance owed £367.20.
 - Correction to earlier note: old L1_proof-stack was NOT dead: today £41.93 / 8 ATC / 2 purchases / ROAS 2.89 (yesterday's zero looks like a post-BFCM dip). CBO stays at £110.
 - Test arms cumulative (to 15:37 UTC): WomanKids £36.82 / 21 clicks / 6 ATC / 3 IC / 2 purchases £90.90; ChristmasSale £34.09 / 25 / 6 / 3 / 1 £113.05; Carousel £33.49 / 16 / 2 / 2 / 0; Dinner (now paused) £41.04 / 5 / 0 / 0 / 0. Test spend £145.44 of the ~£250 cap.
+
+## 2026-12-02 20:23 UTC: LEAN MODE ON (user: "Way 1"), cash-flow protection until payouts land
+Why: Wise balance ~£10; Meta billing threshold ~£251 charges (3 x £251 already, plus failed larger attempts on Dec 2); user can top up ~£50 today and £250 on Dec 3; Shopify payout >£1.1k on Dec 4. Meta record at 20:11 UTC: balance owed £40.67, account IN_GRACE_PERIOD (app screen showed a stale £248.71 equal to a failed £248.44 attempt). £410 paid OK earlier; latest attempt £40.18 failed (likely Wise balance exhausted).
+Changes (all pauses, nothing deleted; read back):
+- PAUSED campaign Glowling_R2_BF26_RitualSwipe_CBO (old L1: L1_proof-stack, L1_Dec; budget was £110 CBO).
+- PAUSED ad sets Glowling_R4_OfferA, Glowling_R4_OfferB, Glowling_R5_ChristmasSale, Glowling_R5_Carousel_Hook1 (dinner and S1_Dec were already paused).
+- KEPT ACTIVE: Glowling_R4_OfferE £40/day (end Dec 10), Glowling_R3_BFCM_Urgency3 £30/day (only BF_evgE2 free-shipping ad active in it; end Dec 6), Glowling_R5_Cast_WomanKids £30/day (end date extended from Dec 3 06:00 to Dec 5 06:00 UTC; showed IN_PROCESS briefly, then ACTIVE). Total £100/day.
+- Expected lean spend ~£4/h: balance reaches ~£105 by Dec 3 noon (no £251 threshold charge before the £250 top-up), ~£240 by Dec 4 evening.
+- Evidence behind the keeps (small n): Offer E 3 purchases/£203 on £104 (ROAS 1.95, breakeven ~1.62); BF_evgE2 3 purchases/£161 on £57 (ROAS 2.83); WomanKids 2 purchases/£91 on £38 (ROAS 2.38). Paused for weak evidence: OfferA (ROAS 0.27), OfferB (0.84), Carousel (0 purchases), ChristmasSale (1 big order, 24% ATC/click). Old L1 paused only to fit the cash limit (lifetime ~£540+ spend, 15 purchases Nov 30-Dec 2, ROAS ~1.9, BFCM-driven).
+- Resume plan: when payout lands (Dec 4) and Wise has cover, re-enable in this order: old L1 CBO (at £110), ChristmasSale, then stage-2 stacks (WomanKids creative on page E; kids + Christmas Sale pill on page A).
