@@ -41,3 +41,11 @@ Write `/home/user/Kengokuhebun/ads/cbo-prep/ad-hooks-december.md` with ready-to-
 - Keep Headline/Description from this approved set where useful: Headline "The toy that doesn't go in the garage" ; Description "Christmas Sale: Buy 2, Get 1 FREE + free tracing book".
 
 When done, reply with a 5-line summary only: files written, word counts, and any rule you were unsure about.
+
+---
+## Review notes (2026-12-03)
+Outputs: `pdp/glowling/LISTICLE-december.html`, `ads/cbo-prep/ad-hooks-december.md` (K2, K3, FS2, O2). Images: `ads/cbo-prep/kids_christmas_sale.jpg`, `kids_free_shipping.jpg`.
+Independent checks done: banned-word scan (no invented people/quotes, dates, delivery claims, "markers included", BF/CM wording; "eight" hits were "weight"); manual read of every line; phone render (8,406px, no horizontal overflow, 0 JS errors); images used on the page checked.
+Fix applied by me: FS2 said "free over the amount shown in your cart"; US/CA/AU shipping is free on ALL orders, now reads "free tracked shipping to the US, Canada and Australia".
+Left as written (flag): listicle offer box says "Tracked shipping, free over the amount shown in your cart" (true for the UK, understated for US/CA/AU); the PDP code's FREE thresholds (USD 50, CAD 70, AUD 75, GBP 40) disagree with Shopify (US/CA/AU/NZ free for all; UK free over £50). Body is ~1,700 words incl. repeated CTAs. CTAs link to /products/glowling-led-drawing-board (Page A).
+To do before use: create the Shopify page (Online Store > Pages > Show HTML) and test its URL; replace nothing else.
