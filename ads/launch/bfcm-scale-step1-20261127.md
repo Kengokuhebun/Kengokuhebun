@@ -127,3 +127,17 @@ Changes (all pauses, nothing deleted; read back):
 - Lean-mode keepers since Nov 30: OfferE £115.11 / 73 clicks / 26 ATC / 3 purchases £203.18 (ROAS 1.77; breakeven ~1.62); BF_evgE2 free-shipping £59.76 / 35 / 16 / 4 purchases £215.43 (ROAS 3.60).
 - Account Dec 2: £350.12 spend, 10 purchases, £546.75 revenue, ROAS 1.56. Lean spend now ~£2-7 per hour. Active ad sets: WomanKids £30, OfferE £40, Urgency3 (free-shipping ad) £30 = £100/day.
 - Nothing paused or changed by this check-in.
+
+## 2026-12-03 ~03:00 UTC: R6 testing CBO BUILT (all PAUSED, NOT launched) (user: "go ahead and build the campaign")
+- Listicle live and checked at https://tryglowling.store/pages/page-1 (7 reasons, 8 images load, no stray text, no errors, CTAs -> product page A). Page title is "." (shows as a dot + ". – Glowling" in the tab); cosmetic.
+- Campaign Glowling_R6_Iterate_CBO id 120252959336660104: CBO £150/day (15000p), lowest cost (no cap), OUTCOME_SALES, PAUSED. 6 ad sets (US/CA/AU 28-65, purchase goal, all PAUSED); cells 1-5 have a £10/day minimum-spend floor (daily_min_spend_target 1000; accepted by the API); cell 6 no floor. NOTE: the floor persists until removed by hand (cannot be time-limited): remove after ~3 days of running.
+- 15 ads, names CELL_PAGE_HOOK (UTM {{ad.name}}):
+  C1 Kids -> Page A: C1_A_KidsH1 (reused creative of L1_Iter_Cast_WomanKids), C1_A_KidsK2 (new hook K2), C1_A_KidsXmasPill (new image)
+  C2 Kids -> Page E (clone product -1): C2_E_KidsH1, C2_E_KidsK3, C2_E_KidsShipPill (new image)
+  C3 Free-shipping image -> Page A: C3_A_FreeShipProven (reused BF_evgE2 creative), C3_A_FreeShipFS2 (new hook)
+  C4 Original photo -> Page E: C4_E_OfferEProven (reused L1_OfferE_price creative), C4_E_OrigO2 (new hook)
+  C5 Listicle (/pages/page-1): C5_LST_KidsH1, C5_LST_OrigH1
+  C6 Existing (Page A): C6_A_OldL1 (reused L1_proof-stack creative), C6_A_L1Dec, C6_A_XmasPill (all reused creatives, so original posts/social proof kept)
+- Read-back: 15/15 ads PAUSED, correct destinations, SHOP_NOW, UTM tags, no stale wording; images as intended. Ads show PENDING_REVIEW (Meta reviewing while paused). Active in the account after the build: still only WomanKids £30, OfferE £40, Urgency3 £30 = £100/day; the new CBO spends £0.
+- Flag: the reused live ad BF_evgE2 uses the original short copy ("My 5-year-old asks for this by name... hand him the markers"); no inclusion claim, markers not stated as separate in the ad itself (the pages state it). First-person provenance risk unchanged.
+- To launch (user decision): gates = Dec 4 payout landed, Wise topped up, supplier pickup/stock answer, ads approved by Meta. Then: switch the CBO + 6 ad sets + 15 ads ACTIVE, and pause the old duplicates (Glowling_R4_OfferE, Glowling_R3_BFCM_Urgency3, Glowling_R5_Cast_WomanKids ad sets) so the same ads don't compete; schedule floor removal ~3 days later.
