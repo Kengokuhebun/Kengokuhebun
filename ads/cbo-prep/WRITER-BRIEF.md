@@ -49,3 +49,10 @@ Independent checks done: banned-word scan (no invented people/quotes, dates, del
 Fix applied by me: FS2 said "free over the amount shown in your cart"; US/CA/AU shipping is free on ALL orders, now reads "free tracked shipping to the US, Canada and Australia".
 Left as written (flag): listicle offer box says "Tracked shipping, free over the amount shown in your cart" (true for the UK, understated for US/CA/AU); the PDP code's FREE thresholds (USD 50, CAD 70, AUD 75, GBP 40) disagree with Shopify (US/CA/AU/NZ free for all; UK free over £50). Body is ~1,700 words incl. repeated CTAs. CTAs link to /products/glowling-led-drawing-board (Page A).
 To do before use: create the Shopify page (Online Store > Pages > Show HTML) and test its URL; replace nothing else.
+
+---
+## Listicle v2 (2026-12-03): swipe-structure rebuild, 7 reasons (user: "keep it 7 reasons")
+Source swipe: PeakFlex "11 Reasons Dial Lock" listicle (user-supplied PDF). Mechanics copied: "N Reasons Why X (When Nothing Else...)" headline, Summary line, image beside every ~50-word reason, offer box mid-page + end, closing "Reaching #N means one thing" line, seal for guarantee. NOT copied: countdown timer, "sellout risk", "selling out fast", "$218,000 research", "20,000 customers", health language, expert/authority claims.
+Files: `pdp/glowling/LISTICLE-december-v2.html` (build script was in scratchpad; copy in `ads/cbo-prep/listicle-v2-copy.md`), previews `preview-listicle-v2-mobile.png` / `-desktop.png`. Copy by Sonnet subagent; headline and closing line edited by me. Scanned for banned wording (clean), 8 images load (store CDN files), 0 JS errors, no horizontal overflow, CTAs -> /products/glowling-led-drawing-board (Page A).
+FOUND: live PDP gallery image 9 ("Everything in the box") shows "8 x neon markers" in the box, contradicting "markers sold separately"; not used on the listicle; user decision pending (remove/replace).
+Supersedes `LISTICLE-december.html` (first rewrite, same layout as the old page) as the preferred version.
