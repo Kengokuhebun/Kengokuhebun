@@ -141,3 +141,16 @@ Changes (all pauses, nothing deleted; read back):
 - Read-back: 15/15 ads PAUSED, correct destinations, SHOP_NOW, UTM tags, no stale wording; images as intended. Ads show PENDING_REVIEW (Meta reviewing while paused). Active in the account after the build: still only WomanKids £30, OfferE £40, Urgency3 £30 = £100/day; the new CBO spends £0.
 - Flag: the reused live ad BF_evgE2 uses the original short copy ("My 5-year-old asks for this by name... hand him the markers"); no inclusion claim, markers not stated as separate in the ad itself (the pages state it). First-person provenance risk unchanged.
 - To launch (user decision): gates = Dec 4 payout landed, Wise topped up, supplier pickup/stock answer, ads approved by Meta. Then: switch the CBO + 6 ad sets + 15 ads ACTIVE, and pause the old duplicates (Glowling_R4_OfferE, Glowling_R3_BFCM_Urgency3, Glowling_R5_Cast_WomanKids ad sets) so the same ads don't compete; schedule floor removal ~3 days later.
+
+## 2026-12-03 07:01 UTC: check-in 3, STAGE-1 VERDICT (read-only, nothing changed)
+Final stage-1 (Dec 1 17:24 launch -> pauses): total test spend £184.58 (cap £250 respected).
+- Cast_WomanKids: £65.83 / 35 clicks / 17 ATC (49% of clicks, £3.87 per ATC) / 6 IC / 2 purchases £90.90 / ROAS 1.38 (below ~1.76 breakeven; strongest funnel, weak purchase yield so far).
+- ChristmasSale: £40.74 / 25 / 6 ATC (24%) / 3 IC / 1 purchase £113.05 / ROAS 2.77 (one order; not a result).
+- Carousel_Hook1: £36.97 / 16 / 2 ATC / 2 IC / 0 purchases -> stop.
+- Dinner: £41.04 / 5 clicks / 0 ATC -> stop.
+- OfferA control (Nov 30-Dec 3 window, indicative only): £109.59 / 61 / 24 ATC (39%) / 1 purchase £26.92 / ROAS 0.25.
+Learned (tiny n): everything built on the original V1 photo works to add-to-cart; scene changes (dinner, carousel) fail; kids photo has the best add-to-cart rate; the Christmas Sale label looks fine but is unproven. No purchase-based winner at < £150 per arm.
+Offer test (Nov 30-Dec 3): A £109.59 ROAS 0.25 (1 pur); B £106.96 ROAS 0.74 (1 pur); E £134.88 ROAS 1.73 (4 pur, £234; est. profit +£10 at ~62% margin); free-shipping ad BF_evgE2 £77.76 ROAS 3.79 (5 pur, £294.77; est. profit +£90).
+Account: Dec 2 final £375.20 / 10 purchases / £546.75 / ROAS 1.46 / CPA £37.52. Dec 3 to 07:01: £39.13 / 2 purchases / £110.16 / ROAS 2.82. Shopify orders: Nov 30 19, Dec 1 8, Dec 2 10 (£546.25), Dec 3 2 (£110): matches Meta.
+Meta account ACTIVE, balance owed £86.58. Active ad sets: OfferE £40, Urgency3 (free-shipping) £30, WomanKids £30 = £100/day. R6 CBO still PAUSED.
+Fulfilment: no supplier (Lydia) update reported in this chat; pickup/pre-stock still unconfirmed. No scaling recommended until it is.
