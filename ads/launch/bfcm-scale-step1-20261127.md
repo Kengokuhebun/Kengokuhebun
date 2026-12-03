@@ -162,3 +162,10 @@ Campaign Glowling_R2_BF26_RitualSwipe_CBO (now PAUSED since lean mode, Dec 2 20:
 - L2_immersion, L3_reverse-instruction (£6.20), L4_identity: starved by the CBO (L1 took 56%); effectively UNTESTED. The "which longform structure wins" question is unanswered; what the data supports: longform L1 beats short copy on the same image/headline (ROAS 2.29 / CPA £22.50 vs V1 1.21 / £45.40; caveat: CBO allocation and timing differ).
 - Not yet judged (< £50): N1, N4, RS_05.
 Recommendation: keep L1 as the control and iterate on it (R6 CBO cell 6 holds L1_proof-stack + L1_Dec as benchmark); do not scale on this read (post-BFCM hold unproven + fulfilment queue unresolved); if the structure question matters, give L2-L4 a protected cell (needs BFCM wording cleaned from their copy first) instead of letting a shared CBO starve them again.
+
+## 2026-12-03 16:04 UTC: R6 CBO LAUNCHED (user: "launch")
+- Pre-flight: Meta account ACTIVE, balance owed £113.70, no disapproved ads (all 15 ads had cleared review).
+- Switched ACTIVE: campaign Glowling_R6_Iterate_CBO (£150/day), 6 ad sets, 15 ads (read back: all ACTIVE; floors £10/day on C1-C5, none on C6).
+- Paused the 3 old duplicate ad sets: Glowling_R4_OfferE, Glowling_R3_BFCM_Urgency3, Glowling_R5_Cast_WomanKids (confirmed PAUSED by read-back; the first attempt inside the launch script silently skipped them because a lookup was rate-limited, caught on read-back and fixed). Only the 6 CBO ad sets are active in the account now. Spend ceiling ~£150/day (Meta may overspend on busy days).
+- Still open: Wise balance/payout (Dec 4), supplier pickup/stock answer (Lydia), checkout shipping label "(5 to 10 business days)" rename, gallery image 9 (markers shown), listicle page title ".", customer delay emails (new chat with store Gmail), One Click Upsell invoice email.
+- Scheduled: first-day CBO read 2026-12-04 10:00 UTC; floor removal + day-3 read 2026-12-06 16:00 UTC.
