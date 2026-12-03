@@ -46,3 +46,6 @@ latest_order = Dec 24 - max transit - dispatch lead - buffer
 
 ## Found 2026-12-03 (read-only): checkout shipping rate labels are a live delivery promise
 Shopify delivery profile "General": US, CA, AU, NZ have a single rate named "Free shipping (5 to 10 business days)" at £0 (free on ALL orders). UK: Standard £4.99, free over £50; Express £6.99. The "5 to 10 business days" label is shown to customers at checkout and conflicts with the supplier lag (~5 days to dispatch + 5-12 transit). Recommended (needs user OK, Shopify write): rename to "Free shipping". The PDP code's per-country FREE thresholds (USD 50 etc.) understate this (US/CA/AU are free for all orders).
+
+## 2026-12-03: "What's in the box" gallery image replaced
+User regenerated the box image with markers shown separately ("Neon markers / Sold separately, not included", dashed outline): `Editing_product_image_layout_cfb6200c.jpg` (store CDN). Swapped in PDP-A/B/E (gallery slot 9, gift thumbnail, "What's in the box" section; 3 refs each; syntax checked). User pastes A (live + offer-a), B (offer-b), E (offer-e). Also remove/replace the old image from the Shopify PRODUCT media gallery if it is still attached there (separate from this code, which loads images from the file list in the script).
