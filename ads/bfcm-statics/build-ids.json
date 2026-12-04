@@ -293,5 +293,40 @@
    "C7_A_G2LedgerCard": "e64ac1b2ebad5eb3c24979150f6022c4",
    "C7_A_B1NeverTheToys": "cac0ddda7576adeb6f0c32061ec26d73"
   }
+ },
+ "persona_wave": {
+  "adset": "120252992655620104",
+  "ads": {
+   "C8_A_PersonaBlonde": {
+    "ad": "120252992658970104",
+    "creative": "1830945388204580",
+    "hash": "cc801364c02e4a14e7548c20d1aabc97"
+   },
+   "C8_A_PersonaRedhead": {
+    "ad": "120252992660680104",
+    "creative": "2202206157035054",
+    "hash": "2d5d8b618cfa7f9fdda8da27e894a441"
+   },
+   "C8_A_PersonaBlackWoman": {
+    "ad": "120252992662690104",
+    "creative": "1471375986061885",
+    "hash": "49b0152b2c6d5a63b2ee6ddf18c3e3e1"
+   },
+   "C8_A_PersonaAsianWoman": {
+    "ad": "120252992664290104",
+    "creative": "2160517928167551",
+    "hash": "ddc8276149db8db950c19e5e75b0710e"
+   },
+   "C8_A_PersonaLatina": {
+    "ad": "120252992665640104",
+    "creative": "1138915928779165",
+    "hash": "bb97e2c80acd366db2386ad14cf79671"
+   },
+   "C8_A_PersonaDad": {
+    "ad": "120252992666750104",
+    "creative": "1172886158623657",
+    "hash": "d6aed149c6c51e9f29a2aee558b21c04"
+   }
+  }
  }
 }

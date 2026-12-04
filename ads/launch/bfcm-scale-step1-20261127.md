@@ -198,3 +198,9 @@ Notes: I4 scene is AI-generated with no people and the real board (stand and lea
 - B1c (ads/iterations/brick/B1c_never_the_toys.png): bigger label chips, red hand-drawn circle on left face, CTA "CHRISTMAS SALE · BUY 2, GET 1 FREE →" (true seasonal label only, no countdown/scarcity). Still NOT in Meta.
 - B1d (ads/iterations/brick/B1d_never_the_toys.png): B1c + five small illustrative cogs above/around the right figure's head (thinking/cognition). Still NOT in Meta.
 - B1 BUILT in Meta (PAUSED): ad C7_A_B1NeverTheToys id 120252992562960104, creative 1129821433151476, in R6_C7_ImageWave1 (adset 120252992102480104, PAUSED). Image = B1d. Copy/headline/description = exact L1_Dec (verified identical), link PDP A offer-a, CTA SHOP_NOW, UTM tags. C7 now has 6 final ads (P2, G1, G2, I3b, I1Xmas, B1). Nothing launched; awaiting "launch".
+
+## 2026-12-04 — Persona ad set built (PAUSED) + advertiser/payer audit
+- R6_C8_PersonaWave ad set 120252992655620104 in CBO 120252959336660104: PAUSED, floor £10/day, US/CA/AU 28–65, purchase goal, identity 1868951267674263 attached as beneficiary+payer.
+- 6 PAUSED ads, same L1_Dec copy/headline/description (verified identical), PDP A offer-a, Page 1508787922308138: C8_A_PersonaBlonde 120252992658970104, Redhead 120252992660680104, BlackWoman 120252992662690104, AsianWoman 120252992664290104, Latina 120252992665640104, Dad 120252992666750104. Images: ads/iterations/persona/P_*.png (1080x1350, from persona_*.png). Control = live C6_A_L1Dec.
+- Advertiser audit across all 46 account ad sets: 8 R6 ad sets (C1–C8) already correct; 38 older paused R1–R5/A1–A5 ad sets had none (4 carried the Australia "without verified identities" warning). Set beneficiary+payer=1868951267674263 on all 38 (additive only, statuses untouched, all still paused). Re-audit: 0 unset, 0 issues_info, no non-R6 ad set active.
+- Persona images are AI-generated people: possible AI-content label by Meta.
