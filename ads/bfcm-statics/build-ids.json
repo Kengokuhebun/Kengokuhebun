@@ -241,28 +241,60 @@
  },
  "wave1_images": {
   "hashes": {
-   "C7_A_I1Circle": "db74390434f3d9490c2b84d1ccb679f2",
-   "C7_A_I2Definition": "ef17962896aaf2319feb6f47b5e8941f",
-   "C7_A_I3Diagram": "a0a0a19d1a144301dbd04504583a8eea",
-   "C7_A_I4Headline": "0609e76b6d640face6f9e58a63b09898"
+   "C7_A_I1CircleXmas": "c43705796e157417a6f8c74cda8021f7",
+   "C7_A_G1PainCard": "9c0a444ecf7628d67f46efdaaa447e5b",
+   "C7_A_I3WhyIpadWins": "76bbae90d723b875c74c5c7aa457db53",
+   "C7_A_P2TwoGlows": "77b947efc5c6740b414cf71a8c37fcaa",
+   "C7_A_G2LedgerCard": "e64ac1b2ebad5eb3c24979150f6022c4"
+  },
+  "ads": {
+   "C7_A_I1CircleXmas": {
+    "ad": "120252992103300104",
+    "creative": "1756430752816816"
+   },
+   "C7_A_G1PainCard": {
+    "ad": "120252992103600104",
+    "creative": "1475892037990245"
+   },
+   "C7_A_I3WhyIpadWins": {
+    "ad": "120252992104410104",
+    "creative": "1685485443109285"
+   },
+   "C7_A_P2TwoGlows": {
+    "ad": "120252992105150104",
+    "creative": "1910234673723553"
+   },
+   "C7_A_G2LedgerCard": {
+    "ad": "120252992200590104",
+    "creative": "1161713286773977"
+   }
   },
   "adset": "120252992102480104",
-  "ads": {
-   "C7_A_I1Circle": {
-    "ad": "120252992103300104",
-    "creative": "1660412365768475"
+  "history": {
+   "hashes": {
+    "C7_A_I1Circle": "db74390434f3d9490c2b84d1ccb679f2",
+    "C7_A_I2Definition": "ef17962896aaf2319feb6f47b5e8941f",
+    "C7_A_I3Diagram": "a0a0a19d1a144301dbd04504583a8eea",
+    "C7_A_I4Headline": "0609e76b6d640face6f9e58a63b09898"
    },
-   "C7_A_I2Definition": {
-    "ad": "120252992103600104",
-    "creative": "1536287068371411"
-   },
-   "C7_A_I3Diagram": {
-    "ad": "120252992104410104",
-    "creative": "1705122758016187"
-   },
-   "C7_A_I4Headline": {
-    "ad": "120252992105150104",
-    "creative": "1473326234887286"
+   "adset": "120252992102480104",
+   "ads": {
+    "C7_A_I1Circle": {
+     "ad": "120252992103300104",
+     "creative": "1660412365768475"
+    },
+    "C7_A_I2Definition": {
+     "ad": "120252992103600104",
+     "creative": "1536287068371411"
+    },
+    "C7_A_I3Diagram": {
+     "ad": "120252992104410104",
+     "creative": "1705122758016187"
+    },
+    "C7_A_I4Headline": {
+     "ad": "120252992105150104",
+     "creative": "1473326234887286"
+    }
    }
   }
  }
