@@ -191,3 +191,7 @@ Notes: I4 scene is AI-generated with no people and the real board (stand and lea
 - New PAUSED ads in R6_C7_ImageWave1 (adset 120252992102480104): P2TwoGlows 120252992277930104, G1PainCard 120252992276390104, I3WhyIpadWins 120252992277060104, I1CircleXmas 120252992276130104, G2LedgerCard 120252992200590104. Same L1_Dec copy + PDP A link. Ad set PAUSED (verified). Awaiting "launch".
 - Persona images done (6/6) in ads/iterations/raw/persona_*.png; ad set NOT built yet.
 - Overview sheet: ads/iterations/wave1/EVERYTHING_IN_META_20261204.png (15 live ads C1–C6).
+
+## 2026-12-04 — B1 "IT WAS NEVER THE TOYS" (Barbie-ad adaptation), image only, NOT in Meta
+- ads/iterations/brick/B1_never_the_toys.png. Generic stud-free brick-style toy figure (no LEGO name/logo/stud). Left: drained zombie-like face + glowing tablet, "6 TOYS, SAME 5:40 PM IPAD". Right: cheerful figure drawing on glowing board, "1 GLOW HE MAKES HIMSELF". CTA "SWAP THE GLOW". "6 toys" illustrative, not a stat.
+- Raw gens: raw/raw2/raw3 in same folder. Awaiting user review before any Meta build.
