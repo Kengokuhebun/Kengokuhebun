@@ -195,3 +195,4 @@ Notes: I4 scene is AI-generated with no people and the real board (stand and lea
 ## 2026-12-04 — B1 "IT WAS NEVER THE TOYS" (Barbie-ad adaptation), image only, NOT in Meta
 - ads/iterations/brick/B1_never_the_toys.png. Generic stud-free brick-style toy figure (no LEGO name/logo/stud). Left: drained zombie-like face + glowing tablet, "6 TOYS, SAME 5:40 PM IPAD". Right: cheerful figure drawing on glowing board, "1 GLOW HE MAKES HIMSELF". CTA "SWAP THE GLOW". "6 toys" illustrative, not a stat.
 - Raw gens: raw/raw2/raw3 in same folder. Awaiting user review before any Meta build.
+- B1c (ads/iterations/brick/B1c_never_the_toys.png): bigger label chips, red hand-drawn circle on left face, CTA "CHRISTMAS SALE · BUY 2, GET 1 FREE →" (true seasonal label only, no countdown/scarcity). Still NOT in Meta.
