@@ -1,0 +1,6 @@
+[  0.0-  6.0] Watch this box cut. See how seamless that was? Now watch this one. That felt jarring. I call it
+[  6.0- 10.2] cutting the curve and it's one of the easiest ways to make transitions feel invisible. Here's how to
+[ 10.2- 15.2] do it. Take your first image and animate the scale with strong easing. Then parent your second image
+[ 15.2- 19.5] to the first so they show the same exact movement. Now find the point where your animation is moving
+[ 19.5- 24.9] the fastest. Right there. That's where you make the cut. For box style videos, add posterized time
+[ 24.9- 28.7] on top and set to 12 frames per second to get that organic choppy feel.

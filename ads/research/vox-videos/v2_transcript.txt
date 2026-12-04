@@ -1,0 +1,14 @@
+[  0.0-  2.1] What makes Voxie animations look so clean?
+[  2.4-  3.0] Let's break it down.
+[  3.6-  4.5] It's easy to go unnoticed,
+[  4.7-  6.6] but they have a layer of chromatic aberration
+[  6.6-  7.4] over everything.
+[  7.7-  8.5] Use this free plugin.
+[  8.9- 10.3] Frame rates always cut to around 12.
+[ 10.6- 12.3] Use the posterize time effect for this.
+[ 12.7- 14.7] Their animations have really smooth ease ends
+[ 14.7- 17.0] over a long period of time, like one to two seconds.
+[ 17.4- 18.9] They almost never use solid colors.
+[ 19.3- 20.6] Everything is mapped to a texture.
+[ 21.0- 23.4] I'm gonna be breaking down these Vox videos all week.
+[ 23.6- 26.0] So follow along and I'll release the files at the end.
