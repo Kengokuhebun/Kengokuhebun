@@ -197,3 +197,4 @@ Notes: I4 scene is AI-generated with no people and the real board (stand and lea
 - Raw gens: raw/raw2/raw3 in same folder. Awaiting user review before any Meta build.
 - B1c (ads/iterations/brick/B1c_never_the_toys.png): bigger label chips, red hand-drawn circle on left face, CTA "CHRISTMAS SALE · BUY 2, GET 1 FREE →" (true seasonal label only, no countdown/scarcity). Still NOT in Meta.
 - B1d (ads/iterations/brick/B1d_never_the_toys.png): B1c + five small illustrative cogs above/around the right figure's head (thinking/cognition). Still NOT in Meta.
+- B1 BUILT in Meta (PAUSED): ad C7_A_B1NeverTheToys id 120252992562960104, creative 1129821433151476, in R6_C7_ImageWave1 (adset 120252992102480104, PAUSED). Image = B1d. Copy/headline/description = exact L1_Dec (verified identical), link PDP A offer-a, CTA SHOP_NOW, UTM tags. C7 now has 6 final ads (P2, G1, G2, I3b, I1Xmas, B1). Nothing launched; awaiting "launch".
