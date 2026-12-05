@@ -1,0 +1,16 @@
+# Sound effects (all CC0 from Freesound, no attribution required; listed for provenance)
+- whoosh1: https://freesound.org/people/ironcross32/sounds/582896/ by ironcross32
+- whoosh2: https://freesound.org/people/Qvantor/sounds/877976/ by Qvantor
+- swoosh_short: https://freesound.org/people/migoreng1/sounds/786514/ by migoreng1
+- swoosh_long: https://freesound.org/people/adh.dreaming/sounds/632763/ by adh.dreaming
+- paper: https://freesound.org/people/afleetingspeck/sounds/140463/ by afleetingspeck
+- stamp1: https://freesound.org/people/I.fekry/sounds/470710/ by I.fekry
+- stamp2: https://freesound.org/people/eddies2000/sounds/448474/ by eddies2000
+- key: https://freesound.org/people/Nox_Sound/sounds/550340/ by Nox_Sound
+- tick: https://freesound.org/people/pbimal/sounds/534094/ by pbimal
+- scribble: https://freesound.org/people/JellyDaisies/sounds/761665/ by JellyDaisies
+- glitch: https://freesound.org/people/The-Sacha-Rush/sounds/657824/ by The-Sacha-Rush
+- pop: https://freesound.org/people/GammaGool/sounds/730488/ by GammaGool
+- tape: https://freesound.org/people/MilkyGacha/sounds/467721/ by MilkyGacha
+- wipe: https://freesound.org/people/polyn/sounds/540972/ by polyn
+- shutter: https://freesound.org/people/Kodack/sounds/271010/ by Kodack

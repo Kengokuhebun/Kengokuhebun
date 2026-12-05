@@ -15,3 +15,9 @@ What changed (per EVALUATION-v1-vs-vox-references.md):
 - Textures: Resource Boy crumpled paper (light overlay everywhere, heavy/dark as bases), hand-drawn arrows, plus the earlier tape/torn/glitch packs. These packs stay OUT of git (licence); engine paths point to the session scratchpad.
 Measured vs reference v3 (same method): detail coverage 0.51 / 0.47 vs 0.34 (paper texture inflates this), edge density 0.107 / 0.101 vs 0.103, motion 16.4 / 17.6 vs 14.5. v1 was 0.23 / 0.06 / 5.1.
 Still not done: human watch/listen, a licensed or Pixabay music swap if the synth bed sounds cheap, claims sign-off. Known nits: hexagon montage tiles are small; the dinosaur board still shows its "FREE" ribbon; captions are char-timed (+/- ~0.15 s), not forced-aligned.
+
+## v3 (2026-12-05) — renders/glowling_vox3_V1..V5.mp4 (supersede v2)
+- Drained brick figure now drops in at the start of "You hate that it works" and stays through "You hand it over anyway" (~3.3 s on screen, was under 1 s), placed lower so it does not collide with the headline.
+- Sound design added: ~100 timed effects per video (whoosh on every scene cut aligned to the cut, stamp thumps on impact, paper slides and tape on photos, typewriter-key clicks on every flip-counter change, scribble on highlighter and strike-throughs, shutter clicks on the parent montage, glitch on the turn, cloth wipe on the callback, soft pops on headlines/pills). SFX sit ~11 dB under the narration; Whisper check on the final mixes still 0.97-0.98.
+- SFX source: Freesound, CC0 only (commercial use OK, no attribution needed); provenance in sfx/CREDITS.md; single hits cut and normalised by sfx/prep_sfx.py. Audition file: sfx/SFX-AUDITION.mp3.
+- BBC Sound Effects archive was checked and NOT used: its free licence covers personal/educational/research use only; ads need a paid licence.

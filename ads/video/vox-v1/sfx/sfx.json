@@ -1,0 +1,107 @@
+{
+ "whoosh1": {
+  "src": "https://freesound.org/people/ironcross32/sounds/582896/",
+  "user": "ironcross32",
+  "license": "CC0",
+  "len": 0.85,
+  "peak_s": 0.06
+ },
+ "whoosh2": {
+  "src": "https://freesound.org/people/Qvantor/sounds/877976/",
+  "user": "Qvantor",
+  "license": "CC0",
+  "len": 0.85,
+  "peak_s": 0.1
+ },
+ "swoosh_short": {
+  "src": "https://freesound.org/people/migoreng1/sounds/786514/",
+  "user": "migoreng1",
+  "license": "CC0",
+  "len": 0.3,
+  "peak_s": 0.18
+ },
+ "swoosh_long": {
+  "src": "https://freesound.org/people/adh.dreaming/sounds/632763/",
+  "user": "adh.dreaming",
+  "license": "CC0",
+  "len": 1.2,
+  "peak_s": 0.07
+ },
+ "paper": {
+  "src": "https://freesound.org/people/afleetingspeck/sounds/140463/",
+  "user": "afleetingspeck",
+  "license": "CC0",
+  "len": 0.6,
+  "peak_s": 0.09
+ },
+ "stamp1": {
+  "src": "https://freesound.org/people/I.fekry/sounds/470710/",
+  "user": "I.fekry",
+  "license": "CC0",
+  "len": 0.6,
+  "peak_s": 0.07
+ },
+ "stamp2": {
+  "src": "https://freesound.org/people/eddies2000/sounds/448474/",
+  "user": "eddies2000",
+  "license": "CC0",
+  "len": 0.6,
+  "peak_s": 0.04
+ },
+ "key": {
+  "src": "https://freesound.org/people/Nox_Sound/sounds/550340/",
+  "user": "Nox_Sound",
+  "license": "CC0",
+  "len": 0.16,
+  "peak_s": 0.02
+ },
+ "tick": {
+  "src": "https://freesound.org/people/pbimal/sounds/534094/",
+  "user": "pbimal",
+  "license": "CC0",
+  "len": 0.25,
+  "peak_s": 0.03
+ },
+ "scribble": {
+  "src": "https://freesound.org/people/JellyDaisies/sounds/761665/",
+  "user": "JellyDaisies",
+  "license": "CC0",
+  "len": 0.39,
+  "peak_s": 0.07
+ },
+ "glitch": {
+  "src": "https://freesound.org/people/The-Sacha-Rush/sounds/657824/",
+  "user": "The-Sacha-Rush",
+  "license": "CC0",
+  "len": 0.6,
+  "peak_s": 0.09
+ },
+ "pop": {
+  "src": "https://freesound.org/people/GammaGool/sounds/730488/",
+  "user": "GammaGool",
+  "license": "CC0",
+  "len": 0.3,
+  "peak_s": 0.05
+ },
+ "tape": {
+  "src": "https://freesound.org/people/MilkyGacha/sounds/467721/",
+  "user": "MilkyGacha",
+  "license": "CC0",
+  "len": 0.43,
+  "peak_s": 0.07
+ },
+ "wipe": {
+  "src": "https://freesound.org/people/polyn/sounds/540972/",
+  "user": "polyn",
+  "license": "CC0",
+  "len": 0.9,
+  "peak_s": 0.18
+ },
+ "shutter": {
+  "src": "https://freesound.org/people/Kodack/sounds/271010/",
+  "user": "Kodack",
+  "license": "CC0",
+  "len": 0.45,
+  "peak_s": 0.05
+ }
+}

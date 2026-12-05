@@ -91,7 +91,7 @@ def build(v):
         base(S("b3"),S("b4"),img="pain_cold_a_ht.jpg",kb=(1.0,1.14,0,0,0,0))
         add("flip",S("b3"),S("b4"),vals=[(0,"5:38"),(S("b3")+.25,"5:39"),(W("b3","5:40")+.05,"5:40")],br=True,brc="#efe5cf",x=90,y=Y(250),w=900,fs=150,anim="pop")
     base(S("b4"),S("b6"),img="pain_cold_b_ht.jpg",kb=(1.05,1.25,0,0,0,60))
-    add("photo",W("b4","works")-.1,S("b5"),root="A",img="zombie.jpg",x=560,y=Y(260),w=420,h=520,rot=5,anim="drop",tape=True)
+    add("photo",S("b4")-.15,S("b6"),root="A",img="zombie.jpg",x=500,y=Y(700),w=480,h=560,rot=5,anim="drop",tape=True,dur=.35)
     add("head",W("b5","over"),S("b6"),html='You hand it over<br><span class="hl"><i>anyway.</i></span>',x=60,y=Y(300),w=960,fs=100,plate=True,anim="pop",hlT=W("b5","anyway"),align="center")
     # turn
     add("glitch",S("b6"),S("b6")+0.33,img="g1.jpg",anim="fade",dur=.05)

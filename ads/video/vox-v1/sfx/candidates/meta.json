@@ -1,0 +1,394 @@
+{
+ "candidates/whoosh_789840.mp3": {
+  "kind": "whoosh",
+  "id": "789840",
+  "user": "FartCTO",
+  "dur": 0.58,
+  "page": "https://freesound.org/people/FartCTO/sounds/789840/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/whoosh_877976.mp3": {
+  "kind": "whoosh",
+  "id": "877976",
+  "user": "Qvantor",
+  "dur": 0.91,
+  "page": "https://freesound.org/people/Qvantor/sounds/877976/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/whoosh_582896.mp3": {
+  "kind": "whoosh",
+  "id": "582896",
+  "user": "ironcross32",
+  "dur": 0.89,
+  "page": "https://freesound.org/people/ironcross32/sounds/582896/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/whoosh_528764.mp3": {
+  "kind": "whoosh",
+  "id": "528764",
+  "user": "lartti",
+  "dur": 3.89,
+  "page": "https://freesound.org/people/lartti/sounds/528764/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/swoosh_704396.mp3": {
+  "kind": "swoosh",
+  "id": "704396",
+  "user": "joedeshon",
+  "dur": 16.03,
+  "page": "https://freesound.org/people/joedeshon/sounds/704396/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/swoosh_786514.mp3": {
+  "kind": "swoosh",
+  "id": "786514",
+  "user": "migoreng1",
+  "dur": 0.34,
+  "page": "https://freesound.org/people/migoreng1/sounds/786514/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/swoosh_856168.mp3": {
+  "kind": "swoosh",
+  "id": "856168",
+  "user": "brktkrgll",
+  "dur": 3.03,
+  "page": "https://freesound.org/people/brktkrgll/sounds/856168/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/swoosh_632763.mp3": {
+  "kind": "swoosh",
+  "id": "632763",
+  "user": "adh.dreaming",
+  "dur": 1.54,
+  "page": "https://freesound.org/people/adh.dreaming/sounds/632763/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/paper_157883.mp3": {
+  "kind": "paper",
+  "id": "157883",
+  "user": "Veridiansunrise",
+  "dur": 83.52,
+  "page": "https://freesound.org/people/Veridiansunrise/sounds/157883/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/paper_140463.mp3": {
+  "kind": "paper",
+  "id": "140463",
+  "user": "afleetingspeck",
+  "dur": 8.14,
+  "page": "https://freesound.org/people/afleetingspeck/sounds/140463/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/paper_451411.mp3": {
+  "kind": "paper",
+  "id": "451411",
+  "user": "kyles",
+  "dur": 92.26,
+  "page": "https://freesound.org/people/kyles/sounds/451411/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/paper_842492.mp3": {
+  "kind": "paper",
+  "id": "842492",
+  "user": "khenshom",
+  "dur": 42.82,
+  "page": "https://freesound.org/people/khenshom/sounds/842492/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/stamp_448474.mp3": {
+  "kind": "stamp",
+  "id": "448474",
+  "user": "eddies2000",
+  "dur": 5.28,
+  "page": "https://freesound.org/people/eddies2000/sounds/448474/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/stamp_470710.mp3": {
+  "kind": "stamp",
+  "id": "470710",
+  "user": "I.fekry",
+  "dur": 1.62,
+  "page": "https://freesound.org/people/I.fekry/sounds/470710/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/stamp_461888.mp3": {
+  "kind": "stamp",
+  "id": "461888",
+  "user": "15FPanska_KristynaHaupt",
+  "dur": 15.62,
+  "page": "https://freesound.org/people/15FPanska_KristynaHaupt/sounds/461888/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/stamp_609250.mp3": {
+  "kind": "stamp",
+  "id": "609250",
+  "user": "Aemyn",
+  "dur": 508.06,
+  "page": "https://freesound.org/people/Aemyn/sounds/609250/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/flip_609250.mp3": {
+  "kind": "flip",
+  "id": "609250",
+  "user": "Aemyn",
+  "dur": 508.06,
+  "page": "https://freesound.org/people/Aemyn/sounds/609250/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/typewriter_335898.mp3": {
+  "kind": "typewriter",
+  "id": "335898",
+  "user": "PerMagnusLindborg",
+  "dur": 11.15,
+  "page": "https://freesound.org/people/PerMagnusLindborg/sounds/335898/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/typewriter_550340.mp3": {
+  "kind": "typewriter",
+  "id": "550340",
+  "user": "Nox_Sound",
+  "dur": 8.71,
+  "page": "https://freesound.org/people/Nox_Sound/sounds/550340/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/typewriter_360604.mp3": {
+  "kind": "typewriter",
+  "id": "360604",
+  "user": "cabled_mess",
+  "dur": 24.36,
+  "page": "https://freesound.org/people/cabled_mess/sounds/360604/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/typewriter_562275.mp3": {
+  "kind": "typewriter",
+  "id": "562275",
+  "user": "oliwoli",
+  "dur": 55.85,
+  "page": "https://freesound.org/people/oliwoli/sounds/562275/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/scribble_761665.mp3": {
+  "kind": "scribble",
+  "id": "761665",
+  "user": "JellyDaisies",
+  "dur": 0.46,
+  "page": "https://freesound.org/people/JellyDaisies/sounds/761665/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/scribble_451647.mp3": {
+  "kind": "scribble",
+  "id": "451647",
+  "user": "toddcircle",
+  "dur": 29.74,
+  "page": "https://freesound.org/people/toddcircle/sounds/451647/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/scribble_561312.mp3": {
+  "kind": "scribble",
+  "id": "561312",
+  "user": "jay_mar",
+  "dur": 47.06,
+  "page": "https://freesound.org/people/jay_mar/sounds/561312/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/scribble_461703.mp3": {
+  "kind": "scribble",
+  "id": "461703",
+  "user": "leonelmail",
+  "dur": 3.89,
+  "page": "https://freesound.org/people/leonelmail/sounds/461703/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/glitch_657824.mp3": {
+  "kind": "glitch",
+  "id": "657824",
+  "user": "The-Sacha-Rush",
+  "dur": 0.94,
+  "page": "https://freesound.org/people/The-Sacha-Rush/sounds/657824/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/glitch_474686.mp3": {
+  "kind": "glitch",
+  "id": "474686",
+  "user": "The-Sacha-Rush",
+  "dur": 4.05,
+  "page": "https://freesound.org/people/The-Sacha-Rush/sounds/474686/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/glitch_881747.mp3": {
+  "kind": "glitch",
+  "id": "881747",
+  "user": "Qvantor",
+  "dur": 1.01,
+  "page": "https://freesound.org/people/Qvantor/sounds/881747/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/glitch_200176.mp3": {
+  "kind": "glitch",
+  "id": "200176",
+  "user": "waveplaySFX",
+  "dur": 10.11,
+  "page": "https://freesound.org/people/waveplaySFX/sounds/200176/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/pop_454107.mp3": {
+  "kind": "pop",
+  "id": "454107",
+  "user": "kyles",
+  "dur": 21.43,
+  "page": "https://freesound.org/people/kyles/sounds/454107/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/pop_730488.mp3": {
+  "kind": "pop",
+  "id": "730488",
+  "user": "GammaGool",
+  "dur": 0.43,
+  "page": "https://freesound.org/people/GammaGool/sounds/730488/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/pop_541352.mp3": {
+  "kind": "pop",
+  "id": "541352",
+  "user": "JoshuaPomeroy",
+  "dur": 0.1,
+  "page": "https://freesound.org/people/JoshuaPomeroy/sounds/541352/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/pop_72104.mp3": {
+  "kind": "pop",
+  "id": "72104",
+  "user": "dustkut",
+  "dur": 5.49,
+  "page": "https://freesound.org/people/dustkut/sounds/72104/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/tape_467721.mp3": {
+  "kind": "tape",
+  "id": "467721",
+  "user": "MilkyGacha",
+  "dur": 1.06,
+  "page": "https://freesound.org/people/MilkyGacha/sounds/467721/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/tape_455680.mp3": {
+  "kind": "tape",
+  "id": "455680",
+  "user": "kyles",
+  "dur": 75.05,
+  "page": "https://freesound.org/people/kyles/sounds/455680/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/tape_274744.mp3": {
+  "kind": "tape",
+  "id": "274744",
+  "user": "ameslynn",
+  "dur": 92.66,
+  "page": "https://freesound.org/people/ameslynn/sounds/274744/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/tape_118612.mp3": {
+  "kind": "tape",
+  "id": "118612",
+  "user": "krb21",
+  "dur": 24.5,
+  "page": "https://freesound.org/people/krb21/sounds/118612/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/wipe_540972.mp3": {
+  "kind": "wipe",
+  "id": "540972",
+  "user": "polyn",
+  "dur": 5.62,
+  "page": "https://freesound.org/people/polyn/sounds/540972/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/wipe_204349.mp3": {
+  "kind": "wipe",
+  "id": "204349",
+  "user": "Moonlight%20Dancer",
+  "dur": 36.26,
+  "page": "https://freesound.org/people/Moonlight%20Dancer/sounds/204349/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/wipe_505171.mp3": {
+  "kind": "wipe",
+  "id": "505171",
+  "user": "mitchanary",
+  "dur": 25.8,
+  "page": "https://freesound.org/people/mitchanary/sounds/505171/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/wipe_844975.mp3": {
+  "kind": "wipe",
+  "id": "844975",
+  "user": "takareads",
+  "dur": 36.02,
+  "page": "https://freesound.org/people/takareads/sounds/844975/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/shutter_579884.mp3": {
+  "kind": "shutter",
+  "id": "579884",
+  "user": "yfjesse",
+  "dur": 4.55,
+  "page": "https://freesound.org/people/yfjesse/sounds/579884/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/shutter_854742.mp3": {
+  "kind": "shutter",
+  "id": "854742",
+  "user": "justamudkip",
+  "dur": 52.18,
+  "page": "https://freesound.org/people/justamudkip/sounds/854742/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/shutter_271010.mp3": {
+  "kind": "shutter",
+  "id": "271010",
+  "user": "Kodack",
+  "dur": 1.59,
+  "page": "https://freesound.org/people/Kodack/sounds/271010/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/shutter_376205.mp3": {
+  "kind": "shutter",
+  "id": "376205",
+  "user": "jdaniel1999",
+  "dur": 2.47,
+  "page": "https://freesound.org/people/jdaniel1999/sounds/376205/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/tick_733929.mp3": {
+  "kind": "tick",
+  "id": "733929",
+  "user": "JJTaynos",
+  "dur": 67.03,
+  "page": "https://freesound.org/people/JJTaynos/sounds/733929/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/tick_412751.mp3": {
+  "kind": "tick",
+  "id": "412751",
+  "user": "blukotek",
+  "dur": 7.94,
+  "page": "https://freesound.org/people/blukotek/sounds/412751/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/tick_534094.mp3": {
+  "kind": "tick",
+  "id": "534094",
+  "user": "pbimal",
+  "dur": 0.52,
+  "page": "https://freesound.org/people/pbimal/sounds/534094/",
+  "license": "CC0 (search filtered)"
+ },
+ "candidates/tick_42139.mp3": {
+  "kind": "tick",
+  "id": "42139",
+  "user": "fauxpress",
+  "dur": 9.14,
+  "page": "https://freesound.org/people/fauxpress/sounds/42139/",
+  "license": "CC0 (search filtered)"
+ }
+}
