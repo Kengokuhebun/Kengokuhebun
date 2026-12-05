@@ -1,0 +1,6 @@
+# Vox-style video v1: five hook cuts (built 2026-12-05)
+Files: renders/glowling_vox_V1..V5.mp4 (1080x1920, 24 fps picture posterised to 12 fps, RGB split + grain). Voice: Kokoro-82M (open source) locally; V1 = US female (af_heart), V2-V5 = British male (bm_george). Music: synthesized marimba bed (music/), ducked under the voice. Engine: engine/ (HTML timeline -> frames -> ffmpeg), sentence timings in build/sentences.json.
+V1 L1 hook faithful (first person) | V2 L1 hook third person | V3 L1 setup-only (fully true) | V4 FS2 "heads-up" hook | V5 number-first ($847).
+Assets: real photos = the existing ad/PDP images (V1_selfie-sticky crops, p7 close-up); generated cut-outs (kit, easel, tiles, tablet, cloth) in assets/. Resource Boy torn paper/tape/glitch packs are used in the renders but NOT stored in the repo (licence).
+QA done: Whisper transcript of each final mp4 vs script similarity 0.97-0.98. Frame sheets reviewed. Not done: human listen/watch, claims sign-off.
+Known weaknesses: sparse composition in places (lots of parchment), tablet/tiles/cloth are stock-style generated objects, "illustration" dino overlay sits on a board photo that already shows a CREATE drawing, some stamps overlap, V1 persona voice/claim, tape pieces subtle.
