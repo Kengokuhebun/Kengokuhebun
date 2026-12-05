@@ -216,3 +216,7 @@ Notes: I4 scene is AI-generated with no people and the real board (stand and lea
 - C3_A_FreeShipFS2: GBP 159 lifetime in CBO, 1 purchase, ROAS 0.34 (fails purchase rule).
 - C4_E_OfferEProven: GBP 34.39, 13 clicks, 0 ATC (kill rule).
 Their ad sets stay live with their other ads (C3: FreeShipProven; C4: OrigO2). See ads/reads/read-20261205-cbo.md.
+
+## 2026-12-05 18:00 UTC — Australia check (scheduled, read-only)
+- All 9 R6 CBO ad sets (C1-C9): issues_info empty; the "Universal regulation ads targeting regulated countries (Australia) without verified identities" warning has cleared.
+- Australia is delivering: Dec 3-5 GBP 12.94, 209 impressions, 8 clicks, 2 ATC, 0 purchases (159 of those impressions today, GBP 8.56). CA GBP 44.22 / 1 purchase; US GBP 336.15 / 6 purchases (Meta-attributed). No targeting changed.
