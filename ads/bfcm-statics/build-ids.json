@@ -328,5 +328,110 @@
     "hash": "d6aed149c6c51e9f29a2aee558b21c04"
    }
   }
+ },
+ "vox_video_c9": {
+  "adset": "120252994306820104",
+  "ads": {
+   "C9_A_VoxV1_L1Faithful": {
+    "ad": "120252994307450104",
+    "creative": "1667748655079281",
+    "video": "2227921798068713"
+   },
+   "C9_A_VoxV2_L1ThirdPerson": {
+    "ad": "120252994308180104",
+    "creative": "27278914075139429",
+    "video": "1467764311489639"
+   },
+   "C9_A_VoxV3_SetupOnly": {
+    "ad": "120252994308580104",
+    "creative": "4564406253704867",
+    "video": "1788413478886203"
+   },
+   "C9_A_VoxV4_HeadsUp": {
+    "ad": "120252994309600104",
+    "creative": "1143177285160015",
+    "video": "1724577402576111"
+   },
+   "C9_A_VoxV5_NumberFirst": {
+    "ad": "120252994310750104",
+    "creative": "1116274851449124",
+    "video": "1679766503601514"
+   }
+  },
+  "c7_i3_replacement": "120252994311880104"
+ },
+ "c7c8_multiads_optout_rebuild": {
+  "C7_A_G2LedgerCard_v2": {
+   "ad": "120252994318130104",
+   "creative": "30064449069815048",
+   "adset": "120252992102480104",
+   "replaces": "C7_A_G2LedgerCard"
+  },
+  "C7_A_I1CircleXmas_v2": {
+   "ad": "120252994318720104",
+   "creative": "1495049989388584",
+   "adset": "120252992102480104",
+   "replaces": "C7_A_I1CircleXmas"
+  },
+  "C7_A_G1PainCard_v2": {
+   "ad": "120252994319710104",
+   "creative": "1702787338128392",
+   "adset": "120252992102480104",
+   "replaces": "C7_A_G1PainCard"
+  },
+  "C7_A_I3WhyIpadWins_v3": {
+   "ad": "120252994321070104",
+   "creative": "1944635093186666",
+   "adset": "120252992102480104",
+   "replaces": "C7_A_I3WhyIpadWins"
+  },
+  "C7_A_P2TwoGlows_v2": {
+   "ad": "120252994322950104",
+   "creative": "1145873658074686",
+   "adset": "120252992102480104",
+   "replaces": "C7_A_P2TwoGlows"
+  },
+  "C7_A_B1NeverTheToys_v2": {
+   "ad": "120252994325120104",
+   "creative": "1160888580011919",
+   "adset": "120252992102480104",
+   "replaces": "C7_A_B1NeverTheToys"
+  },
+  "C8_A_PersonaBlonde_v2": {
+   "ad": "120252994327660104",
+   "creative": "1167788959131393",
+   "adset": "120252992655620104",
+   "replaces": "C8_A_PersonaBlonde"
+  },
+  "C8_A_PersonaRedhead_v2": {
+   "ad": "120252994329670104",
+   "creative": "1868436214282382",
+   "adset": "120252992655620104",
+   "replaces": "C8_A_PersonaRedhead"
+  },
+  "C8_A_PersonaBlackWoman_v2": {
+   "ad": "120252994333520104",
+   "creative": "1870055767516056",
+   "adset": "120252992655620104",
+   "replaces": "C8_A_PersonaBlackWoman"
+  },
+  "C8_A_PersonaAsianWoman_v2": {
+   "ad": "120252994336740104",
+   "creative": "1550173536981378",
+   "adset": "120252992655620104",
+   "replaces": "C8_A_PersonaAsianWoman"
+  },
+  "C8_A_PersonaLatina_v2": {
+   "ad": "120252994339780104",
+   "creative": "2953025528412855",
+   "adset": "120252992655620104",
+   "replaces": "C8_A_PersonaLatina"
+  },
+  "C8_A_PersonaDad_v2": {
+   "ad": "120252994343900104",
+   "creative": "2300698564157083",
+   "adset": "120252992655620104",
+   "replaces": "C8_A_PersonaDad"
+  }
  }
 }
