@@ -17,3 +17,6 @@ These are NOT ads. v1/v2 are editor tutorials (After Effects) on how Vox animati
 ## Cautions
 - Style only. No Vox name/logo, no copyrighted footage (v1 uses a stock White House photo; v3 uses stock people).
 - Our scripts/claims stay brand-true: no fake stats/doctors, no scarcity beyond the real Christmas Sale label, real product photos only.
+
+## Style kit received (2026-12-05) — Resource Boy packs (NOT in repo: licence forbids uploading source files to repositories)
+Transparent Tape (100 PNG, transparent), Glitch Overlays (200 JPG, black bg, 3840x2160, screen-blend), Torn Paper (106 PNG, transparent). Kept in session scratchpad only. style_test_5s.mp4 = rendered test (12 fps posterize, long ease/overshoot drop-ins, torn strip + tape + polaroid + ink stamp, grain, RGB split); a rendered output, not a source file.
