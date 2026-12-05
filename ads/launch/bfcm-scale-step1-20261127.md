@@ -211,3 +211,8 @@ Notes: I4 scene is AI-generated with no people and the real board (stand and lea
 - The older C7/C8 creatives had all 83 features off but no multi-advertiser opt-out set, so 12 were recreated with the opt-out as *_v2 ads (C7_A_I3WhyIpadWins_v3 replaces the I3 ad stuck on Meta "Ad processing error"). Originals and the 4 retired C7 ads stay PAUSED (never switch on).
 - Activated: ad sets C7, C8, C9 + 17 new ads. Read-back: 9 ad sets ACTIVE, identity attached on all, no issues; 32 active ads (new ones PENDING_REVIEW). CBO budget unchanged at GBP 150/day; floors now 8 x GBP 10 = GBP 80 committed.
 - Live C1-C6 ads also lack an explicit multi-advertiser opt-out (not changed: replacing live ads resets learning; flagged to user).
+
+## 2026-12-05 — Paused (user: "Pause")
+- C3_A_FreeShipFS2: GBP 159 lifetime in CBO, 1 purchase, ROAS 0.34 (fails purchase rule).
+- C4_E_OfferEProven: GBP 34.39, 13 clicks, 0 ATC (kill rule).
+Their ad sets stay live with their other ads (C3: FreeShipProven; C4: OrigO2). See ads/reads/read-20261205-cbo.md.
