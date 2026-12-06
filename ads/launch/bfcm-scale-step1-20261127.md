@@ -232,3 +232,10 @@ Their ad sets stay live with their other ads (C3: FreeShipProven; C4: OrigO2). S
 - daily_min_spend_target cleared on R6_C1_Kids_PageA, R6_C2_Kids_PageE, R6_C3_FreeShip_PageA, R6_C4_Original_PageE, R6_C5_Listicle (read-back: none). C6 never had one.
 - Kept GBP 10/day floors on R6_C7_ImageWave1, R6_C8_PersonaWave, R6_C9_VoxVideo until their day-3 read (check-in scheduled 2026-12-08 16:05 UTC; no change without user approval).
 - CBO budget unchanged GBP 150/day. Read at the time: CBO Dec 3-6 GBP 542.67, 10 purchases, ROAS 1.06; today 1.21.
+
+## 2026-12-06 evening — consolidation + new cells (user: "Go"; see ads/reads/read-20261206-winners-and-duplicates.md)
+- Paused duplicates: C6_A_L1Dec (same image+copy as the proof-stack post running as C6_A_OldL1) and C5_LST_OrigH1 (same image+copy, 0 ATC).
+- New R6_C10_NeonPillsDec 120253018353120104 (28-65): C10_A_RedPillDec, C10_A_WhitePillDec = December versions of the BF red-pill (lifetime CPA £16.64, ROAS 3.61) and black-neon (CPA £19.25, ROAS 2.89) images, built from BF_img2_nobf_base.jpg with a "Christmas Sale" pill only (no Black Friday/Cyber Monday wording, no deadline). L1 copy, PDP A.
+- New R6_C11_Age55_64 120253018353880104 (ages 55-64 only; lifetime 55-64 ROAS 1.98 vs 65+ 1.42): C11_A_ProofStackPost (post ..._122109282501557480, the all-time winner with its social proof), C11_A_KidsPost (..._122109430941557480), C11_A_FreeShipPost (..._122108910015557480), C11_A_RedPillDec.
+- Both ad sets: identity 1868951267674263 advertiser+payer, floor £10/day, purchase goal, US/CA/AU. All 6 creatives: 83 enhancements OPT_OUT + multi-advertiser ads OPT_OUT (read back). Activated.
+- Scaling to cost cap stays deferred until ~100 purchases.

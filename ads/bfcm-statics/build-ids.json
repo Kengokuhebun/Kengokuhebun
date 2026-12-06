@@ -433,5 +433,34 @@
    "adset": "120252992655620104",
    "replaces": "C8_A_PersonaDad"
   }
+ },
+ "c10_c11_20261206": {
+  "paused": {
+   "C6_A_L1Dec": {
+    "success": true
+   },
+   "C5_LST_OrigH1": {
+    "success": true
+   }
+  },
+  "creatives": {
+   "RedPillDec": "2403426187063005",
+   "WhitePillDec": "2073832309993175",
+   "ProofStackPost": "2221605468755857",
+   "KidsPost": "1475008741488819",
+   "FreeShipPost": "2067682137254160"
+  },
+  "adsets": {
+   "R6_C10_NeonPillsDec": "120253018353120104",
+   "R6_C11_Age55_64": "120253018353880104"
+  },
+  "ads": {
+   "C10_A_RedPillDec": "120253018354320104",
+   "C10_A_WhitePillDec": "120253018354910104",
+   "C11_A_ProofStackPost": "120253018355390104",
+   "C11_A_KidsPost": "120253018355890104",
+   "C11_A_FreeShipPost": "120253018356600104",
+   "C11_A_RedPillDec": "120253018356900104"
+  }
  }
 }
