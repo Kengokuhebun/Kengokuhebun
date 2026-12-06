@@ -220,3 +220,10 @@ Their ad sets stay live with their other ads (C3: FreeShipProven; C4: OrigO2). S
 ## 2026-12-05 18:00 UTC — Australia check (scheduled, read-only)
 - All 9 R6 CBO ad sets (C1-C9): issues_info empty; the "Universal regulation ads targeting regulated countries (Australia) without verified identities" warning has cleared.
 - Australia is delivering: Dec 3-5 GBP 12.94, 209 impressions, 8 clicks, 2 ATC, 0 purchases (159 of those impressions today, GBP 8.56). CA GBP 44.22 / 1 purchase; US GBP 336.15 / 6 purchases (Meta-attributed). No targeting changed.
+
+## 2026-12-06 16:00 UTC — Day-3 read (scheduled); floors NOT yet removed (awaiting user confirmation)
+- CBO Dec 3-6 (Meta): GBP 531.96, 312 clicks, 105 ATC, 18 IC, 9 purchases, GBP 512.20, ROAS 0.96. Account total spend GBP 602.11.
+- Per cell ROAS: C3 0.82 (GBP 199; FS2 paused yesterday), C6 2.26 (66), C5 listicle 1.02 (53; Meta now counts 1 of the 2 Shopify listicle orders), C4 1.41 (50), C2 0.00 (49), C1 0.55 (49), C8 persona 0.00 (26), C7 image wave 2.16 (23; I1CircleXmas_v2 1 purchase), C9 video 0.00 (17).
+- Yesterday Dec 5 CBO ROAS 1.83 (GBP 127); today so far 0.72 (GBP 104).
+- Shopify reconciliation not possible: the Shopify connector is currently connected to a different store ("Orava", rme0i0-sa.myshopify.com), not Glowling. Did not switch stores.
+- Floors: C1-C5 still GBP 10/day (plus C7-C9 GBP 10 since Dec 5). Recommendation: remove C1-C5 floors now, keep C7-C9 floors until Dec 8.
