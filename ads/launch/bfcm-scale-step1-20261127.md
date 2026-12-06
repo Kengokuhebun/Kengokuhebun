@@ -227,3 +227,8 @@ Their ad sets stay live with their other ads (C3: FreeShipProven; C4: OrigO2). S
 - Yesterday Dec 5 CBO ROAS 1.83 (GBP 127); today so far 0.72 (GBP 104).
 - Shopify reconciliation not possible: the Shopify connector is currently connected to a different store ("Orava", rme0i0-sa.myshopify.com), not Glowling. Did not switch stores.
 - Floors: C1-C5 still GBP 10/day (plus C7-C9 GBP 10 since Dec 5). Recommendation: remove C1-C5 floors now, keep C7-C9 floors until Dec 8.
+
+## 2026-12-06 ~17:20 UTC — Floors removed on C1-C5 (user: "Yes go")
+- daily_min_spend_target cleared on R6_C1_Kids_PageA, R6_C2_Kids_PageE, R6_C3_FreeShip_PageA, R6_C4_Original_PageE, R6_C5_Listicle (read-back: none). C6 never had one.
+- Kept GBP 10/day floors on R6_C7_ImageWave1, R6_C8_PersonaWave, R6_C9_VoxVideo until their day-3 read (check-in scheduled 2026-12-08 16:05 UTC; no change without user approval).
+- CBO budget unchanged GBP 150/day. Read at the time: CBO Dec 3-6 GBP 542.67, 10 purchases, ROAS 1.06; today 1.21.
