@@ -1,0 +1,6 @@
+# Purchase timing read — 2026-12-07 (account time zone = UK/GMT; ET = UK-5, PT = UK-8)
+CBO Dec 3-7, purchases by hour (Meta, impression hour): 14:00-17:00 UK (9am-12pm ET) = 6; 23:00-03:00 UK (6-10pm ET) = 5; 04:00-13:00 UK (11pm-8am ET, US night) = 0. Spend in 04:00-12:00 UK ~£95 of £617 (15%) -> Meta already spends little overnight.
+Lifetime (81 purchases): peaks 16:00 UK / 11am ET (13 purchases on 4.5% of spend), 03:00 UK / 10pm ET (9), 23:00 UK / 6pm ET (8), 18:00 UK / 1pm ET (7); thin 04:00-12:00 UK.
+Shopify order timestamps Dec 3-5 (real purchase time, UTC=UK): 12:16, 13:21, 15:54, 16:34, 16:46, 17:04, 17:12, 18:47 and 00:31, 01:28, 02:55, 03:13, 03:40 -> same two windows (US late morning/lunch; US evening after kids' bedtime).
+Conclusion: the "one sale then a long gap" pattern is the US buyer day seen from the UK: the gap is US night (UK ~04:00-13:00). Not a pacing fault: the CBO spends every hour each day (no budget exhaustion); budget resets at UK midnight = 7pm ET, inside the evening window, which is fine.
+Not recommended now: dayparting needs a lifetime-budget campaign (can't be applied to this daily-budget CBO) and overnight spend is only ~15% and also covers Australia's evening (UK 06:00-11:00).
