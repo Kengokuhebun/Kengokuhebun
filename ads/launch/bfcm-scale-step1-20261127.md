@@ -239,3 +239,8 @@ Their ad sets stay live with their other ads (C3: FreeShipProven; C4: OrigO2). S
 - New R6_C11_Age55_64 120253018353880104 (ages 55-64 only; lifetime 55-64 ROAS 1.98 vs 65+ 1.42): C11_A_ProofStackPost (post ..._122109282501557480, the all-time winner with its social proof), C11_A_KidsPost (..._122109430941557480), C11_A_FreeShipPost (..._122108910015557480), C11_A_RedPillDec.
 - Both ad sets: identity 1868951267674263 advertiser+payer, floor £10/day, purchase goal, US/CA/AU. All 6 creatives: 83 enhancements OPT_OUT + multi-advertiser ads OPT_OUT (read back). Activated.
 - Scaling to cost cap stays deferred until ~100 purchases.
+
+## 2026-12-07 — Website urgency + low-stock (user: website only, incl. limited-stock banner in side cart)
+- Snippet: pdp/glowling/08-urgency-lowstock-PASTE.liquid (paste once as a Custom Liquid section in the Footer group). Changes: top bar -> "Christmas Sale ends soon · Low stock · Buy 2, Get 1 FREE"; offer box gets "Ends soon · Stock is low"; side cart gets a red "Low stock — order now / Christmas Sale ends soon. Stock is limited, so secure yours while it lasts." banner under the header. No ads changed.
+- Tested by injecting into the live offer-a page (Playwright): all three render; preview pdp/glowling/preview-urgency-lowstock.png. Not yet pasted live (theme edits are pasted by the user; Shopify connector is on another store).
+- Claims: "low stock" supplier-confirmed (user to keep proof); "ends soon" = sale must actually end by Christmas. No countdown, no delivery promise.

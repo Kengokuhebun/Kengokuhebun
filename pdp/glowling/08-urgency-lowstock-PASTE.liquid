@@ -1,0 +1,39 @@
+{% comment %}
+  Glowling: Christmas urgency + low stock (2026-12-07)
+  Paste ONCE into a "Custom Liquid" section in the FOOTER group (applies to every product template: default, offer-a, offer-b, offer-e).
+  Claims must stay true: "ends soon" = the Christmas Sale really ends by Christmas; "low stock" = supplier-confirmed (keep the proof).
+  To remove: delete this Custom Liquid section.
+{% endcomment %}
+<style>
+.gw-urg{display:flex;align-items:center;gap:10px;margin:10px 16px 2px;padding:10px 12px;border-radius:10px;background:#fdecea;border:1.5px solid #c8102e;color:#7d1410;font-size:13.5px;line-height:1.3}
+.gw-urg b{display:block;font-size:14.5px;color:#c8102e;margin-bottom:1px}
+.gw-urg-dot{flex:0 0 10px;height:10px;border-radius:50%;background:#c8102e;animation:gwUrgP 1.4s infinite}
+@keyframes gwUrgP{0%{box-shadow:0 0 0 0 rgba(200,16,46,.55)}70%{box-shadow:0 0 0 8px rgba(200,16,46,0)}100%{box-shadow:0 0 0 0 rgba(200,16,46,0)}}
+.gw-offer .gw-urg-line{display:block;margin-top:3px;font-size:12.5px;font-weight:800;color:#c8102e}
+</style>
+<script>
+(function(){
+  function run(){
+    var bar=document.getElementById('gw-bar');
+    if(bar && !bar.getAttribute('data-urg')){
+      bar.setAttribute('data-urg','1');
+      bar.innerHTML='🎄 <b>Christmas Sale ends soon</b> · Low stock · Buy 2, Get 1 FREE';
+    }
+    var offers=document.querySelectorAll('.gw-offer > div');
+    for(var i=0;i<offers.length;i++){
+      if(!offers[i].querySelector('.gw-urg-line')){
+        var s=document.createElement('span'); s.className='gw-urg-line'; s.textContent='Ends soon · Stock is low';
+        offers[i].appendChild(s);
+      }
+    }
+    var dr=document.getElementById('gw-dr'), dh=dr && dr.querySelector('.gw-dh');
+    if(dh && !document.getElementById('gw-urg')){
+      var u=document.createElement('div'); u.id='gw-urg'; u.className='gw-urg';
+      u.innerHTML='<span class="gw-urg-dot"></span><div><b>Low stock — order now</b>Christmas Sale ends soon. Stock is limited, so secure yours while it lasts.</div>';
+      dh.insertAdjacentElement('afterend',u);
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+  setTimeout(run,1500);
+})();
+</script>
