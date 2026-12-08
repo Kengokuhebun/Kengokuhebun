@@ -258,3 +258,10 @@ Their ad sets stay live with their other ads (C3: FreeShipProven; C4: OrigO2). S
 - C10 NeonPillsDec (day 2): GBP 34.90 / 10 ATC / 4 IC / 2 purch / ROAS 3.10. C11 Age55_64 (day 2): GBP 35.83 / 4 ATC / 2 IC / 1 purch / 0.68; ProofStackPost 4 clicks 0 ATC.
 - Age since Dec 5 (CBO): 55-64 GBP 159 / 8 purch / 2.76; 65+ GBP 350 / 5 / 0.71; 45-54 GBP 30 / 2 / 4.87.
 - Proposed (not done): pause C9; remove floors on C7 and C8; keep C10/C11 floors to Dec 9.
+
+## 2026-12-08 night — Lever 1: money behind the proven post + 55-64 (user: "Do 1 and 2 and leave 3")
+- New ad set R6_C12_ProofStackPost 120253057168360104 (ages 28-65, US/CA/AU, purchase goal, identity attached, floor GBP 25/day) with one ad C12_A_ProofStackPost 120253057168790104 = the all-time winning L1 post 1508787922308138_122109282501557480 (existing post, so its likes/comments/social proof carry; 83 enhancements + multi-advertiser OPT_OUT). Reason: that post produced 11 of the last 60 orders in 3 days at ~GBP 22 per order but received only GBP 17 in the R6 CBO.
+- C11 Age55_64 floor GBP 10 -> 25/day (55-64: GBP 219 / 10 purchases / GBP 22 each vs 65+ GBP 519 / 5 / GBP 104, Meta Dec 4-8).
+- Paused C6_A_OldL1 (same post, different ad set; fragmenting spend; C12 now carries it).
+- Floors now: C7 10, C8 10, C10 10, C11 25, C12 25 = GBP 80 of the GBP 150 CBO budget (53%); CBO budget unchanged. Review 2026-12-11: if C12 has spent ~GBP 75 with ROAS < ~1.0 / no purchases, cut its floor; if CPA < GBP 31, keep.
+- Not done (decision pending): capping age at 64 on the weak cells (65+ took 67% of spend at ROAS 0.71).
