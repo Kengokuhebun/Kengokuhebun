@@ -272,3 +272,8 @@ Their ad sets stay live with their other ads (C3: FreeShipProven; C4: OrigO2). S
 - Tested on live offer-a by injecting the snippet (Playwright, mobile 390 and desktop 1280): empty cart hidden -> add to cart shows wallets (3 iframes) -> qty change refreshes -> emptied hides; one container only; no JS errors; Checkout button still enabled. Previews: pdp/glowling/preview-sidecart-wallets-{mobile,desktop}.png. No payment was made.
 - Not tested: a real wallet payment (would create an order). After the user pastes it: re-run ads/tools/checkout_flow_test.js and watch wallet-paid share and ATC->IC for 2 days.
 - Lever 3 (delivery dates off + honest delivery line) deliberately left for the user to decide.
+
+## 2026-12-08 night — Lever 2 LIVE and verified
+- User pasted snippet 09 as a second Footer Custom Liquid (urgency snippet 08 kept) and saved. Live check on offer-a, mobile 390 and desktop 1280: #gw-wallets present once, visible, Shopify wallet iframes loaded, urgency banner still present once, Checkout securely enabled, no JS errors. Mobile screenshot shows Shop Pay + PayPal + Google Pay (the theme editor preview only showed Shop Pay; editor limitation).
+- Five-region checkout test (US/CA/AU/NZ/GB) after paste: 13 of 14 checks pass in every region (PDP add to cart, side cart, checkout reached, shipping shown, currency, express wallets, card fields, pay button, no errors/JS errors/failed requests). The only FAIL is no_delivery_date_on_shipping, which is the known lever-3 item (dates still on by user's choice: US/CA/GB "Thu 17 Dec-Thu 24 Dec", NZ "Fri 18 Dec-Tue 29 Dec").
+- Watch (2 days, to Dec 10): wallet-paid share of orders, ATC->IC rate, sessions->orders (human-only). Baseline human-only funnel Dec 4-8: 13.1% -> 59% -> 45%.
