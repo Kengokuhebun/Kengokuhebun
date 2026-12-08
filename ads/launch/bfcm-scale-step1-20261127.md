@@ -249,3 +249,12 @@ Their ad sets stay live with their other ads (C3: FreeShipProven; C4: OrigO2). S
 ## 2026-12-08 — Video cell floor removed (user: "Remove floor of video cell")
 - R6_C9_VoxVideo daily_min_spend_target cleared (was GBP 10/day). Cell data at the time: GBP 34 spent, 11 clicks, 0 ATC, 0 purchases since Dec 5. Ad set and ads stay ACTIVE (Meta can still serve them; nothing paused).
 - Floors still on: C7 ImageWave1, C8 PersonaWave, C10 NeonPillsDec, C11 Age55_64 (GBP 10/day each). CBO budget unchanged GBP 150/day. Day-3 check 2026-12-08 16:05 UTC still scheduled.
+
+## 2026-12-08 16:05 UTC — Day-3 check (scheduled); NO changes made, awaiting user
+- CBO since Dec 3: GBP 854.95, 19 purchases, GBP 1,041.49, ROAS 1.22, CPA GBP 45.00. Dec 7: ROAS 2.31 (ATC->IC 43%). Dec 8 so far (11am ET): GBP 86.06, 0 purchases, 18 ATC / 3 IC.
+- C7 ImageWave1 (since Dec 5): GBP 58.12 / 19 ATC / 5 IC / 3 purch / ROAS 2.58 -> advance rule met (I1CircleXmas_v2 GBP 57 / 3 purch / 2.61).
+- C8 PersonaWave: GBP 67.64 / 14 ATC / 3 IC / 2 purch / ROAS 1.41 -> advance rule met (Latina GBP 52 / 2 purch / 1.83; Blonde GBP 6).
+- C9 VoxVideo: GBP 34.51 / 12 clicks / 0 ATC / 0 purch -> KILL rule hit (GBP 25, 0 ATC, >=12 clicks). Floor already removed Dec 8.
+- C10 NeonPillsDec (day 2): GBP 34.90 / 10 ATC / 4 IC / 2 purch / ROAS 3.10. C11 Age55_64 (day 2): GBP 35.83 / 4 ATC / 2 IC / 1 purch / 0.68; ProofStackPost 4 clicks 0 ATC.
+- Age since Dec 5 (CBO): 55-64 GBP 159 / 8 purch / 2.76; 65+ GBP 350 / 5 / 0.71; 45-54 GBP 30 / 2 / 4.87.
+- Proposed (not done): pause C9; remove floors on C7 and C8; keep C10/C11 floors to Dec 9.
