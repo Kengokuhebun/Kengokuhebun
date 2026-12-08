@@ -245,3 +245,7 @@ Their ad sets stay live with their other ads (C3: FreeShipProven; C4: OrigO2). S
 - Tested by injecting into the live offer-a page (Playwright): all three render; preview pdp/glowling/preview-urgency-lowstock.png. Not yet pasted live (theme edits are pasted by the user; Shopify connector is on another store).
 - Claims: "low stock" supplier-confirmed (user to keep proof); "ends soon" = sale must actually end by Christmas. No countdown, no delivery promise.
 - LIVE 2026-12-07: user pasted the snippet in the Footer. Verified on A (offer-a), B (offer-b), E (clone, £34.99) and default: bar text, offer-box line and side-cart banner all present, one copy each (no duplicates). Screenshot: pdp/glowling/LIVE-check-urgency-20261207.png.
+
+## 2026-12-08 — Video cell floor removed (user: "Remove floor of video cell")
+- R6_C9_VoxVideo daily_min_spend_target cleared (was GBP 10/day). Cell data at the time: GBP 34 spent, 11 clicks, 0 ATC, 0 purchases since Dec 5. Ad set and ads stay ACTIVE (Meta can still serve them; nothing paused).
+- Floors still on: C7 ImageWave1, C8 PersonaWave, C10 NeonPillsDec, C11 Age55_64 (GBP 10/day each). CBO budget unchanged GBP 150/day. Day-3 check 2026-12-08 16:05 UTC still scheduled.
