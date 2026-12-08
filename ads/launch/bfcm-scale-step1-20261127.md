@@ -265,3 +265,10 @@ Their ad sets stay live with their other ads (C3: FreeShipProven; C4: OrigO2). S
 - Paused C6_A_OldL1 (same post, different ad set; fragmenting spend; C12 now carries it).
 - Floors now: C7 10, C8 10, C10 10, C11 25, C12 10 = GBP 65 of the GBP 150 CBO budget (43%); CBO budget unchanged. Meta rejected activation at C12 floor 25 and 20 and 15 (error 1885648 'Minimum spend limit is higher than campaign budget'); it accepted 10. C12 ACTIVE, ad ACTIVE, no issues. Review 2026-12-11: if C12 has spent ~GBP 75 with ROAS < ~1.0 / no purchases, cut its floor; if CPA < GBP 31, keep.
 - Not done (decision pending): capping age at 64 on the weak cells (65+ took 67% of spend at ROAS 0.71).
+
+## 2026-12-08 night — Lever 2: express wallets in the side cart (website only, not live yet)
+- New snippet pdp/glowling/09-sidecart-wallets-PASTE.liquid (Footer Custom Liquid, paste once, like snippet 08). Adds an "Express checkout" row (Shop Pay / PayPal / Google Pay; Apple Pay on Apple devices) above "Checkout securely", with an "or" divider. Buttons are Shopify's own, fetched from the theme cart-drawer section so they always match the current cart; hidden when the cart is empty; if the fetch fails nothing shows and Checkout securely is unchanged. No ad changes; no claims added.
+- Why: 78% of last 60 orders were wallet-paid (Shop Pay 78 / Apple 7 / PayPal 3 / typed card 12) but the side cart only offered the full checkout path.
+- Tested on live offer-a by injecting the snippet (Playwright, mobile 390 and desktop 1280): empty cart hidden -> add to cart shows wallets (3 iframes) -> qty change refreshes -> emptied hides; one container only; no JS errors; Checkout button still enabled. Previews: pdp/glowling/preview-sidecart-wallets-{mobile,desktop}.png. No payment was made.
+- Not tested: a real wallet payment (would create an order). After the user pastes it: re-run ads/tools/checkout_flow_test.js and watch wallet-paid share and ATC->IC for 2 days.
+- Lever 3 (delivery dates off + honest delivery line) deliberately left for the user to decide.

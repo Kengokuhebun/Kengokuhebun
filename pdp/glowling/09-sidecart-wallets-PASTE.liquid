@@ -1,0 +1,69 @@
+{% comment %}
+  Glowling: express checkout wallets inside the side cart (2026-12-08)
+  Adds Shop Pay / PayPal / Google Pay / Apple Pay (whichever the shopper's device supports) above "Checkout securely".
+  Why: 78% of recent orders were paid with a wallet, but the side cart only had a "Checkout securely" button, so wallet shoppers went through
+  the full checkout form first. This lets them pay in two taps from the cart.
+  Paste ONCE into a "Custom Liquid" section in the FOOTER group (same place as the urgency snippet; applies to every product template).
+  How it works: asks the theme's own cart drawer section for its Shopify-generated wallet buttons (they always match the current cart),
+  and drops them in the side cart. If anything fails, nothing shows and "Checkout securely" works exactly as before.
+  To remove: delete this Custom Liquid section.
+{% endcomment %}
+<style>
+#gw-wallets{margin:0 0 8px}
+#gw-wallets[hidden]{display:none}
+#gw-wallets .gw-wl{display:block;text-align:center;font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;color:#6b7089;margin:0 0 7px}
+#gw-wallets .gw-wb{min-height:48px}
+#gw-wallets .additional-checkout-buttons{margin:0}
+#gw-wallets .gw-or{display:flex;align-items:center;gap:10px;margin:10px 0 0;font-size:12px;color:#8a8fa6}
+#gw-wallets .gw-or:before,#gw-wallets .gw-or:after{content:"";flex:1;height:1px;background:#e3e5ee}
+</style>
+<script>
+(function(){
+  var R=((window.Shopify&&Shopify.routes&&Shopify.routes.root)||'/').replace(/\/?$/,'/');
+  var box=null,seq=0,timer=null,lastKey='';
+  function parts(){var dr=document.getElementById('gw-dr');return dr?{dr:dr,df:dr.querySelector('.gw-df'),co:document.getElementById('gw-co'),tot:document.getElementById('gw-tot')}:null;}
+  function sectionId(){
+    var cd=document.querySelector('cart-drawer-component'),s=cd&&cd.closest('[id^="shopify-section-"]');
+    return s?s.id.replace('shopify-section-',''):'cart-drawer-section';
+  }
+  function ensureBox(p){
+    if(box&&box.isConnected)return box;
+    box=document.createElement('div');box.id='gw-wallets';box.hidden=true;
+    box.innerHTML='<span class="gw-wl">Express checkout</span><div class="gw-wb"></div><div class="gw-or">or</div>';
+    p.df.insertBefore(box,p.co);
+    return box;
+  }
+  function refresh(force){
+    var p=parts();if(!p||!p.df||!p.co)return;
+    var empty=p.co.disabled||!p.tot||!p.tot.textContent.trim();
+    var b=ensureBox(p);
+    if(empty){b.hidden=true;lastKey='';return;}
+    var key=p.tot.textContent.trim()+'|'+(document.getElementById('gw-cn')||{}).textContent;
+    if(!force&&key===lastKey&&!b.hidden)return;
+    var my=++seq;
+    fetch(R+'?section_id='+encodeURIComponent(sectionId()),{headers:{Accept:'text/html'},credentials:'same-origin'})
+      .then(function(r){if(!r.ok)throw 0;return r.text();})
+      .then(function(html){
+        if(my!==seq)return;
+        var doc=new DOMParser().parseFromString(html,'text/html');
+        var w=doc.querySelector('.additional-checkout-buttons');
+        if(!w||!w.querySelector('shopify-accelerated-checkout-cart')){b.hidden=true;return;}
+        var wb=b.querySelector('.gw-wb');wb.innerHTML='';
+        wb.appendChild(document.importNode(w,true));
+        b.hidden=false;lastKey=key;
+      })
+      .catch(function(){if(my===seq)b.hidden=true;});
+  }
+  function later(f){clearTimeout(timer);timer=setTimeout(function(){refresh(f)},450);}
+  function wire(){
+    var p=parts();if(!p||!p.df||!p.co)return false;
+    new MutationObserver(function(){later(false)}).observe(p.dr,{attributes:true,attributeFilter:['class','aria-hidden']});
+    if(p.tot)new MutationObserver(function(){later(false)}).observe(p.tot,{childList:true,characterData:true,subtree:true});
+    var cn=document.getElementById('gw-cn');
+    if(cn)new MutationObserver(function(){later(false)}).observe(cn,{childList:true,characterData:true,subtree:true});
+    later(true);
+    return true;
+  }
+  var tries=0;(function go(){if(wire())return;if(++tries<20)setTimeout(go,500);})();
+})();
+</script>
