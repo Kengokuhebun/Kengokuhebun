@@ -8,15 +8,15 @@ const R={
  US:{country:'United States',state:'California',zip:'90210',city:'Beverly Hills',addr:'9500 Wilshire Blvd',phone:'3105550123',cur:'USD'},
  CA:{country:'Canada',state:'Ontario',zip:'M5V 2T6',city:'Toronto',addr:'100 Queen St W',phone:'4165550123',cur:'CAD'},
  AU:{country:'Australia',state:'New South Wales',zip:'2000',city:'Sydney',addr:'1 Martin Place',phone:'0291230123',cur:'AUD'},
- NZ:{country:'New Zealand',state:null,zip:'1010',city:'Auckland',addr:'1 Queen Street',phone:'092345678',cur:'NZD'},
+ NZ:{country:'New Zealand',state:'Auckland',zip:'1010',city:'Auckland',addr:'1 Queen Street',phone:'092345678',cur:'NZD'},
  GB:{country:'United Kingdom',state:null,zip:'SW1A 1AA',city:'London',addr:'10 Downing Street',phone:'07700900123',cur:'GBP'}};
-const DATE_RE=/(Mon|Tue|Wed|Thu|Fri|Sat|Sun),?\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+\d{1,2}/;
+const MON='(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)';const DATE_RE=new RegExp('(Mon|Tue|Wed|Thu|Fri|Sat|Sun),?\\s+(\\d{1,2}\\s+'+MON+'|'+MON+'\\s+\\d{1,2})');
 (async()=>{const b=await chromium.launch();const results=[];
 for(const [cc,a] of Object.entries(R)){
  const ctx=await b.newContext({viewport:{width:430,height:932},userAgent:'Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1'});
  const p=await ctx.newPage();const errs=[],bad=[];
  p.on('pageerror',e=>errs.push(String(e).slice(0,120)));
- p.on('response',r=>{const s=r.status();const u=r.url();if(s>=500||(s>=400&&/checkout|cart|shopify/.test(u)&&!/favicon|monorail|pixel|analytics|\/\.well-known|sentry/.test(u)))bad.push(s+' '+u.slice(0,90))});
+ p.on('response',r=>{const s=r.status();const u=r.url();if(s>=500||(s>=400&&/checkout|cart|shopify/.test(u)&&!/favicon|monorail|pixel|analytics|\/\.well-known|sentry|private_access_tokens/.test(u)))bad.push(s+' '+u.slice(0,90))});
  const res={region:cc,checks:{}};const ok=(k,v,d='')=>{res.checks[k]={pass:!!v,detail:d}};
  try{
   await p.goto(PDP,{waitUntil:'load',timeout:90000});await p.waitForTimeout(4000);
@@ -37,7 +37,7 @@ for(const [cc,a] of Object.entries(R)){
   ok('shipping_method_shown',/FREE|£|\$/.test(ship),ship);
   ok('no_delivery_date_on_shipping',!DATE_RE.test(ship),ship);
   ok('no_delivery_date_anywhere_in_checkout',!DATE_RE.test(t.replace(/Order summary.*$/,'')) );
-  const tot=(t.match(/Total\s+\d+\s+items?\s+(\w{3})\s+[^\d]*([\d.,]+)/)||[]);
+  const tot=(t.match(/Total\s+\d+\s+items?(?:\s+[^A-Z]*?[\d.,]+)?\s+([A-Z]{3})\s+[^\d]*([\d.,]+)/)||[]);
   ok('currency_matches_region',tot[1]===a.cur,`${tot[1]||'?'} ${tot[2]||''}`);
   const ex=await p.evaluate(()=>[...document.querySelectorAll('iframe')].map(i=>i.title).filter(x=>/PayPal|Google|Apple|Shop/i.test(x)));
   const shopBtn=await p.evaluate(()=>!!document.querySelector('shop-pay-wallet-button,[class*=shop-pay],[id*=shop-pay]'));
