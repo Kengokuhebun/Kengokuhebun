@@ -290,3 +290,7 @@ Their ad sets stay live with their other ads (C3: FreeShipProven; C4: OrigO2). S
 - Rejected: reusing the old S2 number-hook ad (it said markers included and "Black Friday through Cyber Monday").
 - To do at activation (needs user OK): activate C13/C14 ad sets, raise C12 floor 10 -> 15 (equal floors), pause C1_A_KidsH1 (same post as C13, duplicate).
 - Abandoned checkouts (Shopify, since Dec 2): 16 total, 4 real (12 are my test runs with example.com emails), 1 of 4 got a recovery email (sent about 10 h after). Setting to check in admin (not readable via API): abandoned checkout email on, delay, and whether it goes to everyone or only subscribers.
+
+## 2026-12-09 — ACTIVATED (user: "Activate")
+- R6_C13_KidsImagePost and R6_C14_KidsNumberHook ad sets ACTIVE (floor GBP 15 each) with their ads C13_A_KidsPost / C14_A_KidsNumberHook set ACTIVE; C12 floor raised GBP 10 -> 15 (equal floors); C1_A_KidsH1 PAUSED (same post as C13). CBO budget unchanged GBP 150/day. Floors now: C7 10 + C12 15 + C13 15 + C14 15 = GBP 55.
+- Reads: kill at GBP 25 with 0 ATC; advance at GBP 50 with 4+ ATC and 1+ IC; no purchase calls before GBP 150/arm. First look Dec 11-12.
