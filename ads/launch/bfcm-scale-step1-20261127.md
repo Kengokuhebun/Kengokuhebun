@@ -277,3 +277,9 @@ Their ad sets stay live with their other ads (C3: FreeShipProven; C4: OrigO2). S
 - User pasted snippet 09 as a second Footer Custom Liquid (urgency snippet 08 kept) and saved. Live check on offer-a, mobile 390 and desktop 1280: #gw-wallets present once, visible, Shopify wallet iframes loaded, urgency banner still present once, Checkout securely enabled, no JS errors. Mobile screenshot shows Shop Pay + PayPal + Google Pay (the theme editor preview only showed Shop Pay; editor limitation).
 - Five-region checkout test (US/CA/AU/NZ/GB) after paste: 13 of 14 checks pass in every region (PDP add to cart, side cart, checkout reached, shipping shown, currency, express wallets, card fields, pay button, no errors/JS errors/failed requests). The only FAIL is no_delivery_date_on_shipping, which is the known lever-3 item (dates still on by user's choice: US/CA/GB "Thu 17 Dec-Thu 24 Dec", NZ "Fri 18 Dec-Tue 29 Dec").
 - Watch (2 days, to Dec 10): wallet-paid share of orders, ATC->IC rate, sessions->orders (human-only). Baseline human-only funnel Dec 4-8: 13.1% -> 59% -> 45%.
+
+## 2026-12-09 — Day-3 decisions executed (user: "Yes go")
+- Data (Meta): CBO since Dec 3 GBP 1,040 / 23 purch / GBP 1,230 / ROAS 1.18. Dec 8 GBP 161 / 2 purch / ROAS 0.50. Dec 9 so far GBP 110 / 2 purch / ROAS 0.98.
+- Lifetime: C10 NeonPillsDec GBP 53.88, 2 purch, rev 108 (ROAS 2.0); C11 Age55_64 GBP 65.32, 1 purch, rev 24 (0.37); C8 PersonaWave GBP 89.32, 2 purch, rev 95 (1.07); C9 VoxVideo GBP 34.51, 0 purch.
+- Done: floors on C10, C11, C8 set to 0 (removed). C9 VoxVideo ad set PAUSED (kill rule; was barely serving). Floors remaining: C7 ImageWave1 GBP 10, C12 ProofStackPost GBP 10 (GBP 20 of 150). CBO budget unchanged. No ads deleted.
+- Not done: age cap at 64 (decision pending).
