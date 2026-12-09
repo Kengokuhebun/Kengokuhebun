@@ -294,3 +294,6 @@ Their ad sets stay live with their other ads (C3: FreeShipProven; C4: OrigO2). S
 ## 2026-12-09 — ACTIVATED (user: "Activate")
 - R6_C13_KidsImagePost and R6_C14_KidsNumberHook ad sets ACTIVE (floor GBP 15 each) with their ads C13_A_KidsPost / C14_A_KidsNumberHook set ACTIVE; C12 floor raised GBP 10 -> 15 (equal floors); C1_A_KidsH1 PAUSED (same post as C13). CBO budget unchanged GBP 150/day. Floors now: C7 10 + C12 15 + C13 15 + C14 15 = GBP 55.
 - Reads: kill at GBP 25 with 0 ATC; advance at GBP 50 with 4+ ATC and 1+ IC; no purchase calls before GBP 150/arm. First look Dec 11-12.
+
+## 2026-12-09 — Floors dropped to GBP 5 (user: "Drop minimum spend to like £5")
+- C7, C12, C13, C14 daily_min_spend_target all set to GBP 5 (were 10/15/15/15). Total floors GBP 20 of 150. CBO budget unchanged.
