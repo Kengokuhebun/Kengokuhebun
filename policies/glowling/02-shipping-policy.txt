@@ -35,9 +35,7 @@ If you order more than one item, they may be sent separately and arrive on diffe
 Please check your delivery address and phone number carefully at checkout. We can't change the address once your order has been dispatched. If a parcel is returned to us because of an incorrect or incomplete address, we can re-send it once you pay the shipping again, or refund the order amount excluding shipping costs.
 
 9. CUSTOMS, DUTIES AND TAXES
-[Choose one and delete the other.]
-[OPTION A: Prices shown include any import duties and taxes that we're required to collect at checkout. You will not be asked to pay anything extra on delivery by us.]
-[OPTION B: Your order may be subject to import duties, taxes or customs fees charged by your country. These are not included in our prices and are the buyer's responsibility, and we have no control over them.]
+Because your order is shipped to you from another country, your country's customs authority may charge import duties, taxes or handling fees when it arrives. These charges are set by your country, are not included in our prices, are not collected by us at checkout, and are the buyer's responsibility. We have no control over them and can't predict the amount. Please check your local rules if you're concerned. If you refuse or don't collect a parcel because of these charges, it may be returned to us, and our Shipping Policy section 8 applies.
 
 10. LATE, LOST OR DAMAGED PARCELS
 If your parcel hasn't arrived 30 days after your order date, or arrives damaged, contact us at [SUPPORT EMAIL] with your order number. We'll investigate and, if needed, replace the item or refund you in line with our Refund & Returns Policy.
