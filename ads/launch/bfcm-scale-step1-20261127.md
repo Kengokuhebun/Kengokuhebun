@@ -297,3 +297,9 @@ Their ad sets stay live with their other ads (C3: FreeShipProven; C4: OrigO2). S
 
 ## 2026-12-09 — Floors dropped to GBP 5 (user: "Drop minimum spend to like £5")
 - C7, C12, C13, C14 daily_min_spend_target all set to GBP 5 (were 10/15/15/15). Total floors GBP 20 of 150. CBO budget unchanged.
+
+## 2026-12-13 — Test floors up, dead cells paused (user: "Go")
+- Data (Meta): since Dec 3 GBP 1,604 / 35 purch / GBP 1,827 / ROAS 1.14. Last 3 days GBP 390 / 11 purch / ROAS about 1.4 (Dec 11 1.22, Dec 12 1.80, Dec 13 so far 1.19). Dec 10 was the low (ROAS 0.38, 9 ATC). Snipe arms all-time: C12 GBP 70 / 2 purch; C13 GBP 29 / 0; C14 GBP 22 / 0 (too small to judge).
+- Done: floors C12, C13, C14 set to GBP 15/day (equal; C7 stays 5) until Dec 17, then back to 5. Ad sets C1_Kids_PageA, C2_Kids_PageE, C5_Listicle, C11_Age55_64 PAUSED (each under GBP 15 in 3 days, 0 purchases; C1/C2/C5 duplicate the kids-image post now tested in C13). C4 and C10 kept. CBO budget unchanged GBP 150/day.
+- Decision gate Dec 17: 7-day ROAS under 1.5 -> cut budget to about GBP 100 and drop weak cells; 1.8+ for two days -> discuss scaling.
+- Shopify connector currently points at Gemuloops (not Glowling); order cross-check skipped. Needs the user to re-auth to Glowling.
