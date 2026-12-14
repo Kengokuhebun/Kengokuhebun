@@ -228,3 +228,28 @@ pre.code.big { font-size: 15px; }
   .bob, .flick { animation: none; }
   #toast, .btn { transition: none; }
 }
+
+/* ---- lessons ---- */
+.panel.lesson { gap: 14px; }
+.ltext { display: flex; flex-direction: column; gap: 10px; font-size: 21px; line-height: 1.3; }
+.ltext p { margin: 0; }
+.analogy { border-left: 6px solid var(--gold); background: rgba(255, 212, 94, .1); padding: 10px 12px; font-size: 20px; line-height: 1.3; }
+.analogy .mk, .banner .mk { display: block; margin-bottom: 4px; }
+.walk { display: flex; flex-direction: column; gap: 6px; }
+.wrow { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 12px; background: #0d0b1f; border: 3px solid var(--line); padding: 8px 10px; align-items: start; }
+.wrow pre { margin: 0; font: 14px/1.4 var(--mono); color: #e6dcc3; white-space: pre-wrap; overflow-wrap: anywhere; }
+.wrow div { font-size: 19px; line-height: 1.25; }
+.lnav { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 4px; }
+.lnav .btn:disabled { opacity: .5; cursor: default; }
+.gloss { display: flex; flex-direction: column; gap: 6px; }
+.grow { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 12px; padding: 6px 10px; background: var(--panel2); border: 3px solid #0d0b1f; }
+.grow b { color: var(--gold); font-weight: normal; }
+.path { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+.chip { display: flex; flex-direction: column; gap: 3px; text-align: left; font: 19px/1.15 var(--body); color: var(--ink); background: var(--panel2); border: 4px solid #0d0b1f; box-shadow: 0 0 0 2px var(--line); padding: 8px 10px; cursor: pointer; }
+.chip:hover { background: var(--line); }
+.chip .ck { font: 8px/1.5 var(--display); color: var(--torch); }
+.chip i { font-style: normal; color: var(--dim); font-size: 17px; }
+.chip.done { box-shadow: 0 0 0 2px var(--good); }
+.chip.done .ck { color: var(--good); }
+@media (max-width: 560px) { .wrow, .grow { grid-template-columns: 1fr; gap: 4px; } .ltext { font-size: 20px; } }
+.q code { font: 15px/1.5 var(--mono); background: #0d0b1f; padding: 2px 6px; border: 2px solid var(--line); overflow-wrap: anywhere; }

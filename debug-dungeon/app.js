@@ -32,6 +32,10 @@
   /* ======================= pixel sprites ======================= */
   const PAL = { k: '#120f1d', w: '#f6efe0', W: '#cfc6b0', r: '#e5484d', R: '#a12a3b', o: '#ff9f43', y: '#ffd45e', Y: '#c9962b', g: '#3ddc97', G: '#1f9d6b', b: '#5aa9ff', B: '#2f5fb8', p: '#a78bfa', P: '#6d4fd0', s: '#f2c3a0', n: '#8a5a3c', N: '#5a3a28', e: '#9aa0b5', E: '#5d6178', C: '#120f1d' };
   const SPR = {
+    book: [
+      '................', '................', '..kkkkkkkkkkkk..', '.kwwwwwkkwwwwwk.', '.kwkkkwkkwkkkwk.', '.kwwwwwkkwwwwwk.',
+      '.kwkkkwkkwkkkwk.', '.kwwwwwkkwwwwwk.', '.kwkkkwkkwkkkwk.', '.kwwwwwkkwwwwwk.', '.kBBBBBBBBBBBBk.', '..kkkkkkkkkkkk..',
+      '................', '................', '................', '................'],
     hero: [
       '......kkkk......', '.....kppppk.....', '....kppyppPk....', '....kpppppPk....', '...kppppppPPk...', '.kkkkkkkkkkkkkk.',
       '....kssssssk....', '....kskssksk....', '....kssssssk....', '....kwwwwwwk....', '...kcwwwwwwck...', '..kcccwwwwcccck.',
@@ -102,7 +106,7 @@
   const KEY = 'debug-dungeon-v1';
   let storageOK = true;
   function defaults() {
-    return { v: 1, xp: 0, streak: 0, best: 0, last: null, cards: {}, forgeQ: {}, forgeBest: {}, duckBest: {}, trace: {}, parsons: {}, boss: {}, runs: {}, openbook: {}, mute: false, exam: '2026-12-17', dayOverride: 0 };
+    return { v: 1, xp: 0, streak: 0, best: 0, last: null, cards: {}, forgeQ: {}, forgeBest: {}, duckBest: {}, trace: {}, parsons: {}, boss: {}, runs: {}, openbook: {}, lessons: {}, mute: false, exam: '2026-12-17', dayOverride: 0 };
   }
   let S = defaults();
   function load() {
@@ -203,7 +207,10 @@
     save();
   }
   const boxOf = id => (S.cards[id] ? S.cards[id].box : -1);
-  const poolFor = day => D.CARDS.filter(c => c.day <= Math.min(day, 8));
+  /* a day's cards stay locked until its lesson has been read */
+  const LESSON_ORDER = ['primer', 1, 2, 3, 4, 5, 6, 7, 8, 'exam'];
+  const learned = k => !!(S.lessons && S.lessons[String(k)] && S.lessons[String(k)].done);
+  const poolFor = day => D.CARDS.filter(c => c.day <= Math.min(day, 8) && learned(c.day));
   function dueIds(day) {
     const now = Date.now();
     return poolFor(day).filter(c => S.cards[c.id] && S.cards[c.id].due <= now).map(c => c.id);
@@ -221,7 +228,7 @@
     return out.map(c => c.id);
   }
   function weakScore(c) { const s = S.cards[c.id]; return s ? s.miss * 2 + (4 - s.box) : 1.5; }
-  function pickWeak(n) { return D.CARDS.slice().sort((a, b) => weakScore(b) - weakScore(a)).slice(0, n).map(c => c.id); }
+  function pickWeak(n) { return D.CARDS.filter(c => learned(c.day)).sort((a, b) => weakScore(b) - weakScore(a)).slice(0, n).map(c => c.id); }
   function masteryOfDay(d) {
     const cs = D.CARDS.filter(c => c.day === d);
     let m = 0, l = 0, nw = 0;
@@ -235,17 +242,29 @@
 
   /* ======================= run orchestration ======================= */
   let RUN = null; // {day, stages, i}
+  const requiredLessons = day => LESSON_ORDER.filter(k => k === 'primer' || (k === 'exam' ? day >= 9 : k <= Math.min(day, 8)));
+  const dayLessonsBehind = day => requiredLessons(day).some(k => k !== 'exam' && !learned(k));
+  /* the lessons today's run teaches first: everything still unread, at most three per run (keeps the run doable) */
+  function lessonsForRun(day, rec) {
+    if (rec && rec.lessons) return rec.lessons;
+    return requiredLessons(day).filter(k => !learned(k)).slice(0, 3);
+  }
+  const lessonLabel = k => k === 'primer' ? 'Lesson: ' + D.LESSONS.primer.title : k === 'exam' ? 'Lesson: ' + D.LESSONS.exam.title : 'Lesson, day ' + k + ': ' + D.LESSONS[k].title;
   function buildStages(day) {
-    const info = dayInfo(day), st = [];
+    const info = dayInfo(day), st = [], rec = S.runs[runKey(day)];
+    lessonsForRun(day, rec).forEach(lk => st.push({ key: 'lesson-' + lk, type: 'lesson', lesson: lk, label: lessonLabel(lk), mins: D.LESSONS[lk].mins }));
+    const behindDay = day >= 9 && dayLessonsBehind(day);
     if (info.light) {
-      st.push({ key: 'recall', type: 'arena', label: 'Final recall', mins: 15, ids: pickWeak(14) });
+      st.push({ key: 'recall', type: 'arena', label: 'Final recall', mins: 15, pick: () => pickWeak(14) });
       st.push({ key: 'openbook', type: 'openbook', label: 'Open-book setup', mins: 15 });
+    } else if (info.boss && behindDay) {
+      st.push({ key: 'warm', type: 'arena', label: 'Recall what you have learned', mins: 8, pick: () => pickWarmup(8, 10) });
     } else if (info.boss) {
-      st.push({ key: 'warm', type: 'arena', label: 'Warm-up recall', mins: 6, ids: pickWarmup(8, 8) });
+      st.push({ key: 'warm', type: 'arena', label: 'Warm-up recall', mins: 6, pick: () => pickWarmup(8, 8) });
       info.boss.forEach(b => st.push({ key: b, type: 'boss', boss: b, label: 'Boss: ' + D.BOSSES[b].short, mins: D.BOSSES[b].mins }));
-      if (day === 10) st.push({ key: 'gap', type: 'arena', label: 'Gap repair', mins: 10, ids: pickWeak(10) });
+      if (day === 10) st.push({ key: 'gap', type: 'arena', label: 'Gap repair', mins: 10, pick: () => pickWeak(10) });
     } else {
-      st.push({ key: 'warm', type: 'arena', label: 'Warm-up recall', mins: 8, ids: pickWarmup(day, 10) });
+      st.push({ key: 'warm', type: 'arena', label: 'Warm-up recall', mins: 8, pick: () => pickWarmup(day, 10) });
       st.push({ key: 'duck', type: 'duck', duck: info.duck, label: 'Duck Shrine', mins: 15 });
       const fq = forgeDue().filter(k => k !== info.forge);
       if (fq.length) st.push({ key: 'rewrite', type: 'forge', forge: fq[0], label: 'Rewrite: ' + D.FORGE[fq[0]].title, mins: 15 });
@@ -255,15 +274,26 @@
   }
   const runKey = day => dstr() + '-d' + day;
   function runRecord(day) { const k = runKey(day); return S.runs[k] || (S.runs[k] = { day: day, done: {} }); }
+  function skipStage() {
+    if (RUN && RUN.i < RUN.stages.length - 1) { stageDone(); RUN.i++; startStage(RUN.stages[RUN.i]); }
+    else { if (RUN) stageDone(); RUN = null; go({ name: 'home' }); }
+  }
   function startStage(st) {
-    if (st.type === 'arena') startArena(st.ids, { label: st.label, stage: st.key });
+    if (st.type === 'arena') {
+      const ids = (st.pick ? st.pick() : st.ids || []).filter(Boolean);
+      if (!ids.length) { toast('No cards unlocked yet. Finish a lesson to unlock its cards.'); skipStage(); return; }
+      startArena(ids, { label: st.label, stage: st.key });
+    }
+    else if (st.type === 'lesson') startLesson(st.lesson);
     else if (st.type === 'duck') startDuck(st.duck);
     else if (st.type === 'forge') startForge(st.forge);
     else if (st.type === 'boss') startBoss(st.boss);
     else if (st.type === 'openbook') { view = { name: 'openbook' }; render(); }
   }
   function startRun() {
-    const day = planDay(), stages = buildStages(day), rec = runRecord(day);
+    const day = planDay(), rec = runRecord(day);
+    if (!rec.lessons) { rec.lessons = lessonsForRun(day, null); save(); }
+    const stages = buildStages(day);
     let i = stages.findIndex(s => !rec.done[s.key]);
     if (i < 0) i = 0;
     RUN = { day: day, stages: stages, i: i };
@@ -308,11 +338,17 @@
     const due = dueIds(day).length, fq = forgeDue().length;
     const mins = stages.reduce((a, s) => a + s.mins, 0);
     const mastered = D.CARDS.filter(c => boxOf(c.id) >= 3).length;
+    const behind = LESSON_ORDER.some(k => !learned(k) && (k === 'primer' || (k !== 'exam' && k <= Math.min(day, 8))));
+    const lessonsDone = LESSON_ORDER.filter(learned).length;
     let h = '<section class="panel hero">' +
       '<div class="stagebox">' + sprite('hero', 7, { cape: CAPES[(l - 1) % CAPES.length], cls: 'bob' }) + sprite('flame', 4, { cls: 'flick' }) + '</div>' +
       '<div class="herotxt"><div class="eyebrow">DEBUG DUNGEON</div><h1>CSCU9A3 Exam Quest</h1>' +
       '<p class="dim">' + (examDays > 0 ? '<b class="gold">' + examDays + ' day' + (examDays === 1 ? '' : 's') + '</b> until the exam.' : examDays === 0 ? '<b class="gold">Exam day.</b> You have done the work.' : 'Exam is over. Nice run.') + ' Mastered <b>' + mastered + '/' + D.CARDS.length + '</b> cards.</p></div></section>';
 
+    const pathHtml = '<h3 class="sect">LEARNING PATH · ' + lessonsDone + ' OF ' + LESSON_ORDER.length + ' LESSONS DONE</h3><section class="panel">' +
+      (behind ? '<div class="banner bad">You have lessons to catch up on. Flashcards stay locked until you have read their lesson, so you never face code you were not taught. Today\'s run starts with the next lessons' + (day >= 9 ? ' and skips the timed bosses until the day lessons are done (they stay open in Boss Fights)' : '') + '.</div>' : '<p class="dim small">Every lesson teaches the topic from zero with tiny quizzes. Tap any lesson to read it again.</p>') +
+      '<div class="path">' + LESSON_ORDER.map(k => { const L = D.LESSONS[k], dn = learned(k); return '<button class="chip' + (dn ? ' done' : '') + '" data-act="lesson" data-key="' + k + '"><span class="ck">' + (k === 'primer' ? 'START HERE' : k === 'exam' ? 'EXAM' : 'DAY ' + k) + (dn ? ' · DONE' : '') + '</span><span class="cn">' + esc(L.title) + '</span><i>' + L.mins + ' min</i></button>'; }).join('') + '</div></section>';
+    if (behind) h += pathHtml;
     h += '<section class="panel run">' +
       '<div class="eyebrow">TODAY\'S RUN · DAY ' + day + ' OF 11' + (S.dayOverride ? ' (manual)' : '') + '</div>' +
       '<h2>' + esc(info.title) + '</h2><p class="dim">' + esc(info.prac) + '</p>' +
@@ -321,6 +357,7 @@
       '<button class="btn primary big" data-act="startrun">' + (complete ? 'REPLAY TODAY\'S RUN' : doneCount ? 'RESUME RUN (' + doneCount + '/' + stages.length + ')' : 'START TODAY\'S RUN (' + mins + ' MIN)') + '</button></section>';
 
     const rooms = [
+      ['lesson', 'Lesson Hall', 'Learn it from zero', lessonsDone + ' of ' + LESSON_ORDER.length + ' done', 'book'],
       ['arena', 'Flashcard Arena', 'Active recall + spaced repetition', due ? due + ' due now' : 'nothing due', 'slime'],
       ['duck', 'Duck Shrine', 'Feynman technique', 'explain it simply', 'duck'],
       ['forge', 'The Forge', 'Blank-editor coding', fq ? fq + ' to rewrite' : '8 tasks', 'anvil'],
@@ -331,6 +368,7 @@
     h += '<h3 class="sect">ROOMS</h3><div class="rooms">' + rooms.map(r =>
       '<button class="room" data-act="room" data-room="' + r[0] + '">' + sprite(r[4], 4) + '<span class="rt">' + r[1] + '</span><span class="rs">' + r[2] + '</span><span class="rc">' + r[3] + '</span></button>').join('') + '</div>';
 
+    if (!behind) h += pathHtml;
     h += '<h3 class="sect">MASTERY MAP</h3><section class="panel map">' + [1, 2, 3, 4, 5, 6, 7, 8].map(d => {
       const m = masteryOfDay(d), t = m.total;
       return '<div class="mrow"><span class="ml">D' + d + '</span><div class="mbar" title="' + m.m + ' mastered, ' + m.l + ' learning, ' + m.nw + ' new"><i class="m1" style="width:' + (m.m / t * 100) + '%"></i><i class="m2" style="width:' + (m.l / t * 100) + '%"></i></div><span class="mp">' + Math.round(m.m / t * 100) + '%</span></div>';
@@ -344,13 +382,16 @@
   VIEWS.choose = function () {
     const day = planDay(), r = view.room;
     let h = '<button class="btn ghost small" data-act="home">BACK</button>';
-    if (r === 'arena') {
+    if (r === 'lesson') {
+      h += '<div class="eyebrow">LEARN FIRST</div><h2>Lesson Hall</h2><p class="dim">Short pages, plain English, tiny quizzes. Start with the primer if the code looks like noise. Each day\'s flashcards unlock when its lesson is done.</p><div class="list">' +
+        LESSON_ORDER.map(k => { const L = D.LESSONS[k]; return '<button class="item' + (learned(k) ? '' : ' flag') + '" data-act="lesson" data-key="' + k + '"><b>' + (k === 'primer' ? 'Primer' : k === 'exam' ? 'Exam technique' : 'Day ' + k) + ': ' + esc(L.title) + '</b><span>' + (learned(k) ? 'done · read again' : 'not read yet') + ' · ' + L.mins + ' min</span></button>'; }).join('') + '</div>';
+    } else if (r === 'arena') {
       const due = dueIds(day).length, maxd = Math.min(day, 8);
       h += '<div class="eyebrow">ACTIVE RECALL + SPACED REPETITION</div><h2>Flashcard Arena</h2><p class="dim">Pick your fight. A card you miss comes back in the same fight and again soon; a card you nail waits longer.</p><div class="list">' +
         (due ? '<button class="item" data-act="arena" data-mode="due"><b>Due now</b><span>' + due + ' cards ready for review</span></button>' : '') +
         '<button class="item" data-act="arena" data-mode="mix"><b>Mixed review</b><span>12 cards from days 1 to ' + maxd + ', weakest first</span></button>' +
         '<button class="item" data-act="arena" data-mode="weak"><b>Weak spots</b><span>The 10 cards you miss most</span></button>' +
-        [1, 2, 3, 4, 5, 6, 7, 8].map(d => '<button class="item" data-act="arena" data-mode="day" data-day="' + d + '"><b>Day ' + d + ' deck</b><span>' + esc(dayInfo(d).title) + ' · ' + D.CARDS.filter(c => c.day === d).length + ' cards</span></button>').join('') + '</div>';
+        [1, 2, 3, 4, 5, 6, 7, 8].map(d => '<button class="item" data-act="arena" data-mode="day" data-day="' + d + '"><b>Day ' + d + ' deck</b><span>' + esc(dayInfo(d).title) + ' · ' + D.CARDS.filter(c => c.day === d).length + ' cards' + (learned(d) ? '' : ' · read the lesson first') + '</span></button>').join('') + '</div>';
     } else if (r === 'duck') {
       h += '<div class="eyebrow">FEYNMAN TECHNIQUE</div><h2>Duck Shrine</h2><p class="dim">Explain it so a rubber duck could follow. No textbook words.</p><div class="list">' +
         Object.keys(D.DUCKS).map((k, i) => { const b = S.duckBest[k]; return '<button class="item" data-act="duck" data-key="' + k + '"><b>Day ' + (i + 1) + ': ' + esc(D.DUCKS[k].title) + '</b><span>' + (b != null ? 'best ' + Math.round(b * 100) + '%' : 'not tried') + '</span></button>'; }).join('') + '</div>';
@@ -391,6 +432,75 @@
     return '<section class="panel center">' + sprite('chest', 8, { cls: 'bob' }) + '<div class="eyebrow">ROOM CLEARED</div><h2>' + esc(v.title) + '</h2>' +
       '<div class="xpgain">+' + v.xp + ' XP</div><ul class="sumlist">' + v.lines.map(l => '<li>' + l + '</li>').join('') + '</ul>' + v.extra + nextBtn + '</section>';
   };
+
+  /* ---- LESSONS ---- */
+  function startLesson(key) {
+    key = String(key);
+    if (!D.LESSONS[key]) { toast('That lesson is missing.'); return; }
+    view = { name: 'lesson', key: key, i: 0, picks: {}, orders: {}, firstTry: 0, checks: 0 };
+    render();
+  }
+  function lessonTitle(k) { return (k === 'primer' ? 'PRIMER' : k === 'exam' ? 'EXAM TECHNIQUE' : 'DAY ' + k + ' LESSON'); }
+  VIEWS.lesson = function () {
+    const v = view, L = D.LESSONS[v.key], n = L.steps.length, pages = n + 1;
+    let h = '<div class="roomhead"><span class="eyebrow">' + lessonTitle(v.key) + '</span><span class="combo">PAGE ' + (v.i + 1) + ' OF ' + pages + '</span></div>' +
+      '<div class="progress"><i style="width:' + Math.round(v.i / pages * 100) + '%"></i></div><section class="panel lesson">';
+    if (v.i === 0) h += '<div class="banner"><b>' + esc(L.title) + '</b> · about ' + L.mins + ' min<br><span class="dim">' + inline(L.why) + '</span></div>';
+    if (v.i >= n) {
+      h += '<h2 class="q">Cheat sheet: the words to own</h2><div class="gloss">' +
+        L.glossary.map(g => '<div class="grow"><b>' + inline(g[0]) + '</b><span>' + inline(g[1]) + '</span></div>').join('') + '</div>' +
+        '<p class="dim small">These are the terms the flashcards and the exam use. You do not need to memorise them yet: the flashcards do that job.</p>' +
+        '<div class="lnav"><button class="btn ghost" data-act="lessonback">BACK</button><button class="btn primary big" data-act="lessondone">FINISH LESSON</button></div>';
+      return h + '</section>';
+    }
+    const st = L.steps[v.i], picked = v.picks[v.i];
+    if (st.t === 'check') {
+      if (!v.orders[v.i]) v.orders[v.i] = shuffle(st.opts.map((_, i) => i));
+      const order = v.orders[v.i];
+      h += '<div class="eyebrow">QUICK CHECK</div><h2 class="q">' + inline(st.q) + '</h2>' + (st.code ? '<pre class="code big">' + esc(st.code) + '</pre>' : '') + '<div class="opts">';
+      order.forEach((oi, pos) => {
+        let cls = 'opt';
+        if (picked != null) { if (oi === st.ans) cls += ' right'; else if (pos === picked) cls += ' wrong'; }
+        h += '<button class="' + cls + '" data-act="lpick" data-pos="' + pos + '"' + (picked != null ? ' disabled' : '') + '><span class="ol">' + 'ABCD'[pos] + '</span><span>' + esc(st.opts[oi]) + '</span></button>';
+      });
+      h += '</div>';
+      if (picked != null) { const ok = order[picked] === st.ans; h += '<div class="banner ' + (ok ? 'good' : 'bad') + '">' + (ok ? 'Correct. ' : 'Not quite. ') + inline(st.why) + '</div>'; }
+    } else {
+      h += '<h2 class="q">' + inline(st.h) + '</h2>';
+      if (st.p) h += '<div class="ltext">' + fmt(st.p) + '</div>';
+      if (st.analogy) h += '<div class="analogy"><span class="mk">THINK OF IT LIKE THIS</span>' + inline(st.analogy) + '</div>';
+      if (st.code) h += '<pre class="code big">' + esc(st.code) + '</pre>';
+      if (st.walk) h += '<div class="walk">' + st.walk.map(w => '<div class="wrow"><pre>' + esc(w[0]) + '</pre><div>' + inline(w[1]) + '</div></div>').join('') + '</div>';
+      if (st.after) h += '<div class="ltext">' + fmt(st.after) + '</div>';
+      if (st.trap) h += '<div class="banner bad"><span class="mk">WATCH OUT</span> ' + inline(st.trap) + '</div>';
+      if (st.tip) h += '<div class="banner good"><span class="mk">TIP</span> ' + inline(st.tip) + '</div>';
+    }
+    const gate = st.t === 'check' && picked == null;
+    h += '<div class="lnav">' + (v.i > 0 ? '<button class="btn ghost" data-act="lessonback">BACK</button>' : '<span></span>') +
+      '<button class="btn primary big" data-act="lessonnext"' + (gate ? ' disabled' : '') + '>' + (gate ? 'PICK AN ANSWER' : v.i + 1 >= n ? 'CHEAT SHEET' : 'NEXT') + '</button></div>';
+    return h + '</section>';
+  };
+  function lessonPick(pos) {
+    const v = view, st = D.LESSONS[v.key].steps[v.i];
+    if (v.picks[v.i] != null) return;
+    v.picks[v.i] = pos; v.checks++;
+    const ok = v.orders[v.i][pos] === st.ans;
+    if (ok) { v.firstTry++; sfx('hit'); } else sfx('miss');
+    render(true);
+  }
+  function lessonDone() {
+    const v = view, first = !learned(v.key);
+    const xp = first ? 30 + v.firstTry * 4 : 5;
+    S.lessons[v.key] = { done: true, at: Date.now(), score: v.checks ? Math.round(v.firstTry / v.checks * 100) : 100 };
+    addXP(xp); save();
+    const L = D.LESSONS[v.key];
+    const unlock = /^\d$/.test(v.key) ? D.CARDS.filter(c => c.day === +v.key).length : 0;
+    finish('Lesson cleared: ' + L.title, [
+      v.checks ? 'Quick checks right first time: <b>' + v.firstTry + ' of ' + v.checks + '</b>.' : 'Lesson read.',
+      unlock ? '<b>' + unlock + ' flashcards unlocked</b> for Day ' + v.key + '. They will make sense now.' : (v.key === 'primer' ? 'You can now read the code in every other lesson.' : 'Ready for the timed bosses.'),
+      first ? '' : 'Replay: reduced XP.'
+    ].filter(Boolean), xp);
+  }
 
   /* ---- ARENA (flashcards) ---- */
   function startArena(ids, opts) {
@@ -735,6 +845,11 @@
     mute() { S.mute = !S.mute; save(); renderHud(); },
     startrun() { sfx('click'); startRun(); },
     room(b) { sfx('click'); go({ name: 'choose', room: b.dataset.room }); },
+    lesson(b) { sfx('click'); RUN = null; startLesson(b.dataset.key); },
+    lessonnext() { const v = view; if (v.i <= D.LESSONS[v.key].steps.length) { v.i++; sfx('click'); render(); } },
+    lessonback() { if (view.i > 0) { view.i--; render(); } },
+    lpick(b) { lessonPick(+b.dataset.pos); },
+    lessondone() { lessonDone(); },
     settings() { go({ name: 'settings' }); },
     arena(b) {
       const day = Math.min(planDay(), 8), m = b.dataset.mode; let ids;
