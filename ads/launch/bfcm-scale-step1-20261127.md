@@ -303,3 +303,8 @@ Their ad sets stay live with their other ads (C3: FreeShipProven; C4: OrigO2). S
 - Done: floors C12, C13, C14 set to GBP 15/day (equal; C7 stays 5) until Dec 17, then back to 5. Ad sets C1_Kids_PageA, C2_Kids_PageE, C5_Listicle, C11_Age55_64 PAUSED (each under GBP 15 in 3 days, 0 purchases; C1/C2/C5 duplicate the kids-image post now tested in C13). C4 and C10 kept. CBO budget unchanged GBP 150/day.
 - Decision gate Dec 17: 7-day ROAS under 1.5 -> cut budget to about GBP 100 and drop weak cells; 1.8+ for two days -> discuss scaling.
 - Shopify connector currently points at Gemuloops (not Glowling); order cross-check skipped. Needs the user to re-auth to Glowling.
+
+## 2026-12-14 — Scale C7_A_I1CircleXmas_v2 (user: "Just 1")
+- Ad 120252994318720104 (post 1508787922308138_122111485779557480, in R6_C7_ImageWave1): lifetime GBP 178 / 9 purch / GBP 464 / ROAS 2.61 / CPA GBP 20; reach 2,134, frequency 1.27. 4 of 9 purchases on Dec 13 (GBP 37, ROAS 5.6); excluding that day about GBP 141 / 5 purch / ROAS 1.8. Same photo + same L1 body without the circle/"No app. No sound."/Christmas Sale pill (C12) did ROAS 0.75 on GBP 79 over Dec 8-14 vs 2.37 for C7 (best single-variable difference so far). Ages: 55-64 5 purch / GBP 42; 65+ 4 / GBP 118. CA+AU 5 purch / GBP 43, US 4 / GBP 134. Shopify cross-check not possible (connector on another store).
+- Done: C7 daily_min_spend_target GBP 5 -> GBP 30. CBO budget unchanged GBP 150/day (rule: no raise until blended ROAS >= 1.8 for 2 days; last 4 days 1.42). C3 cap NOT applied (user: just step 1).
+- Watch 3 days (to Dec 17): keep if ROAS > 1.8 and cost/purchase < GBP 31; drop floor back to GBP 5 if ROAS < 1.5. Next snipe: one variable on the circle ad after the Dec 17 read.
