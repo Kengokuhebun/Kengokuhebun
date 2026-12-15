@@ -328,3 +328,9 @@ Their ad sets stay live with their other ads (C3: FreeShipProven; C4: OrigO2). S
 - Page file: pdp/glowling/PDP-F-price-december.html and PDP-F-offer-f-COPY-THIS.txt = PDP-E with only 3 lines changed (handle, variant id, fallback prices). NOT live: user must create template offer-f and paste it. Until then the F URL renders the default page.
 - Meta (PAUSED, read back): R6_C17_CircleOnPageF 120253152281500104 / ad C17_F_CircleXmas_89 120253152282690104 (creative 2386312258875377): C7 circle ad with link -> board-2 and copy price $89.98 for three. Floor GBP 20 set but not activated: Meta's combined-floor limit is about GBP 72; to launch: pause C14 and C16, set C7 to GBP 20, C15 to GBP 20 (arms A / E / F at GBP 20 each).
 - Decision rule: adopt the highest price whose add-to-cart, checkout and order rates per click stay within the tolerance of A (E 20%, F 33% fewer orders gives equal profit). Read Dec 19-20 on Shopify revenue per session.
+
+## 2026-12-15 — Page F verified live (user pasted template offer-f)
+- User pasted PDP-F into new template offer-f. Verified on the ad URL (/products/glowling-led-drawing-board-2), mobile: 3 boards (Buy 2 Get 1 FREE) = US $89.98 (board $44.99), CA $111.98, AU $123.98; add to cart posts the F variant; drawer shows 2 paid + 1 free + free tracing book. The user's own screenshot (UK) shows 1 board GBP 38.99 / 3 boards GBP 77.98.
+- Checkout walk US/CA/AU on page F: 13 of 14 checks pass in each (cart, side cart, checkout, wallets, card, currency, no JS errors). Only FAIL = delivery dates on shipping, still enabled and now "Standard Wed 23 Dec - Mon 4 Jan" (window spans Christmas and into January).
+- Test run created 3 more abandoned test checkouts (example.com emails).
+- Not launched yet: C17 (page F) paused; C14/C16 not yet paused; floors not yet rebalanced (needs user go).
