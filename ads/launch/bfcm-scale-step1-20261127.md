@@ -334,3 +334,13 @@ Their ad sets stay live with their other ads (C3: FreeShipProven; C4: OrigO2). S
 - Checkout walk US/CA/AU on page F: 13 of 14 checks pass in each (cart, side cart, checkout, wallets, card, currency, no JS errors). Only FAIL = delivery dates on shipping, still enabled and now "Standard Wed 23 Dec - Mon 4 Jan" (window spans Christmas and into January).
 - Test run created 3 more abandoned test checkouts (example.com emails).
 - Not launched yet: C17 (page F) paused; C14/C16 not yet paused; floors not yet rebalanced (needs user go).
+
+## 2026-12-15 — PRICE CURVE LAUNCHED (user: "go launch the three arms")
+- Three arms of the SAME circle ad (identical image c4370579, copy, headline, targeting, identity), differing only in landing page and the price line in the copy:
+  * A control: C7_A_I1CircleXmas_v2 (page A, $69.98 for three) in R6_C7_ImageWave1.
+  * E: C15_E_CircleXmas_79 (page E, $79.98) in R6_C15_CircleOnPageE.
+  * F: C17_F_CircleXmas_89 (page F, $89.98) in R6_C17_CircleOnPageF.
+- Floors: all three GBP 15/day (equal). Meta rejected C17 activation at GBP 20 and 18 each (combined-minimum error 1885648) and accepted 15; C7 therefore dropped from GBP 30 to GBP 15. Paused C14_KidsNumberHook and C16_CircleFreeShipPill. CBO budget unchanged GBP 150/day; other active cells (C3, C4, C6, C8, C10) have no floor.
+- Read-back: C7, C15, C17 ad sets and ads all ACTIVE, no issues. C12, C13 already paused.
+- Decision rule (written before the data): read Dec 19-20 on Shopify revenue per session plus Meta add-to-cart / checkout / purchase per link click. Adopt the highest price whose orders per click stay within tolerance of A (E can lose 20% of orders, F 33%, for equal profit per order). Kill an arm at GBP 25 with 0 ATC; no purchase-based verdict before about GBP 150 per arm; expect a directional read only.
+- Still open for the user: Shopify delivery dates (window now Wed 23 Dec - Mon 4 Jan), abandoned-checkout email timing, E clone product description (lists 8 markers in the box).
