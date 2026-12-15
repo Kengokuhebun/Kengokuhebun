@@ -1,5 +1,7 @@
 # Glowling: path to GBP 1,000 days, and life after gifting season (2026-12-15)
 
+> SUPERSEDED 2026-12-15 by ads/plans/SCALE-PLAN-v2-20261215.md. This version wrongly called the price/offer test untested; it was run Dec 1-3 (R4: A control, B ladder, E +14% price). See ads/plans/TEST-HISTORY-and-LEARNINGS-20261215.md.
+
 Tags: [DATA] = from your Meta/Shopify/repo numbers. [OUTSIDE] = web sources, mostly vendor/agency blogs, so directional only. [INFERENCE] = my reasoning. Nothing here is a promise; it is a staged plan with gates.
 
 ## 1. The honest starting point [DATA]
