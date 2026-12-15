@@ -350,3 +350,9 @@ Their ad sets stay live with their other ads (C3: FreeShipProven; C4: OrigO2). S
 - Meta (all PAUSED, no floors set yet): R6_C18_CompetitorStatics 120253152716980104 with C18_A_GiftBoxesTwoHands 120253152717610104 and C18_A_MemeIpad540 120253152717940104; R6_C19_SupplierVideos 120253152718220104 with C19_A_SupplierVidTiffany 120253152719090104 and C19_A_SupplierVidMark 120253152719390104. Videos 2046056306028704 / 1158561550220420 (processed, 20.8 s).
 - Same as the control: copy (L1 body, price $69.98 for three), headline "The toy that doesn't go in the garage", description, page A (offer-a) link and CTA, UTM tags, US/CA/AU 28-65, purchase goal, identity attached, 83 enhancements + multi-advertiser OPT_OUT. Only the creative differs.
 - NOT launched: floors are full with the A/E/F price test (combined-minimum limit); launch after the Dec 19-20 read or in place of an arm. Open checks: supplier clip board vs ours (orange LED strip), AI-drawn box text on the gift photo, possible AI label.
+
+## 2026-12-15 — C18 statics and C19 supplier videos LAUNCHED (user: Lydia confirmed the clip is our board, "launch the drafts")
+- Activated R6_C18_CompetitorStatics (gift photo two-hands, meme v1) and R6_C19_SupplierVideos (Tiffany and Mark voice cuts), floor GBP 5/day each; the four ads ACTIVE (IN_PROCESS review at read-back, no issues). Meta accepted floors totalling GBP 55 (C7/C15/C17 at 15 each + C18/C19 at 5 each), so the earlier GBP 45-54 limit guess was wrong.
+- CBO budget unchanged GBP 150/day. Floors now committed GBP 55; remaining cells (C3, C4, C6, C8, C10) have none.
+- Read rules: kill an ad at GBP 25 with 0 ATC; advance at GBP 50 with 4+ ATC and 1+ IC; no purchase calls before GBP 150/arm. Compare against C7 (control creative, page A). With only GBP 5/day guaranteed each, expect a thin sample; first look Dec 18-19.
+- Confirmed with the supplier: the clip shows our board.
