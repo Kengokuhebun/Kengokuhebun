@@ -21,3 +21,6 @@ Spent about $0.72 of Revana credit (balance about $6.24): 2 ElevenLabs v4 voice-
 - ads/iterations/dec15/gift_boxes_snow.jpg (our teal boxes, red bows, "To Mia"/"To Noah" tags, "BUY 2 GET 1 FREE" sticky, snowy porch). Second gift variant not kept (first was best).
 - ads/iterations/dec15/meme_ipad_540_v1.jpg and _v2.jpg (original cartoon, captions added in code, "Buy 2, Get 1 FREE" badge).
 Not yet in Meta. Open checks before launch: (1) the supplier clip's board has an orange LED strip, ours has a rainbow base: confirm with Lydia it is our board and that we may use the clip; (2) gift photo box text is partly AI-rendered and the sticky's "FREE" is clipped by the glove: check at full size; (3) floors are full with the A/E/F price test, so new creative cells would wait until the Dec 19-20 read or replace an arm.
+
+## UPDATE: gift photo redone (user: three hands, looks odd)
+The first gift photo had three gloves. Rebuilt with explicit hand counts and the sticky stuck on the box: ads/iterations/dec15/gift_boxes_snow_two_hands.jpg (exactly two gloved hands) and gift_boxes_snow_no_hands.jpg (boxes on a snowy bench). Old gift_boxes_snow.jpg removed. Extra cost about $0.16. Two more variants not kept.
