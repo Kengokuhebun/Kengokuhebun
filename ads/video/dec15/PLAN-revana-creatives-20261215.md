@@ -14,3 +14,10 @@ CHECK BEFORE LAUNCH: the board in the clip has an orange LED strip; ours lights 
 
 ## 3. Not done on purpose
 AI woman saying "I bought this for my kids" (invented testimonial). Use a real person with our box instead.
+
+## RESULT (built, user "yes go build all of it")
+Spent about $0.72 of Revana credit (balance about $6.24): 2 ElevenLabs v4 voice-overs ($0.14), 2 edits ($0.42), 4 nano-banana-pro images ($0.16).
+- ads/video/dec15/supplier_clip_voice_tiffany.mp4 and supplier_clip_voice_mark.mp4: 20.8 s, 720x1280, same cut (clean supplier seconds 2.0-6.9, 13.0-14.9, 15.0-21.0, then an 8 s end card of the circle ad with the "Free shipping / Only on our website" pill and "Neon markers sold separately"), auto captions (yellow highlight, top), marimba bed at 12% under the voice.
+- ads/iterations/dec15/gift_boxes_snow.jpg (our teal boxes, red bows, "To Mia"/"To Noah" tags, "BUY 2 GET 1 FREE" sticky, snowy porch). Second gift variant not kept (first was best).
+- ads/iterations/dec15/meme_ipad_540_v1.jpg and _v2.jpg (original cartoon, captions added in code, "Buy 2, Get 1 FREE" badge).
+Not yet in Meta. Open checks before launch: (1) the supplier clip's board has an orange LED strip, ours has a rainbow base: confirm with Lydia it is our board and that we may use the clip; (2) gift photo box text is partly AI-rendered and the sticky's "FREE" is clipped by the glove: check at full size; (3) floors are full with the A/E/F price test, so new creative cells would wait until the Dec 19-20 read or replace an arm.
