@@ -356,3 +356,8 @@ Their ad sets stay live with their other ads (C3: FreeShipProven; C4: OrigO2). S
 - CBO budget unchanged GBP 150/day. Floors now committed GBP 55; remaining cells (C3, C4, C6, C8, C10) have none.
 - Read rules: kill an ad at GBP 25 with 0 ATC; advance at GBP 50 with 4+ ATC and 1+ IC; no purchase calls before GBP 150/arm. Compare against C7 (control creative, page A). With only GBP 5/day guaranteed each, expect a thin sample; first look Dec 18-19.
 - Confirmed with the supplier: the clip shows our board.
+
+## 2026-12-15 — Delivery estimates turned OFF by the user (verified)
+- Admin screenshot: Settings > Shipping and delivery > Delivery estimates = Off. API: deliveryPromiseSettings.deliveryDatesEnabled = false.
+- Checkout test US/CA/AU on page F: 14 of 14 checks pass in each region (the "no delivery date on shipping" check now passes). 
+- NEW FINDING: checkout now shows "Standard 5 to 10 business days FREE" in US/CA/AU, and the admin Shipping page shows the US rate as "Free shipping (5 to 10 business days)". The API (deliveryProfile General profile) says the rate names are plain "Free shipping" with no description, so the text comes from a market-level delivery-time setting not visible through the API. 5-10 business days is shorter than the supplier's real 10-18 days: it is a live, optimistic delivery promise. Needs the user to edit the rate in admin (remove the estimate or set an honest range confirmed by Lydia), then re-test.
