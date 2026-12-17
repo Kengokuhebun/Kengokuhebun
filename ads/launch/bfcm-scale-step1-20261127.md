@@ -376,3 +376,12 @@ Their ad sets stay live with their other ads (C3: FreeShipProven; C4: OrigO2). S
 - Page F (C17, $89.98): GBP 33 spent, 18 link clicks, 0 add-to-carts in Meta (kill rule: GBP 25 with 0 ATC); Shopify human sessions since Dec 15: page A 131 sessions / 27 carts (21%) / 8 completed; page F 20 / 1 (5%) / 0; page E 12 / 2 (17%) / 1 completed.
 - PAUSED: ad set R6_C17_CircleOnPageF (and its ad) and ad C6_A_XmasPill (GBP 137, 3 purchases, ROAS 1.04). Nothing deleted; reversible. CBO budget unchanged GBP 150/day; R7 bid-cap pilot unchanged (GBP 38 in first hours, 12 ATC, 0 purchases yet).
 - Expected effect: about GBP 25/day moves to other ads; estimated blended ROAS 1.45-1.6 (assumes marginal ROAS 1.2-1.9 on the extra spend). Read Dec 18-19.
+
+## Dec 17 — R7 bid-cap pilot budget £50 → £150/day (user approved)
+
+- Ad set R7_BidCap30_ProvenCreatives (120253173177810104): daily_budget 5000 → 15000. Read-back confirmed 15000, ACTIVE, LOWEST_COST_WITH_BID_CAP, bid_amount 3100 (£31) unchanged.
+- Basis: Dec 16 full day R7 £52.6 / 3 purchases / £157.9 rev / ROAS 3.0 / CPA £17.5. Account Dec 15 ROAS 1.89, Dec 16 2.52 (meets ≥1.8 for 2 days rule). R6 main CBO untouched at £150/day.
+- Purpose: answer "is it just low spend?" If R7 spends ≥£120/day at CPA ≤£31 → budget-limited, keep stepping up. If it stalls at ~£60–100 → ceiling at this cap with 2 ads; growth = new circle-ad iterations + offer, not budget.
+- Safety rule: if 2-day CPA > £31 (ROAS < 1.76), drop back to £50.
+- Expected: CPA drifts from £17.5 toward the cap; profit/day ≈ orders × £31 − spend; possible 1-day learning wobble; slight extra overlap with R6 (same 2 ads).
+- Read: Dec 19.
