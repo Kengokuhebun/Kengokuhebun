@@ -113,7 +113,7 @@
  <div>
   <div class="gw-proof"><div class="gw-faces" aria-hidden="true"><img src="https://randomuser.me/api/portraits/thumb/women/44.jpg" alt="" loading="lazy" width="26" height="26"><img src="https://randomuser.me/api/portraits/thumb/men/32.jpg" alt="" loading="lazy" width="26" height="26"><img src="https://randomuser.me/api/portraits/thumb/women/68.jpg" alt="" loading="lazy" width="26" height="26"><img src="https://randomuser.me/api/portraits/thumb/men/85.jpg" alt="" loading="lazy" width="26" height="26"></div><span><span class="gw-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <b>Trusted by families worldwide</b></span></div>
   <h1>Glowling LED Drawing Board</h1>
-  <div class="gw-pr"><b data-p="1">&nbsp;</b><span class="gw-badge">BUY 2, GET 1 FREE</span></div>
+  <div class="gw-pr"><b data-p="2">&nbsp;</b><span style="font-size:15px;font-weight:600;margin:0 8px 0 2px">for 3 &middot; <span data-p="e"></span> each</span><span class="gw-badge">BUY 2, GET 1 FREE</span></div>
 
   <div class="gw-offer">
    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="gw-i gw-i--lg"><path d="M20 12v10H4V12"/><rect x="2" y="7" width="20" height="5"/><path d="M12 22V7M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z"/></svg>

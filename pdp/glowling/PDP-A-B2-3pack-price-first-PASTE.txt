@@ -1,0 +1,14 @@
+B2 - show the 3-pack price first on page A (Dec 17)
+
+Where: Shopify admin > Online Store > Themes > Customize > the Glowling LED Drawing Board product (default template, page A) > the Custom Liquid block that holds the Glowling page code.
+
+Do: use Ctrl+F / Cmd+F inside that block to find this exact line (it appears once):
+
+<div class="gw-pr"><b data-p="1">&nbsp;</b><span class="gw-badge">BUY 2, GET 1 FREE</span></div>
+
+Replace it with:
+
+<div class="gw-pr"><b data-p="2">&nbsp;</b><span style="font-size:15px;font-weight:600;margin:0 8px 0 2px">for 3 &middot; <span data-p="e"></span> each</span><span class="gw-badge">BUY 2, GET 1 FREE</span></div>
+
+Save. Result: the headline price reads "$69.98 for 3 · $23.33 each  BUY 2, GET 1 FREE" (in each market's currency) instead of "$34.99". Nothing else changes; the tiers, cart and prices stay the same.
+Undo: put the original line back.

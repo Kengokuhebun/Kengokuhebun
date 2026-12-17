@@ -385,3 +385,21 @@ Their ad sets stay live with their other ads (C3: FreeShipProven; C4: OrigO2). S
 - Safety rule: if 2-day CPA > £31 (ROAS < 1.76), drop back to £50.
 - Expected: CPA drifts from £17.5 toward the cap; profit/day ≈ orders × £31 − spend; possible 1-day learning wobble; slight extra overlap with R6 (same 2 ads).
 - Read: Dec 19.
+
+## Dec 17 (late) — Protocol 3x ROAS, execution day 1 (user: "go and execute the protocol")
+
+Protocol: ads/plans/PROTOCOL-3X-ROAS-20261217.md. Running now, all in R7 campaign 120253173176170104 (ABO, bid cap £31 per ad set). R6 untouched at £150.
+
+| Cell | Ad set | Budget | One change vs control | Ads |
+|---|---|---|---|---|
+| A1 age | R7b_Age35-64_BidCap31_ProvenCreatives 120253209000080104 | £50 | ages 35–64 only (control R7 = 28–65+) | same 2 posts (circle 120253209000410104, free-ship 120253209000500104) |
+| C-G1 | R7c_CG1_CircleGrandkidPill_BidCap31 120253209008490104 | £40 | pill "One for each grandkid / Buy 2, Get 1 FREE" (control = circle Xmas pill) | 120253209008780104, creative 1488560556800144 |
+| C-S1 | R7d_CS1_CircleScreenFreePill_BidCap31 120253209008990104 | £40 | pill "The screen-free hour / Buy 2, Get 1 FREE" | 120253209009180104, creative 1156778653920189 |
+
+- New creatives copy C7 exactly (L1 copy, headline, page A link, all creative features opted out); only the image pill changed. Images: ads/iterations/dec18/.
+- All read back ACTIVE. Max added daily budget £130 (bid caps limit actual spend).
+- Retargeting (D1) BLOCKED: Meta error 2663, Custom Audiences terms not accepted. User must accept at facebook.com/customaudiences/app/tos/?act=1598462168591762, then I create RT_ATC_IC_30d / RT_SiteVisitors_30d / RT_Purchasers_180d and the retargeting ad set.
+- B2 (3-pack price first): paste file pdp/glowling/PDP-A-B2-3pack-price-first-PASTE.txt (source copies updated). Not live until user pastes.
+- iPad funnel walk (emulated): page, cart, checkout all work; iPad weakness is audience, not a bug.
+- Held to keep ≤3 tests at once: B3 price re-test (Dec 21), A2 US-only (after A1 read), C-G2 grandparent photo (needs Revana quote).
+- Reads: A1/C-G1/C-S1 kill/advance at £25/£50; purchase calls at £150 per cell. First look Dec 19.
