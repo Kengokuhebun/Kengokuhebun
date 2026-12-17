@@ -77,3 +77,12 @@ Sources: ads/launch/* (incl. the running log bfcm-scale-step1-20261127.md), ads/
 | Supplier capacity, speed and safety test reports | Not yet answered by Lydia. |
 | Provenance of the L1 story and the woman/kids photos | Unconfirmed since Nov 29 (first-person story, likely AI-generated people). |
 | Sales tax / VAT advice | Open since Nov 29. |
+
+## Dec 17 — Mentor answer on scaling (Discord, samba 1-on-1)
+
+- Budget: doubles budgets "hella" only if ROAS holds; otherwise +20% or no change.
+- Structure: scaled in the same campaign.
+- Iterations: new ads every 2–3 days depending on campaign performance.
+- **His winners were 4+ ROAS, campaign overall 2.5–3 when he scaled.**
+- Our comparison: winners C3 ~1.77 / C7 ~2.24 (Dec 3–16), campaign ~1.25–1.55, break-even ~1.76. Method is broadly the same as ours; the gap is ROAS level (~2x), not budget courage.
+- Implication: don't treat ~2 ROAS ads as scale winners. Bar for "scale winner" = ~3+ ad-level ROAS over ≥£150. Priority shifts to finding a step-change creative/angle and lifting AOV/CVR, not budget.
