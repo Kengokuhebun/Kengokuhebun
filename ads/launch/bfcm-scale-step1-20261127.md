@@ -403,3 +403,4 @@ Protocol: ads/plans/PROTOCOL-3X-ROAS-20261217.md. Running now, all in R7 campaig
 - iPad funnel walk (emulated): page, cart, checkout all work; iPad weakness is audience, not a bug.
 - Held to keep ≤3 tests at once: B3 price re-test (Dec 21), A2 US-only (after A1 read), C-G2 grandparent photo (needs Revana quote).
 - Reads: A1/C-G1/C-S1 kill/advance at £25/£50; purchase calls at £150 per cell. First look Dec 19.
+- Dec 18 00:05 fix: the 3 new ad sets (R7b/R7c/R7d) were missing regional_regulation_identities (AU verified advertiser/payer 1868951267674263), so Meta showed "Partial delivery" (error 3858810, AU blocked). Added; read back clean, no issues. Remember: every new ad set targeting AU needs this field.
