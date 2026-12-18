@@ -423,3 +423,8 @@ Protocol: ads/plans/PROTOCOL-3X-ROAS-20261217.md. Running now, all in R7 campaig
 - Live now: R7 pilot £150 (cap £31), R9 CG1/CS1/CG2/A1 £40 each, R8 £15. Max daily budgets £325; expected spend about £270/day (R7 stalls near £100).
 - Safety check: if the account drops below about 6 orders a day for 2 days, turn R6 back on.
 - A1 read: compare R9_A1 against the R7 all-ages control on add-to-cart rate and cost per order. Note the two cells differ on bid strategy too (uncapped vs £31 cap), so the read is directional only.
+
+## Dec 19 (00:15 UK) — CS1 paused (user: "Pause CS1 and draft the hook lines")
+- PAUSED ad set R9_CS1_CircleScreenFreePill 120253209323980104 (£56, 19 clicks, 4 ATC, 1 IC, 0 orders; weakest of 4 live tests; rule: back to 3). Read back PAUSED.
+- Live tests now: R9 CG1, CG2, A1 (age). H1 hook test drafted at ads/copy/hooks/H1-hook-test-20261219.md, awaiting user approval.
+- CG1 call at £150 (~Dec 21): if 3+ ROAS, add as a third ad in the R7 bid cap. P1 grandparent prelander to be written for ~Dec 21–22.
