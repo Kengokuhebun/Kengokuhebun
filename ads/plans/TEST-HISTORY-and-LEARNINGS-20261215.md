@@ -86,3 +86,10 @@ Sources: ads/launch/* (incl. the running log bfcm-scale-step1-20261127.md), ads/
 - **His winners were 4+ ROAS, campaign overall 2.5–3 when he scaled.**
 - Our comparison: winners C3 ~1.77 / C7 ~2.24 (Dec 3–16), campaign ~1.25–1.55, break-even ~1.76. Method is broadly the same as ours; the gap is ROAS level (~2x), not budget courage.
 - Implication: don't treat ~2 ROAS ads as scale winners. Bar for "scale winner" = ~3+ ad-level ROAS over ≥£150. Priority shifts to finding a step-change creative/angle and lifting AOV/CVR, not budget.
+
+## Dec 18 — Mentor follow-up: what made 4+ ads different
+- "The biggest changes I've seen to improve a copy are changing the hook, image, or sending it to a prelander."
+- "Altogether in the ad account, finding a new/profitable angle rips."
+- Our status: image ✔ testing (pills, grandparent photo); angle ✔ testing (grandparent, screen-free); **hook ✘ never cleanly tested** (S2 contaminated, C14 number hook 1.25 on £51); **prelander ~ inconclusive** (C5 listicle, Meta 1/£95 but Shopify showed 2 more Meta missed; paused Dec 13).
+- Link to data: 65+ lose interest on the product page (click→ATC 26–29% vs ~50%). A prelander that warms them up before the page is the direct fix to test.
+- Added to protocol queue: H1 hook test (3 first lines on circle ad, body/image unchanged), P1 prelander re-test (grandparent advertorial → page A).
