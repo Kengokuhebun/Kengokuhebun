@@ -436,3 +436,4 @@ Protocol: ads/plans/PROTOCOL-3X-ROAS-20261217.md. Running now, all in R7 campaig
   * H1_B_GrandparentGarage 120253223872350104 / creative 1453865976735589: "For grandparents tired of buying toys that end up in the garage. …"
   * H1_C_GrandparentVisit 120253223872380104 / creative 1031717749983042: "Something for the grandkids to do at your house that isn't a screen. …"
 - All PAUSED, read back clean. Awaiting the user's go to activate.
+- Dec 19 (00:40 UK): H1 ACTIVATED (user: "Go"). Ad set ACTIVE; 3 ads IN_PROCESS (Meta review), no issues. Live now: R7 pilot £150 (cap £31), R9 CG1 £40, CG2 £40, A1 £40, H1 £60, R8 £15. First H1 look Dec 20; 48h starvation check Dec 21 (split any ad under £10).
