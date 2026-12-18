@@ -415,3 +415,11 @@ Protocol: ads/plans/PROTOCOL-3X-ROAS-20261217.md. Running now, all in R7 campaig
 - Account: Dec 16 £194 / 9 orders / 2.51 → Dec 17 £257 / 4 / 0.86 → Dec 18 £425 / 8 / 1.01. Shopify UTMs match Meta (12 orders).
 - R6 £294 / 1 order / 0.19; R7 £199 / 8 / 2.15 (circle 4.46, free-ship 1.32); R9 £158 / 3 / 1.04; R8 £25 / 0; R7b £0.90 (not delivering).
 - Proposed to the user (awaiting yes): pause R6 campaign 120252959336660104; move A1 age test from R7b (bid cap) to an uncapped R9 ad set.
+
+## Dec 18 (23:30 UK) — R6 paused, A1 age test moved to R9 (user: "Pause R6 and move A1")
+- PAUSED campaign Glowling_R6_Iterate_CBO 120252959336660104 at campaign level (all cells left as they were, nothing deleted). Basis: Dec 17–18 £294 / 1 order / ROAS 0.19, while R7 ran the same two posts at 2.15; account spend went £194 → £425/day with orders flat.
+- PAUSED ad set R7b_Age35-64_BidCap31_ProvenCreatives 120253209000080104 (spent £0.90 in a day: 35–64 couldn't win auctions under the £31 cap).
+- NEW in R9 (uncapped ABO): ad set R9_A1_Age35-64_ProvenPosts 120253223845530104, £40/day, LOWEST_COST_WITHOUT_CAP, ages 35–64, US/CA/AU, targeting/attribution/pixel copied from R7b, AU identity 1868951267674263 set. Ads: R9_A1_CircleXmas_post 120253223845980104 (creative 1716545006481740) and R9_A1_FreeShipProven_post 120253223846190104 (creative 1452072683577816). Built paused, read back, then activated; ads IN_PROCESS (review) at read-back.
+- Live now: R7 pilot £150 (cap £31), R9 CG1/CS1/CG2/A1 £40 each, R8 £15. Max daily budgets £325; expected spend about £270/day (R7 stalls near £100).
+- Safety check: if the account drops below about 6 orders a day for 2 days, turn R6 back on.
+- A1 read: compare R9_A1 against the R7 all-ages control on add-to-cart rate and cost per order. Note the two cells differ on bid strategy too (uncapped vs £31 cap), so the read is directional only.
