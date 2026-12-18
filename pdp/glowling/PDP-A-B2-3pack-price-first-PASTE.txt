@@ -1,6 +1,6 @@
 B2 - show the 3-pack price first on page A (Dec 17)
 
-Where: Shopify admin > Online Store > Themes > Customize > the Glowling LED Drawing Board product (default template, page A) > the Custom Liquid block that holds the Glowling page code.
+Where: Shopify admin > Online Store > Themes > Customize > the product template "offer-a" (the one the ads link to, ?view=offer-a) > the Custom Liquid block that holds the Glowling page code.
 
 Do: use Ctrl+F / Cmd+F inside that block to find this exact line (it appears once):
 
