@@ -428,3 +428,11 @@ Protocol: ads/plans/PROTOCOL-3X-ROAS-20261217.md. Running now, all in R7 campaig
 - PAUSED ad set R9_CS1_CircleScreenFreePill 120253209323980104 (£56, 19 clicks, 4 ATC, 1 IC, 0 orders; weakest of 4 live tests; rule: back to 3). Read back PAUSED.
 - Live tests now: R9 CG1, CG2, A1 (age). H1 hook test drafted at ads/copy/hooks/H1-hook-test-20261219.md, awaiting user approval.
 - CG1 call at £150 (~Dec 21): if 3+ ROAS, add as a third ad in the R7 bid cap. P1 grandparent prelander to be written for ~Dec 21–22.
+
+## Dec 19 (00:30 UK) — H1 hook test BUILT PAUSED (user: "Go" to build paused)
+- Ad set R9_H1_HookTest 120253223872040104 in R9 (uncapped), £60/day, ages 28–65+, US/CA/AU, AU identity 1868951267674263, purchase/pixel/attribution copied from CG1.
+- 3 new creatives (fresh, no post history, so likes don't favour any): circle image c4370579, headline "The toy that doesn't go in the garage", description, page A offer-a, CTA Shop Now, UTMs, 83 features + multi-advertiser OPT_OUT. Body after the first line identical to circle creative 1716545006481740 (verified string-equal).
+  * H1_A_Control 120253223872160104 / creative 1712296103932675: "My 5-year-old asks for this by name. …"
+  * H1_B_GrandparentGarage 120253223872350104 / creative 1453865976735589: "For grandparents tired of buying toys that end up in the garage. …"
+  * H1_C_GrandparentVisit 120253223872380104 / creative 1031717749983042: "Something for the grandkids to do at your house that isn't a screen. …"
+- All PAUSED, read back clean. Awaiting the user's go to activate.
