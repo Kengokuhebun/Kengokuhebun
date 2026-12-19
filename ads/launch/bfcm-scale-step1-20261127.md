@@ -437,3 +437,8 @@ Protocol: ads/plans/PROTOCOL-3X-ROAS-20261217.md. Running now, all in R7 campaig
   * H1_C_GrandparentVisit 120253223872380104 / creative 1031717749983042: "Something for the grandkids to do at your house that isn't a screen. …"
 - All PAUSED, read back clean. Awaiting the user's go to activate.
 - Dec 19 (00:40 UK): H1 ACTIVATED (user: "Go"). Ad set ACTIVE; 3 ads IN_PROCESS (Meta review), no issues. Live now: R7 pilot £150 (cap £31), R9 CG1 £40, CG2 £40, A1 £40, H1 £60, R8 £15. First H1 look Dec 20; 48h starvation check Dec 21 (split any ad under £10).
+
+## Dec 19 (08:00 UK) — R7 free-ship ad and R8 retargeting PAUSED (user: "Yes and pause the retargeting campaign")
+- PAUSED ad R7_A_FreeShipProven_post 120253173179700104 (Dec 17–19: £179, 5 orders, ROAS 1.38, CPA £35.7 > £31 break-even; took 75% of R7 spend). R7 pilot now runs the circle post only (R7_A_CircleXmas_post 120253173178950104: £58, 4 orders, 4.08). Budget £150 and cap £31 unchanged. Free-ship stays live in R9 A1.
+- PAUSED campaign Glowling_R8_Retarget_ABO 120253209092230104 (£29, 8 clicks, 1 ATC, 0 orders; £3.70 per click).
+- Expect R7 spend to fall (estimate £30–60/day). Live now: R7 circle £150 cap £31; R9 CG1 £40, CG2 £40, A1 £40, H1 £60. Read tonight: first full day without R6.
