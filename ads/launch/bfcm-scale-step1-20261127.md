@@ -442,3 +442,16 @@ Protocol: ads/plans/PROTOCOL-3X-ROAS-20261217.md. Running now, all in R7 campaig
 - PAUSED ad R7_A_FreeShipProven_post 120253173179700104 (Dec 17–19: £179, 5 orders, ROAS 1.38, CPA £35.7 > £31 break-even; took 75% of R7 spend). R7 pilot now runs the circle post only (R7_A_CircleXmas_post 120253173178950104: £58, 4 orders, 4.08). Budget £150 and cap £31 unchanged. Free-ship stays live in R9 A1.
 - PAUSED campaign Glowling_R8_Retarget_ABO 120253209092230104 (£29, 8 clicks, 1 ATC, 0 orders; £3.70 per click).
 - Expect R7 spend to fall (estimate £30–60/day). Live now: R7 circle £150 cap £31; R9 CG1 £40, CG2 £40, A1 £40, H1 £60. Read tonight: first full day without R6.
+
+## Dec 20 (08:30 UK) — SNIPE built PAUSED in R9 (user: "Go Stage 1")
+Control: circle ad (image c4370579, L1 story, page A offer-a, headline "The toy that doesn't go in the garage"), fresh copy so no variant carries post likes. Audience 35–64 (A1 lead; control sits in the same audience), US/CA/AU, AU identity 1868951267674263, uncapped, purchase on pixel 1736160617626618, £35/day each, campaign Glowling_R9_CreativeTest_ABO 120253209323570104.
+| Ad set | Ad | Creative | One change vs control |
+|---|---|---|---|
+| R9_SN_Control_Circle 120253240117690104 | 120253240120710104 | 1712296103932675 (reused H1 control) | none |
+| R9_SN_S1_NumberHook 120253240118000104 | 120253240121340104 | 1541461711372141 | first line: "$847 since January. That is what I spent trying to keep my boys off the iPad before dinner." |
+| R9_SN_S3_PeerHook 120253240118180104 | 120253240121750104 | 1715747786790896 | first line: "A mum from preschool pickup sent me a photo. Her son was at her kitchen bench, drawing a dinosaur on something that glowed." |
+| R9_SN_S4_GrandkidPill 120253240118400104 | 120253240122100104 | 1488560556800144 (CG1) | pill only: "One for each grandkid" |
+- Read back clean: all PAUSED; story below the first line string-identical to control in all four; same headline, description, link, UTMs; 83 creative features + multi-advertiser OPT_OUT on all four creatives.
+- Caveat: each hook also appears later in the body as a callback (small contaminant).
+- Reads: £25 per arm (kill at £25 with 0 ATC and 12+ clicks), £50 (advance with 4+ ATC and 1+ IC), £150 (purchase call; graduate 3+ purchases under £30, £70+ spent, Shopify-confirmed).
+- Stage 2 (awaiting user go): activate these four; pause CG1 120253209323620104, CG2 120253209324320104, H1 120253223872040104.
