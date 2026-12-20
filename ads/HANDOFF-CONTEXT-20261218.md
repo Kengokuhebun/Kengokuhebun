@@ -59,6 +59,9 @@ Read this first, then the files in section 7. You are the Meta ads + Shopify ope
 - Creatives: circle 1716545006481740; free-ship 1452072683577816.
 - Build JSONs: `ads/bfcm-statics/*.json`.
 
+## 4b. Changes Dec 18 23:30 UK
+- R6 campaign PAUSED (user yes). R7b PAUSED. A1 age test rebuilt uncapped as R9_A1_Age35-64_ProvenPosts 120253223845530104 (£40). Safety check: under ~6 orders/day for 2 days → turn R6 back on. Read: ads/reads/READ-20261218-dec17-18.md.
+
 ## 5. Next actions (Dec 19 read)
 1. **Pull Dec 17–19 by campaign, ad set and ad.** Watch the R6 vs R7 overlap: the same posts appear in R6 (C3/C7), R7, R7b and R8.
 2. **R6 trim (user is considering pausing all of R6; advise trimming):** pause the R6 cells at or past the kill rule. Likely C19 supplier videos, C18 competitor statics, and C7's duplicate of the circle ad, whose R7 twin gets the sales. Also C10, C4 and C8 if they're still spending. Keep C3 (and C15 if it's alive). Show the list and get a yes before pausing.

@@ -409,3 +409,36 @@ Protocol: ads/plans/PROTOCOL-3X-ROAS-20261217.md. Running now, all in R7 campaig
 - Dec 18: C-G2 grandparent cell LIVE. Ad set R7e_CG2_GrandmaPhoto_GLong_BidCap31 120253209224280104 (£40, cap £31, ages 28–65+, US/CA/AU, AU identity set), ad 120253209224420104, creative 1170807382499001. Image: ads/iterations/dec18/grandma/G4b_boy_stand_PICK.jpg (Revana, stand matched to store main photo per user). Copy: G-LONG (400 words, second person) with "ships from China" removed (final text ads/bfcm-statics/g_long_final.txt); headline "One glowing board for each grandkid"; description "Free shipping + tracing book"; page A offer-a. Two variables vs control (photo + copy) by design = angle test. Revana spend Dec 18: $0.32.
 - Now 4 tests live (A1, C-G1, C-S1, C-G2): pause the weakest at the Dec 19 read.
 - Dec 18 00:50: Creative tests moved out of the bid cap (caps starve new creatives with no history; kill rule already limits downside). New campaign Glowling_R9_CreativeTest_ABO 120253209323570104, lowest cost no cap, £40/day each, same targeting/AU identity, same creatives: R9_CG1_CircleGrandkidPill 120253209323620104, R9_CS1_CircleScreenFreePill 120253209323980104, R9_CG2_GrandmaPhoto_GLong 120253209324320104. Old capped copies R7c/R7d/R7e PAUSED (no spend yet). R7 now = scaling only: pilot £150 + R7b age test £50 (both proven posts, like-for-like). Rule going forward: test in R9 (uncapped ABO, kill rules), scale proven winners in bid cap.
+
+## Dec 18 (23:00 UK) — Dec 17–18 read, no changes made
+- Meta token renewed (new Network secret); access OK. Full read: ads/reads/READ-20261218-dec17-18.md.
+- Account: Dec 16 £194 / 9 orders / 2.51 → Dec 17 £257 / 4 / 0.86 → Dec 18 £425 / 8 / 1.01. Shopify UTMs match Meta (12 orders).
+- R6 £294 / 1 order / 0.19; R7 £199 / 8 / 2.15 (circle 4.46, free-ship 1.32); R9 £158 / 3 / 1.04; R8 £25 / 0; R7b £0.90 (not delivering).
+- Proposed to the user (awaiting yes): pause R6 campaign 120252959336660104; move A1 age test from R7b (bid cap) to an uncapped R9 ad set.
+
+## Dec 18 (23:30 UK) — R6 paused, A1 age test moved to R9 (user: "Pause R6 and move A1")
+- PAUSED campaign Glowling_R6_Iterate_CBO 120252959336660104 at campaign level (all cells left as they were, nothing deleted). Basis: Dec 17–18 £294 / 1 order / ROAS 0.19, while R7 ran the same two posts at 2.15; account spend went £194 → £425/day with orders flat.
+- PAUSED ad set R7b_Age35-64_BidCap31_ProvenCreatives 120253209000080104 (spent £0.90 in a day: 35–64 couldn't win auctions under the £31 cap).
+- NEW in R9 (uncapped ABO): ad set R9_A1_Age35-64_ProvenPosts 120253223845530104, £40/day, LOWEST_COST_WITHOUT_CAP, ages 35–64, US/CA/AU, targeting/attribution/pixel copied from R7b, AU identity 1868951267674263 set. Ads: R9_A1_CircleXmas_post 120253223845980104 (creative 1716545006481740) and R9_A1_FreeShipProven_post 120253223846190104 (creative 1452072683577816). Built paused, read back, then activated; ads IN_PROCESS (review) at read-back.
+- Live now: R7 pilot £150 (cap £31), R9 CG1/CS1/CG2/A1 £40 each, R8 £15. Max daily budgets £325; expected spend about £270/day (R7 stalls near £100).
+- Safety check: if the account drops below about 6 orders a day for 2 days, turn R6 back on.
+- A1 read: compare R9_A1 against the R7 all-ages control on add-to-cart rate and cost per order. Note the two cells differ on bid strategy too (uncapped vs £31 cap), so the read is directional only.
+
+## Dec 19 (00:15 UK) — CS1 paused (user: "Pause CS1 and draft the hook lines")
+- PAUSED ad set R9_CS1_CircleScreenFreePill 120253209323980104 (£56, 19 clicks, 4 ATC, 1 IC, 0 orders; weakest of 4 live tests; rule: back to 3). Read back PAUSED.
+- Live tests now: R9 CG1, CG2, A1 (age). H1 hook test drafted at ads/copy/hooks/H1-hook-test-20261219.md, awaiting user approval.
+- CG1 call at £150 (~Dec 21): if 3+ ROAS, add as a third ad in the R7 bid cap. P1 grandparent prelander to be written for ~Dec 21–22.
+
+## Dec 19 (00:30 UK) — H1 hook test BUILT PAUSED (user: "Go" to build paused)
+- Ad set R9_H1_HookTest 120253223872040104 in R9 (uncapped), £60/day, ages 28–65+, US/CA/AU, AU identity 1868951267674263, purchase/pixel/attribution copied from CG1.
+- 3 new creatives (fresh, no post history, so likes don't favour any): circle image c4370579, headline "The toy that doesn't go in the garage", description, page A offer-a, CTA Shop Now, UTMs, 83 features + multi-advertiser OPT_OUT. Body after the first line identical to circle creative 1716545006481740 (verified string-equal).
+  * H1_A_Control 120253223872160104 / creative 1712296103932675: "My 5-year-old asks for this by name. …"
+  * H1_B_GrandparentGarage 120253223872350104 / creative 1453865976735589: "For grandparents tired of buying toys that end up in the garage. …"
+  * H1_C_GrandparentVisit 120253223872380104 / creative 1031717749983042: "Something for the grandkids to do at your house that isn't a screen. …"
+- All PAUSED, read back clean. Awaiting the user's go to activate.
+- Dec 19 (00:40 UK): H1 ACTIVATED (user: "Go"). Ad set ACTIVE; 3 ads IN_PROCESS (Meta review), no issues. Live now: R7 pilot £150 (cap £31), R9 CG1 £40, CG2 £40, A1 £40, H1 £60, R8 £15. First H1 look Dec 20; 48h starvation check Dec 21 (split any ad under £10).
+
+## Dec 19 (08:00 UK) — R7 free-ship ad and R8 retargeting PAUSED (user: "Yes and pause the retargeting campaign")
+- PAUSED ad R7_A_FreeShipProven_post 120253173179700104 (Dec 17–19: £179, 5 orders, ROAS 1.38, CPA £35.7 > £31 break-even; took 75% of R7 spend). R7 pilot now runs the circle post only (R7_A_CircleXmas_post 120253173178950104: £58, 4 orders, 4.08). Budget £150 and cap £31 unchanged. Free-ship stays live in R9 A1.
+- PAUSED campaign Glowling_R8_Retarget_ABO 120253209092230104 (£29, 8 clicks, 1 ATC, 0 orders; £3.70 per click).
+- Expect R7 spend to fall (estimate £30–60/day). Live now: R7 circle £150 cap £31; R9 CG1 £40, CG2 £40, A1 £40, H1 £60. Read tonight: first full day without R6.
