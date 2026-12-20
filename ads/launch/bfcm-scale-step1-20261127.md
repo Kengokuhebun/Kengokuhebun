@@ -461,3 +461,7 @@ Control: circle ad (image c4370579, L1 story, page A offer-a, headline "The toy 
 - PAUSED ad sets R9_CG1_CircleGrandkidPill 120253209323620104 (£97, 1.13), R9_CG2_GrandmaPhoto_GLong 120253209324320104 (£104, 0.53), R9_H1_HookTest 120253223872040104 (£96, 0 orders; grandparent lines had worst click cost). Read back PAUSED.
 - Live ads now: R7 circle (£150 budget, cap £31), R9 A1 (£40; circle + free-ship), R9 SN x4 (£35 each, 35–64, uncapped). Max daily budget £330; expected spend £240–270.
 - Reads: £25 per arm (about Dec 21 evening), £50 (about Dec 22), purchase call at £150 (about Dec 24–25). Kill at £25 with 0 ATC and 12+ clicks. Dec 25: swap the Christmas pill on the winner to the free-shipping pill.
+
+## Dec 20 (15:15 UK) — R7 free-ship ad turned back ON (user: "Turn it back on")
+- ACTIVATED R7_A_FreeShipProven_post 120253173179700104. Reversal of the Dec 19 pause. Basis: lifetime 7 orders / £214.38 / ROAS 1.63 / £30.63 per order (break-even about £31), so about £0 profit, not a loss; I had judged it on the worse Dec 17–19 window (1.38, £35.70). The circle post alone did not improve after the pause: Dec 19 £66.50 / 1 order, Dec 20 to 15:00 £17.30 / 0 orders. Meta also flagged only 1 active ad in R7.
+- R7 ad set unchanged: £150 budget, cap £31. Read at the Dec 22 window with the rest.
