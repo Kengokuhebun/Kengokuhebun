@@ -455,3 +455,9 @@ Control: circle ad (image c4370579, L1 story, page A offer-a, headline "The toy 
 - Caveat: each hook also appears later in the body as a callback (small contaminant).
 - Reads: £25 per arm (kill at £25 with 0 ATC and 12+ clicks), £50 (advance with 4+ ATC and 1+ IC), £150 (purchase call; graduate 3+ purchases under £30, £70+ spent, Shopify-confirmed).
 - Stage 2 (awaiting user go): activate these four; pause CG1 120253209323620104, CG2 120253209324320104, H1 120253223872040104.
+
+## Dec 20 (08:45 UK) — SNIPE LIVE; CG1, CG2, H1 PAUSED (user: "Go")
+- ACTIVATED the four R9_SN ad sets and ads (control, S1 number hook, S3 peer hook, S4 grandkid pill). Read back: ad sets ACTIVE; ads ACTIVE, S4 IN_PROCESS (review). No issues.
+- PAUSED ad sets R9_CG1_CircleGrandkidPill 120253209323620104 (£97, 1.13), R9_CG2_GrandmaPhoto_GLong 120253209324320104 (£104, 0.53), R9_H1_HookTest 120253223872040104 (£96, 0 orders; grandparent lines had worst click cost). Read back PAUSED.
+- Live ads now: R7 circle (£150 budget, cap £31), R9 A1 (£40; circle + free-ship), R9 SN x4 (£35 each, 35–64, uncapped). Max daily budget £330; expected spend £240–270.
+- Reads: £25 per arm (about Dec 21 evening), £50 (about Dec 22), purchase call at £150 (about Dec 24–25). Kill at £25 with 0 ATC and 12+ clicks. Dec 25: swap the Christmas pill on the winner to the free-shipping pill.
