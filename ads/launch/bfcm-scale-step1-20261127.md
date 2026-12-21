@@ -465,3 +465,10 @@ Control: circle ad (image c4370579, L1 story, page A offer-a, headline "The toy 
 ## Dec 20 (15:15 UK) — R7 free-ship ad turned back ON (user: "Turn it back on")
 - ACTIVATED R7_A_FreeShipProven_post 120253173179700104. Reversal of the Dec 19 pause. Basis: lifetime 7 orders / £214.38 / ROAS 1.63 / £30.63 per order (break-even about £31), so about £0 profit, not a loss; I had judged it on the worse Dec 17–19 window (1.38, £35.70). The circle post alone did not improve after the pause: Dec 19 £66.50 / 1 order, Dec 20 to 15:00 £17.30 / 0 orders. Meta also flagged only 1 active ad in R7.
 - R7 ad set unchanged: £150 budget, cap £31. Read at the Dec 22 window with the rest.
+
+## Dec 21 (12:30 UK) — Read Dec 17–21; S3 PAUSED on the kill rule (user: "Pause S3")
+- Read: account Dec 17 £257 / 4 / 0.86; Dec 18 £469 / 8 / 0.91; Dec 19 £234 / 4 / 1.22; Dec 20 £370 / 4 / 0.46; Dec 21 to 12:00 £83 / 1 / 0.33. Dec 19–21: proven ads (R7 + A1) £275 / 8 orders / 1.65 (A1 £104 / 4 / 2.47; R7 £171 / 4 / 1.16, £43 per order); tests (SN, CG1, CG2, H1) £408 / 1 order / 0.07.
+- Snipe at about £47–65 per arm: control £47 / 0 orders; S1 number hook £59 / 1 order ($34.99); S3 peer hook £65 / 15 clicks / 0 ATC; S4 grandkid pill £50 / 18 clicks / 4 ATC (CTR 3.5%, CPC £2.79; others 1.8–2.5%, £4.35–5.34). No purchase verdict before about £150 per arm (Dec 23–24).
+- PAUSED ad set R9_SN_S3_PeerHook 120253240118180104: kill rule hit (£25 spent, 0 ATC, 12+ clicks; actual £65, 15 clicks, 0 ATC). Read back PAUSED.
+- Kept running: control, S1, S4 (to about £150 each), R7, A1. No new tests until the snipe is read. Dec 20 spend £370 vs planned £250: the three tests paused at 08:45 UTC spent until then and Meta can overspend a daily budget by about 25%.
+- Dec 24-25: swap the Christmas pill to the free-shipping pill on whatever leads.
