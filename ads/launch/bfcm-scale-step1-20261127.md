@@ -472,3 +472,8 @@ Control: circle ad (image c4370579, L1 story, page A offer-a, headline "The toy 
 - PAUSED ad set R9_SN_S3_PeerHook 120253240118180104: kill rule hit (£25 spent, 0 ATC, 12+ clicks; actual £65, 15 clicks, 0 ATC). Read back PAUSED.
 - Kept running: control, S1, S4 (to about £150 each), R7, A1. No new tests until the snipe is read. Dec 20 spend £370 vs planned £250: the three tests paused at 08:45 UTC spent until then and Meta can overspend a daily budget by about 25%.
 - Dec 24-25: swap the Christmas pill to the free-shipping pill on whatever leads.
+
+## Dec 21 (12:40 UK) — LEAN MODE applied (user: "Go lean"); S1 order check pending
+- PAUSED (read back PAUSED): R9_SN_Control_Circle 120253240117690104, R9_SN_S1_NumberHook 120253240118000104, R9_SN_S4_GrandkidPill 120253240118400104, and ad R9_A1_FreeShipProven_post 120253223846190104 (read back status PAUSED, review IN_PROCESS). The command was interrupted by the user mid-run but had completed in full.
+- Order #1154 ($69.98, 12:24 UTC, Instagram Feed) came from R9_SN_S1_NumberHook, after #1153 ($34.99, Facebook Reels, same ad). S1: spend £59.60, 2 Shopify orders (about £80 revenue, about £30 per order, about 1.3 ROAS). Meta had not yet credited #1154 (shows 1 order / £27). S1 paused at about 12:30 UTC, so the arm stopped right after its second order. User to decide whether to turn S1 back on.
+- Live now: R7 (circle + free-ship, £150 budget, cap £31), A1 circle ad (£40). Expected spend about £100-120/day.
