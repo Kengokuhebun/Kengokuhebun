@@ -478,3 +478,9 @@ Control: circle ad (image c4370579, L1 story, page A offer-a, headline "The toy 
 - Order #1154 ($69.98, 12:24 UTC, Instagram Feed) came from R9_SN_S1_NumberHook, after #1153 ($34.99, Facebook Reels, same ad). S1: spend £59.60, 2 Shopify orders (about £80 revenue, about £30 per order, about 1.3 ROAS). Meta had not yet credited #1154 (shows 1 order / £27). S1 paused at about 12:30 UTC, so the arm stopped right after its second order. User to decide whether to turn S1 back on.
 - Live now: R7 (circle + free-ship, £150 budget, cap £31), A1 circle ad (£40). Expected spend about £100-120/day.
 - Dec 21 (12:50 UK): S1 ad set 120253240118000104 and ad 120253240121340104 turned back ON (user: "Turn S1 back on"). Control, S4 and A1 free-ship ad stay paused. S1: £35/day, 2 Shopify orders on £59.60 (about £30 each). No baseline in-audience now; compare to A1 circle (post-based, so imperfect). Next read Dec 22 and about £150 spend.
+
+## Dec 22 (03:40 UK) — S1 PAUSED (user: "Go")
+- PAUSED ad set R9_SN_S1_NumberHook 120253240118000104 (ad 120253240121340104 left as is, inactive through its ad set). Basis: lifetime £93.00, 2 orders (both in the first 7 hours), £46.50 per order, ROAS 0.89 (break-even £31 / 1.76); £33 spent since with no orders. Last test running; saves about £35/day.
+- Account Dec 21: £156 / 2 orders / 0.53 (both orders from S1); Dec 22 to 03:30: £17 / 1 order. Under 6 orders/day for 3 days; R6 stays off (it ran 0.19). Christmas cut-off likely the main driver.
+- A1 circle (since Dec 18): £88.40 / 3 orders / 2.27 / £29.50 per order: meets graduation bar (3+ orders, £70+, under £30, Shopify-confirmed) but cost per order drifting up; no bid cap for now (revisit after Dec 26). R7 Dec 16-22: £460 / 16 orders / 1.82.
+- Live now: R7 (circle + free-ship, cap £31) and A1 circle. Expected spend about £90-110/day. Proposed (not done): cut R7/A1 budgets Dec 24-26.
