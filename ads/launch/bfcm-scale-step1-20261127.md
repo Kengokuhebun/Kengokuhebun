@@ -484,3 +484,8 @@ Control: circle ad (image c4370579, L1 story, page A offer-a, headline "The toy 
 - Account Dec 21: £156 / 2 orders / 0.53 (both orders from S1); Dec 22 to 03:30: £17 / 1 order. Under 6 orders/day for 3 days; R6 stays off (it ran 0.19). Christmas cut-off likely the main driver.
 - A1 circle (since Dec 18): £88.40 / 3 orders / 2.27 / £29.50 per order: meets graduation bar (3+ orders, £70+, under £30, Shopify-confirmed) but cost per order drifting up; no bid cap for now (revisit after Dec 26). R7 Dec 16-22: £460 / 16 orders / 1.82.
 - Live now: R7 (circle + free-ship, cap £31) and A1 circle. Expected spend about £90-110/day. Proposed (not done): cut R7/A1 budgets Dec 24-26.
+
+## Dec 23 (12:55 UK) — A1 ad set bid cap £31 (user: "Go")
+- Ad set R9_A1_Age35-64_ProvenPosts 120253223845530104: bid_strategy LOWEST_COST_WITHOUT_CAP -> LOWEST_COST_WITH_BID_CAP, bid_amount 3100 (£31). Daily budget £40 unchanged, status ACTIVE, ages 35-64, AU identity intact. Read back clean. Done in place (not copied into R7) to keep its history; R7b (a cold copy under the same cap) spent £1.70 in total.
+- Basis: A1 circle since Dec 18 £146.30 / 4 orders / £256 / 1.75 / £36.60 per order (was £20.50 on Dec 20); Dec 22 £46.80 with no order. Account orders per day: Dec 18 8, 19 4, 20 4, 21 2, 22 1, 23 1 so far; lean mode still about -£50/day in the Christmas trough.
+- Expect near-zero delivery for a day (bid strategy change can reset delivery). If it spends almost nothing that is acceptable until Dec 26. Remove or lift the cap after Dec 26 if cost per order holds. R7 unchanged (cap £31).
