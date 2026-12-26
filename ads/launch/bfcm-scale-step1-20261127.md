@@ -489,3 +489,9 @@ Control: circle ad (image c4370579, L1 story, page A offer-a, headline "The toy 
 - Ad set R9_A1_Age35-64_ProvenPosts 120253223845530104: bid_strategy LOWEST_COST_WITHOUT_CAP -> LOWEST_COST_WITH_BID_CAP, bid_amount 3100 (£31). Daily budget £40 unchanged, status ACTIVE, ages 35-64, AU identity intact. Read back clean. Done in place (not copied into R7) to keep its history; R7b (a cold copy under the same cap) spent £1.70 in total.
 - Basis: A1 circle since Dec 18 £146.30 / 4 orders / £256 / 1.75 / £36.60 per order (was £20.50 on Dec 20); Dec 22 £46.80 with no order. Account orders per day: Dec 18 8, 19 4, 20 4, 21 2, 22 1, 23 1 so far; lean mode still about -£50/day in the Christmas trough.
 - Expect near-zero delivery for a day (bid strategy change can reset delivery). If it spends almost nothing that is acceptable until Dec 26. Remove or lift the cap after Dec 26 if cost per order holds. R7 unchanged (cap £31).
+
+## Dec 26 (16:45 UK) — A1 bid cap £31 -> £35 (user: "Go")
+- Ad set R9_A1_Age35-64_ProvenPosts 120253223845530104: bid_amount 3100 -> 3500 (strategy LOWEST_COST_WITH_BID_CAP unchanged, budget £40, ACTIVE, ages 35-64). Read back clean.
+- Read: Dec 21 £158 / 2 / 0.52; Dec 22 £78 / 1 / 0.71; Dec 23 £37 / 3 / 4.61; Dec 24 £21 / 1 / 2.67; Dec 25 £27 / 0; Dec 26 to 16:30 £17 / 2 / 4.84. Dec 23-26 £102 / 6 orders / £308 / about 3.0, about +£70 at 57% margin (refunds and replacements not included, roughly £200+). CPM £52-67 (peak £110). Sessions about 25/day.
+- R7 Dec 16-26: £555 / 20 orders / £1,037 / 1.87 / £28 per order (above break-even 1.76). A1 circle Dec 18-26: £155 / 5 / £311 / 2.01 / £31 per order. A1 was barely spending under the £31 cap (£0.30 on Dec 26).
+- Plan: re-check Dec 28; keep £35 if cost per order stays near £30, return to £31 if it climbs above £35. Small test (S1 vs control, £25-35/day) not before about Jan 2 and only after payout/cash and parcel-tracking checks.
