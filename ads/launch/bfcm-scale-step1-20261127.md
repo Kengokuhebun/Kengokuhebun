@@ -495,3 +495,9 @@ Control: circle ad (image c4370579, L1 story, page A offer-a, headline "The toy 
 - Read: Dec 21 £158 / 2 / 0.52; Dec 22 £78 / 1 / 0.71; Dec 23 £37 / 3 / 4.61; Dec 24 £21 / 1 / 2.67; Dec 25 £27 / 0; Dec 26 to 16:30 £17 / 2 / 4.84. Dec 23-26 £102 / 6 orders / £308 / about 3.0, about +£70 at 57% margin (refunds and replacements not included, roughly £200+). CPM £52-67 (peak £110). Sessions about 25/day.
 - R7 Dec 16-26: £555 / 20 orders / £1,037 / 1.87 / £28 per order (above break-even 1.76). A1 circle Dec 18-26: £155 / 5 / £311 / 2.01 / £31 per order. A1 was barely spending under the £31 cap (£0.30 on Dec 26).
 - Plan: re-check Dec 28; keep £35 if cost per order stays near £30, return to £31 if it climbs above £35. Small test (S1 vs control, £25-35/day) not before about Jan 2 and only after payout/cash and parcel-tracking checks.
+
+## Dec 27 (06:35 UK) — R7 bid cap £31 -> £35 (user: "Go")
+- Ad set R7_BidCap30_ProvenCreatives 120253173177810104: bid_amount 3100 -> 3500 (LOWEST_COST_WITH_BID_CAP, budget £150/day, ACTIVE). Both ads active (R7_A_CircleXmas_post, R7_A_FreeShipProven_post). Read back clean. A1 left at £35 cap (not delivering).
+- Read: Dec 23 £37 / 3 orders / £170; Dec 24 £21 / 1 / £55; Dec 25 £27 / 0; Dec 26 £35 / 3 / £134; Dec 27 to 06:20 £11 / 1 / £26. Dec 23-27: £130 / 8 orders / £385 / about 3.0 ROAS / about +£90 at 57% margin (refunds and replacements, roughly £200+, not included; December still about -£1,400). Sessions 18 (Dec 24) -> 43 (Dec 26). CPM £73-85.
+- R7 Dec 16-27: free-ship £354 / 14 orders / £680 / 1.92 / £25 per order; circle £230 / 8 / £434 / 1.89 / £29. A1 Dec 18-27: £203 / 6 orders / 1.80, spend near zero since Dec 25.
+- Plan: re-check Dec 29. Keep £35 if cost per order stays near £30; set back to £31 if it exceeds £35. Small steps only (Dec 17-20 at £250-470/day cost £58-93 per order).
