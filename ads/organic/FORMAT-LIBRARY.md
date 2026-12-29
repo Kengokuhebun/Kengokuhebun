@@ -46,3 +46,14 @@ One body per format, only the hook changes. Post the 3 versions of a format on d
 
 Avoid other brands' characters (Pokemon, Yu-Gi-Oh, Disney).
 Weak early signal, top Short per drawing search: space 10.0M, unicorn 2.9M, trucks 0.5M.
+
+## How repeatable is each comedy format? (separate videos over 1M found)
+| Format | Count | Note |
+|---|---|---|
+| F1 Child copies adult | 9+ | Safest comedy bet. Up to 523M |
+| F2 Meltdown | 7 | Hard to act with AI |
+| Child pretends to be dad | 5 | New idea |
+| F3 Too quiet | 4 | Easiest with AI: few shots |
+| Work call with kids | 2 | Not proven as its own format; use it inside F1 |
+
+Counts come from titles, mostly not watched. We did not confirm that any of them are AI-made.
