@@ -6,7 +6,8 @@ src,out=sys.argv[1:3];os.makedirs(out,exist_ok=True)
 W,H=1080,1920
 FONT=os.environ.get('FONT')
 # clip, start in clip, length on screen
-CUTS=[('start',0.0,3.0),('2pm',0.6,2.0),('4pm',1.4,2.0),('6pm',1.4,2.2),('8pm',0.3,3.4)]
+CUTS=[('start',0.0,3.0),('2pm',1.3,2.1),('4pm',1.7,2.3),('6pm',1.6,2.4),('8pm',0.6,3.4)]
+GAIN={'8pm':-7.5}  # dB, evens out the rain between clips
 HOOKS={'A':['Rainy Sunday.','Every toy is already','on the floor.'],'B':['Rainy Sunday.',"The iPad's dead."],'C':["Watch who's still",'drawing at 8pm.']}
 def png(lines,size,y,path):
     im=Image.new('RGBA',(W,H));d=ImageDraw.Draw(im);f=ImageFont.truetype(FONT,size)
@@ -20,7 +21,7 @@ for k,lines in HOOKS.items():
     for i,(n,ss,t) in enumerate(CUTS):
         p=f'{out}/_{k}{i}.png';png(lines if i==0 else [n],84 if i==0 else 130,300 if i==0 else 320,p);ins+=['-i',p]
         fc.append(f'[{i}:v]scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},fps=30,setsar=1[v{i}];[v{i}][{i+5}:v]overlay=0:0[o{i}]')
-        fc.append(f'[{i}:a]aresample=48000,afade=t=in:d=0.04,afade=t=out:st={t-.04:.2f}:d=0.04[a{i}]')
+        fc.append(f'[{i}:a]aresample=48000,volume={GAIN.get(n,0)}dB,afade=t=in:d=0.04,afade=t=out:st={t-.04:.2f}:d=0.04[a{i}]')
     fc.append(''.join(f'[o{i}][a{i}]' for i in range(5))+'concat=n=5:v=1:a=1[v][a];[a]loudnorm=I=-18:TP=-2,aresample=48000[ao]')
     subprocess.run(['ffmpeg','-v','error','-y',*ins,'-filter_complex',';'.join(fc),'-map','[v]','-map','[ao]','-c:v','libx264','-crf','18','-preset','medium','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-movflags','+faststart',f'{out}/3-hook{k}-v1.mp4'],check=True)
     for i in range(5): os.remove(f'{out}/_{k}{i}.png')
