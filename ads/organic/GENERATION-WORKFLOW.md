@@ -222,3 +222,5 @@ Only the first 4 to 5 seconds change. Both must end on dad asking what's wrong, 
 **Order:** one base picture, owner's OK, then the other times made from it so the room stays the same, then 5 clips of 4 s cut down, text added in editing.
 **Price (quoted):** 6 pictures $0.18, up to $0.42. 5 clips $1.00. Total about $1.18, up to $1.42, for 3 videos.
 **After that:** format 5, returns desk (one shot, two people talking, like 1A), about $1.35 for 3. Balance won't cover both with room for a remake.
+
+**Approved by the owner (2026-12-29), at most $1.42.** First picture made in 2 versions, $0.06 (total spent $3.44, balance $2.32): `stills/3/noon-1.jpg` (gen_f5fc1bacf84c4a24b89a) and `noon-2.jpg` (gen_f0a57f43cdda498dbf86, recommended: free floor beside the table for the girl to sit and draw). Waiting for the owner's pick before the other times are made.
