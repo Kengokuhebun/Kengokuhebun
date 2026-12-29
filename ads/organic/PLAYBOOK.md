@@ -101,6 +101,7 @@ The highest-viewed plush sellers often lean on sleep or anxiety claims. We can't
 | What winning shops do, by numbers | SELLER-LEAGUE.md |
 | What founders claim | X-FOUNDER-NOTES.md |
 | First scripts | SCRIPTS-BATCH-1.md |
+| 20 ideas for the first 20 posts | IDEA-BANK.md |
 | What the real board looks like | PRODUCT-REFERENCE.md |
 | Find and study videos | tools/scan.py |
 

@@ -105,6 +105,21 @@ All 45 top shop videos were realistic too, none cartoon. **Caution:** 8 channels
 ## 6. Next selling moment
 Valentine's looks weak for a glow board: handmade cards do well, but 0 of 10 glowing or personalised gift Shorts found passed 1M. Snow days and birthdays look better. Snow day is a natural second scene for S7 in January.
 
+### What the winning shops charge (their public product pages, 29 Dec)
+| Shop | Price | Offer |
+|---|---|---|
+| CheekyTush (dog tissue holder) | $29.99 | shown as half price |
+| GlowBlaster | $39.99 | Refill pack $9.99, warranty $6.99, "Bundle & save" |
+| SteerPal | $48.99 | Two for $91.99, three for $121.99, free shipping, 30-day money back |
+| MistleGlow lights | $59.99 to $79.99 | shown as half price, countdown timer |
+| HugTap | $114.99 and up | 30-day money back, warmer version costs more |
+| Swooplings | $149.99 | No crossed-out price |
+
+- Our $34.99 is at the low end. A free-traffic video doesn't need the cheapest price.
+- Cheap add-ons are common. Our own marker pack already does this (27 of the first 48 orders).
+- For the main chat to consider: a two-board option for siblings. We don't copy countdown timers or made-up "was" prices.
+- Prices are not proof of sales.
+
 ## 7. Rules and links
 - YouTube: links in Shorts comments and descriptions can't be clicked. The profile link can ([YouTube Help](https://support.google.com/youtube/answer/13748639?hl=en)).
 - YouTube: label realistic AI. The label alone doesn't cut reach ([YouTube](https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/)).
