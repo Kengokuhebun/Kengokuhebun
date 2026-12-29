@@ -1,0 +1,60 @@
+# Video breakdown protocol (v1, 2026-12-29)
+
+Use on every video we study AND every script we write. Never guess: write "not visible" where evidence is missing.
+
+## Step 1: Evidence line
+Link | account | views | times its account's normal | seconds | saves, shares | **how checked**: FULL (frames + transcript), PREVIEW (4 frames), TITLE (title only) | AI: labelled / looks AI / real / can't tell
+
+## Step 2: Who it's for (Master Document rules)
+- **Avatar:** a real group or a life stage. Never an age bracket, "busy people" or an interest alone.
+- **Moment:** the exact time and place.
+- **Buyer or watcher?** Would this person pay, or only enjoy it?
+- **Untapped?** Is anyone already selling to them this way?
+
+## Step 3: What it taps (Breakthrough Advertising)
+- **Mass desire:** the want that already exists. We steer it; we can't create it.
+- **Awareness:** unaware / knows the problem / knows solutions / knows the product / ready to buy.
+- **Sophistication (1 to 5):** 1 claim, 2 bigger claim, 3 new mechanism, 4 better mechanism, 5 identity.
+- **Identity:** who does the viewer get to be?
+- **Belief chain:** what do they already accept, and what does that lead them to accept next?
+
+## Step 4: How it opens (Great Leads)
+Offer / Promise / Problem-Solution / Big Secret / Proclamation / Story. The less aware the viewer, the more indirect the opening. One idea and one lead emotion only.
+
+## Step 5: Emotion map (Plutchik's wheel plus energy)
+| Family | Mild to strong | Energy | Typical use |
+|---|---|---|---|
+| Joy | serenity to ecstasy | either | small win, payoff |
+| Trust | acceptance to admiration | low | family bond |
+| Fear | apprehension to terror | high | too quiet, losing time |
+| Surprise | distraction to amazement | high | reveal, glow |
+| Sadness | pensiveness to grief | low | forgotten object, growing up |
+| Disgust | boredom to loathing | either | junk toys, clutter |
+| Anger | annoyance to rage | high | unfairness, chaos |
+| Anticipation | interest to vigilance | high | open loop |
+
+Blends: love = joy + trust; awe = fear + surprise; remorse = sadness + disgust; optimism = anticipation + joy; disappointment = surprise + sadness.
+
+Write the **path**, not one word: start > turn > end. Example: remorse > surprise > love.
+A well-known study of news articles (Berger and Milkman, 2012) linked high-energy feelings such as awe, anger and anxiety to more sharing, and sadness to less. Our rule: **never end on sadness.**
+
+## Step 6: The machine
+| Part | Question |
+|---|---|
+| First second | What is odd or already wrong? |
+| Open loop | What must the viewer find out? |
+| Turn | At what second does the meaning change? |
+| Payoff | What do we get in the last 3 seconds? |
+| Send reason | "You have to see this because..." |
+| Craft | Seconds per shot, camera, light, sound, captions |
+| Product role | none / prop / causes the change |
+
+## Step 7: Take the structure
+"[Avatar] in [moment] believes [X], then [turn] shows [Y], and [object] makes it happen." Then write the Glowling version.
+
+## Step 8: Score (0 to 2 each, out of 12)
+Clear avatar | real desire | strong first second | emotion path that lifts | board causes the change | viewer could be a buyer.
+**9+ script it. 6 to 8 fix it. Under 6 bin it.**
+
+## Hard stops
+No fake customers. No calming, autism, ADHD, speech or development claims. No "replaces screens". No other brands' characters. Label realistic AI. Structure only, never footage or wording.
