@@ -21,3 +21,4 @@
 - 2026-12-29: TEST-PROTOCOL.md v3. Angle rebuilt from the full L1 breakdown (desire first, then failed toys, 5:40, mechanism, relief). Pace now 2 a day for 12 days after checking a 33-store study and founder reports. Not started.
 - 2026-12-29: Owner approved round 1. Added required retention check before each new group; posting now runs days 1 to 16. GROUP-1-SHOTS.md drafted. Nothing made or spent.
 - 2026-12-29: Researched prompting and workflows. GENERATION-WORKFLOW.md added; 1A split into two parts. Nothing made or spent.
+- 2026-12-29: Owner approved tryout up to $2.55, conditional on board photos. Part A picture prompts written. Nothing spent.

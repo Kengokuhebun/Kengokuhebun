@@ -84,3 +84,13 @@ Hook text in editing: none needed, the line is the hook. Captions on.
 
 Muse and still prices are quoted; the other two are worked out from their per-second rate. Quote again before buying.
 **Pick the winner on:** natural child's face and voice, every line once, no extra props, phone look. Part B then tests the dark and the board. If the dark fails, try it on the runner-up.
+
+**Owner approved the tryout on 2026-12-29: up to $2.55, once the board photos are in.** Not started.
+
+## Picture prompts for part A (no board needed)
+```
+1. BOY. Character sheet, one image, plain light grey background, even soft light. The same five-year-old boy shown four times: front, side, three-quarter, and a face close-up. Not based on any real person. Messy light brown hair, round cheeks, freckles, serious expression, blue striped cotton pyjamas, bare feet. Photoreal, natural skin. No text.
+2. DAD. Same layout. The same man in his mid thirties. Not based on any real person. Short brown hair, light stubble, tired kind eyes, plain grey jumper, dark jeans.
+3. MUM (for part B). Same layout. The same woman in her mid thirties. Not based on any real person. Shoulder-length brown hair in a loose bun, cream dressing gown over a white t-shirt.
+4. ROOM, made from 1 and 2. Vertical phone photo of a lived-in family living room in the evening, one warm lamp on. The boy stands on the left beside the sofa, arms folded. The man sits on the right holding a plain white mug. Child's eye level, slightly off-centre, a few toys on the floor, ordinary phone quality. No text, no logos.
+```
