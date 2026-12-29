@@ -101,3 +101,11 @@ The owner said to build part B from the pictures we already have, so the photo c
 - Board built from the owner's box photo (parts) and an existing ad picture (glow only). Use only the front view: the close-ups made the stand too long.
 - **Guesses, not checked against a real lit board:** how bright the lines and edges glow, how the stand looks from the front, light colour.
 - Next: owner checks the faces, then part A on 3 models, then part B on the best. Spending stops at $2.55 in total.
+
+**Board corrected by the owner (2026-12-29). This is now the board for every video:**
+- Built like the winning ad: stand is a white block BEHIND the clear panel with two flat feet at the back, long white strip across the front, panel leaning gently back.
+- Light only along the bottom. Top and side edges unlit. The picture model keeps lighting them, so we dim them by hand afterwards. Video models may bring the glow back: check every clip.
+- Film from the side the person draws on, so the stand shows through the panel.
+- Files: `stills/1A/board-front.jpg` and `stills/1A/scene-B-dark-kitchen.jpg` (use these, not the Revana originals). Old versions in `stills/1A/old/`. $0.24 spent so far.
+- **Open before posting:** the box photo shows a plain wedge stand with no feet visible. Check which stand customers get.
+- Part B prompt change: "beside her on the table stands the board, white block and feet behind the clear panel, one line of rainbow light along the bottom edge only, the other edges dark and clear."
