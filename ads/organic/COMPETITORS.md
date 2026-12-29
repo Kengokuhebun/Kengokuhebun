@@ -5,7 +5,7 @@ YouTube and TikTok only. YouTube notes come from preview frames. Upload dates we
 ## Brands
 | Brand | Organic found | What it shows |
 |---|---|---|
-| **GlowDoodle** (YouTube) | 7 Shorts found: 6.1K, 4.5K, 1.6K, 1.1K, then 23, 22, 17 | Looks AI-made, not confirmed. Mum in a robe holds the board to camera, "Buy 2, get 1 FREE", "Comment GLOW". Same angle and offer as ours |
+| **GlowDoodle** (YouTube @glowdoodleshop) | 46 Shorts, 60 subscribers, **middle video 17 views**, best 28K | Looks AI-made, not confirmed. Mum in a robe holds the board to camera, "Buy 2, get 1 FREE", "Comment GLOW". Same angle and offer as ours |
 | **MagicBoard** (magicboardco.com) | None found. TikTok @magicboardco is old drawing clips, middle 8 views, probably unrelated | Heavy paid advertiser (see ads/research/competitors/) |
 | **HelloLuno** | None found | Paid ads |
 | **GOMYMO** | Old TikTok, inactive | Paid ads |
@@ -21,6 +21,8 @@ YouTube and TikTok only. YouTube notes come from preview frames. Upload dates we
 | [Regret Challenge](https://www.youtube.com/shorts/zJvrRHUF10g) | 4.5M | Paper first, board placed on top, characters light up |
 | [Makes Your Art Glow](https://www.youtube.com/shorts/54N2w62vKKY) | 3.6M | Plain drawing against glowing one |
 | [LED Drawing Board](https://www.youtube.com/shorts/hATQQp_Rmkg) | 1.7M | Real girl drawing; no sales talk |
+
+**Caution:** @kmtot1752 has four board Shorts from 519K to 3.1M but only 266 subscribers and 0.1 to 0.3% likes, so its views may be paid.
 
 ## What separates them
 | Got views | Didn't |

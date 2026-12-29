@@ -96,3 +96,21 @@ S4, S3, S1, S2, S5: simplest first, so mistakes are cheap. Stop after S4 and che
 3. Owner picks or changes scripts.
 
 Scores are our own judgement from BREAKDOWN-PROTOCOL.md, not a forecast.
+
+---
+## S6. The wall (A1 mums of little ones, about 13s, no talking) | score 11/12
+Added after NEAR-MISS-STUDY.md. Four shots: problem, board, glow, twist. **Emotion:** shock > amusement > delight.
+
+| Sec | Picture |
+|---|---|
+| 0-3 | Already wrong: a boy on tiptoe finishing a huge crayon dinosaur across the living room wall. Mum in the doorway, mouth open. Text HOOK |
+| 3-6 | She slots the clear board into its white stand and switches on the light along the bottom |
+| 6-10 | Lights down. He draws the same dinosaur; it glows bright green, filling the screen |
+| 10-13 | Mum turns round, proud. Behind her, dad is adding a hat to the one on the wall |
+
+**Hooks:** 1. "Is this THE birthday gift for toddler moms?" 2. "Moms of tiny artists, I found it." 3. "He said it was a surprise for you."
+**Last 2 seconds, test on and off:** "Comment DINO and I'll send you the link."
+**Truth check:** never say it stops children drawing on walls. The joke is that it doesn't.
+**Warning:** GlowDoodle tried a draw-on-the-walls line and got 23 views. We haven't seen how that video was made.
+
+**Cheap openings to swap onto the same ending:** toys tipped across the floor; a birthday morning with a bored child; a drawing on dad's work papers.

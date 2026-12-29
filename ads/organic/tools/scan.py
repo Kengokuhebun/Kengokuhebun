@@ -2,6 +2,7 @@
 """Free organic research tool. Public pages only, no login.
   scan.py search "words" ["more words"]   top YouTube Shorts by views
   scan.py profile handle [handle ...]     TikTok profile ranked against its own median
+  scan.py channel handle [handle ...]     newest ~48 YouTube Shorts of a channel: median, hits, near misses
   scan.py frames YOUTUBE_ID [...]         4 public preview frames per Short, one sheet
   scan.py video TIKTOK_URL                12 frames, first 3 seconds, transcript, cut count
 Needs yt-dlp, ffmpeg, Pillow. Environment: YTDLP (path), OUT (folder).
@@ -106,7 +107,38 @@ def video(urls):
                     print(" ", line.strip())
 
 
-COMMANDS = {"search": search, "profile": profile, "frames": frames, "video": video}
+UNIT = {"": 1, "thousand": 1e3, "million": 1e6, "billion": 1e9}
+SHORT = re.compile(r'"entityId":"shorts-shelf-item-([\w-]{11})","accessibilityText":'
+                   r'"((?:[^"\\]|\\.)*?), ([\d.,]+) ?(thousand|million|billion)? views')
+
+
+def channel(handles):
+    for h in handles:
+        req = urllib.request.Request(
+            f"https://www.youtube.com/@{h.lstrip('@')}/shorts",
+            headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "en-US"})
+        try:
+            with urllib.request.urlopen(req, timeout=20) as f:
+                page = f.read().decode("utf-8", "ignore")
+        except OSError as e:
+            print(f"## {h}: {e}")
+            continue
+        found = [(float(m[3].replace(",", "")) * UNIT[m[4] or ""], m[1], json.loads(f'"{m[2]}"'))
+                 for m in SHORT.finditer(page)]
+        if not found:
+            print(f"## {h}: nothing returned")
+            continue
+        views = [x[0] for x in found]
+        print(f"## {h}: newest {len(found)}, median {statistics.median(views):,.0f}, "
+              f"over 1M: {sum(v >= 1e6 for v in views)}, over 100K: {sum(v >= 1e5 for v in views)}")
+        found.sort(reverse=True)
+        near = [x for x in found[4:] if 3e5 <= x[0] <= 3e6][:6]
+        for tag, group in (("TOP", found[:4]), ("NEAR", near), ("LOW", found[-3:])):
+            for v, vid, title in group:
+                print(f"  {tag} {vid} | {v:,.0f} | {title[:80]}")
+
+
+COMMANDS = {"channel": channel, "search": search, "profile": profile, "frames": frames, "video": video}
 
 if __name__ == "__main__":
     if len(sys.argv) < 3 or sys.argv[1] not in COMMANDS:

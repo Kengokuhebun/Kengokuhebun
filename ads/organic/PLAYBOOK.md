@@ -1,4 +1,4 @@
-# AI organic video playbook (v2, 2026-12-29)
+# AI organic video playbook (v3, 2026-12-29)
 
 Read this before writing any organic script. Tags: **[checked]** = we saw the data or page ourselves. **[reported]** = secondhand. **[our bet]** = judgement, still to be tested.
 
@@ -41,9 +41,12 @@ Captions of one word at a time, sunset colours on every video, and the flip is a
 3. **One turn** halfway: the thing you believed was wrong.
 4. The board **causes** the turn or the payoff. If the story works without it, rewrite.
 5. Last frame flows back to the first where possible.
-6. No selling in the video. The link lives in the bio.
-7. Two lengths: 7 to 12 second joke, 25 to 45 second story.
+6. No price or offer in the video. A short "Comment DINO" in the last 2 seconds is worth testing: the AI-looking sellers we studied use one, or a bio link.
+7. Two lanes: 12 to 15 second problem > board > payoff, and 25 to 45 second story.
 8. Mute test: the story still makes sense with sound off.
+9. **Something is already wrong in frame one.** Nobody standing, arriving or shopping.
+10. **On-screen text names the buyer, not the child.** Always have text.
+11. **Reuse the body, change the opening.** Judge a line after several videos, never one.
 
 ## 5. AI craft rules
 1. Lock the look first: one family, one kitchen, one light, one approved picture of the real board.
@@ -90,13 +93,14 @@ The highest-viewed plush sellers often lean on sleep or anxiety claims. We can't
 | Which structure | FORMAT-LIBRARY.md, SWIPE-FILE.md |
 | How to break down or score a video | BREAKDOWN-PROTOCOL.md |
 | What rivals do | COMPETITORS.md |
+| Why near misses miss | NEAR-MISS-STUDY.md |
 | What founders claim | X-FOUNDER-NOTES.md |
 | First scripts | SCRIPTS-BATCH-1.md |
 | What the real board looks like | PRODUCT-REFERENCE.md |
 | Find and study videos | tools/scan.py |
 
 ## 10. Still unknown
-- We found **no AI organic brand with proven sales**. Dino Says has views; its sales are unknown.
+- **Correction:** AI-looking product sellers do get big organic-style views (Dino Says, Grandlet, Littlesnuggco, GlowStrike). Their sales, and whether they pay for views, are unknown.
 - No competitor traffic numbers. SimilarWeb and Semrush gave us nothing.
 - Instagram accounts are unstudied until our account is linked and Meta permissions are added.
 - X posts were read through search summaries only.
