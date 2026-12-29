@@ -42,3 +42,19 @@
 - **None of the 30 sells a product**, so this proves attention, not buyers (see VIEWER-COMMENTS.md).
 - Our child should look 4 to 6, not a baby: the board is for older children.
 - No affair joke. It doesn't suit a children's brand and it's already worn out.
+
+---
+# Third run: shops selling family products (30 Reels, 14 accounts)
+All 30 posting dates match the codes in the links. Likes and comments are Muse's figures. We did not watch the Reels or confirm which are AI-made. Muse chose top posts plus five weak ones, so none of this is a normal success rate.
+
+| Finding | Evidence | For us |
+|---|---|---|
+| Selling Reels get far fewer likes than story Reels | Middle of the main list: 3.1K. Talk-back stories: 120K or more. Different accounts, so a rough comparison | Expect story videos to bring reach and product videos to bring buyers |
+| **The same line can win or die** | "Every mum NEEDS this": 760K, 260K, 17K, 4.1K, **32**. "Kids are so hard to gift": 90K, 14K, 2.8K, 250, 110, 15 | Matches YouTube: don't rely on hook wording |
+| Few shops break out | 3 of 30 passed 100K likes: two baby-carrier hoodies and a turtle baby outfit | Unusual, cute-at-a-glance products win. Our glow has to do that job |
+| People do ask to buy | "Where do we buy", "decime precio", "do you ship to canada?" on four or more shops | Pin a comment saying where the link is |
+| Few comments for the likes | 260K likes with 270 comments; 90K with 97. Others get 1 to 9 per 100 likes | Could be paid reach or passive viewers. Don't copy these as proven |
+
+**The gap:** we asked for funny family stories that sell a product. Muse returned product showcases, not stories. Either nobody does it well or Muse missed them. Idea 22 would test it.
+
+**Never copy:** "RUN to H&M" (suggests a real store sells it) or famous characters (Pokemon, Star Wars, Grinch).
