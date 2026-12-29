@@ -224,3 +224,9 @@ Only the first 4 to 5 seconds change. Both must end on dad asking what's wrong, 
 **After that:** format 5, returns desk (one shot, two people talking, like 1A), about $1.35 for 3. Balance won't cover both with room for a remake.
 
 **Approved by the owner (2026-12-29), at most $1.42.** First picture made in 2 versions, $0.06 (total spent $3.44, balance $2.32): `stills/3/noon-1.jpg` (gen_f5fc1bacf84c4a24b89a) and `noon-2.jpg` (gen_f0a57f43cdda498dbf86, recommended: free floor beside the table for the girl to sit and draw). Waiting for the owner's pick before the other times are made.
+
+**Owner picked noon-2. The other times are made (2026-12-29):** `stills/3/2pm.jpg` (gen_0ae7c7972f3844d1a26d), `4pm.jpg` (gen_d64d60816b434877a157), `6pm.jpg` (gen_40c7e07c8c024ed9a112, second try: in the first, mom stayed behind the board), `8pm.jpg` (gen_fca1f3a4ef4e43ee84e7, second try: arm moved in front of the board). 6 more pictures, $0.18. Format 3 so far $0.24; total spent $3.62, balance about $2.14. Still to pay: 5 clips, $1.00.
+
+By hand, free: lit side and top board edges dimmed on 4pm, 6pm and 8pm (`tools/dim_board_edges.py`), window ghost removed on 6pm and 8pm, green face corrected on 6pm.
+
+Lessons: (1) make each time of day from the one before, so the drawings add up. (2) Fix a board fault before using a picture as the base for the next. (3) Say which side of the board the person is on: with the board facing the camera, anyone on the couch is behind it. (4) Known leftover: at 8pm the cat's lines show over mom's sleeve.
