@@ -20,6 +20,16 @@ Written only. Nothing made or spent. "Based on" means that situation got views f
 | 19 | **Dog's portrait.** Child orders the dog to sit still | Very serious dog, very serious artist | The drawing is a potato. The dog approves | Our bet: strong pet shops, no drawing proof |
 | 20 | **What we think / what it is.** "What parents think we sell" / "What we actually sell" | A plain clear sheet on a table | Lights off, it fills with colour | cutebear.indiaa 3M; SketchIgo 237K |
 
+## Buyer lane: one after every 3 story videos
+Views and wanting were unrelated in the 62 videos we checked (VIEWER-COMMENTS.md), so these exist to sell, not to go viral. Best filmed for real on a phone once a board is in hand: cheapest, and the glow is honest.
+
+| # | Video | Built like |
+|---|---|---|
+| B1 | **Imagine this in their room.** A cloth pulled off the board, lamp off, one drawing glowing on a bedside table | HAUSORA moon light: 26% of comments want it (34 comments) |
+| B2 | **Switch it on.** Hand plugs it in, child waits, first line lights up | cutebear floor projector: 66% ask for the link or price |
+| B3 | **Black outline to full glow.** Tracing one friendly dinosaur, start to finish, no talking | Plain LED board demo: 17% |
+| B4 | **"Sorry, I have plans." The plans:** mum, blanket, tea, drawing | Dozyden: 14% |
+
 ## Rules for all 20
 - Home-video look, 11 to 15 seconds, text on screen from the first frame.
 - AI label on. Never a "customer", never a promise about behaviour, sleep or screens.

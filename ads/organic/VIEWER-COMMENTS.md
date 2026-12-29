@@ -12,10 +12,20 @@ Public YouTube comments, up to about 180 per video, sorted by a word search and 
 | GlowStrike family game | 10M | 0% | 13% (only 47 comments) |
 | **Plain LED board demo** | 479K | 2% | **17%** (59 comments) |
 
+### Wider check: 62 top videos from 38 shops
+- Typical video: 5% of comments want the product, 5% talk about AI.
+- **Bigger views don't mean more wanting.** The 10M+ giants mostly sit at 1 to 6%.
+- **Light and glow products do well here:** 6 of the 13 highest are light effects (floor projector, moon light, glow and laser games). The plain LED board demo (17%) would rank about 4th.
+- AI talk lowers wanting only slightly (4.1% where it's heavy, 5.1% where it isn't).
+- **23 of 62 videos have someone warning about scams or bad orders.** Trust on our page matters.
+- Hours-passing videos get reach but little wanting (CozeeBed 3 to 6%, steerpal 2%). Pair S7 with plain glow videos.
+
 - **A child screaming or crying gets views and jokes, not buyers.** Top comments quote the scream or ask "Where do we buy it? ChatGPT or Gemini?"
 - Product clearly in use, nobody acting: people ask for the price.
 - A few commenters under the toy videos say they are children (one says seven). We can't tell how many viewers are.
 - Parents mostly show up under ShopMaskot's baby sleep video, and mostly to criticise it.
+
+**How the high-wanting videos are built** (7 looked at, 4 frames each): the product is on screen early, someone switches it on or unveils it, and the room or mood changes. People are enjoying it. No crying, no argument.
 
 **What we do:** never use a screaming child. After every 3 story videos, post one plain "draw it, watch it glow" video. Judge by link clicks and price questions as well as views.
 

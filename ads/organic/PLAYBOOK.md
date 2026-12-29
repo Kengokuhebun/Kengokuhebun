@@ -79,6 +79,7 @@ Compare against our own middle video, at the same age. Change one thing at a tim
 | Watched but not sent | No feeling | New ending |
 | Sent but no clicks | Board isn't wanted | Make the board matter more |
 | Beats our middle by 3x | Winner | Make 5 versions |
+| 10% or more of comments ask where, how much or "I want one" (typical is 5%) | Buyers are watching | Make more, even if views are ordinary |
 
 ## 8. What the swarm taught us
 | Lesson | Evidence | How sure |

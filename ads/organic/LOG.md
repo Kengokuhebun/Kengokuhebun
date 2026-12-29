@@ -11,3 +11,4 @@
 - 2026-12-29: YouTube and TikTok study of 82 shops (SELLER-LEAGUE.md). Playbook v4: ideas before hooks, Shorts as a lead channel. Scripts S7 and S8 added. Name clash with "Glowlings" plush flagged. Nothing generated, posted or spent.
 - 2026-12-29: IDEA-BANK.md added (12 new ideas, 20 in total). Shop prices and offers added to SELLER-LEAGUE.md. Nothing generated, posted or spent.
 - 2026-12-29: Read public comments on 25 videos (VIEWER-COMMENTS.md). Board owners complain about weak glow, erasing and film. Added a 5-step board test. Nothing generated, posted or spent.
+- 2026-12-29: Wider comment check (62 videos): views and wanting unrelated. Added a buyer lane to IDEA-BANK.md. Nothing generated, posted or spent.
