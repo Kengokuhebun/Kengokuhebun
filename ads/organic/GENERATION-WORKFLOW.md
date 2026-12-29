@@ -190,3 +190,11 @@ Only the first 4 to 5 seconds change. Both must end on dad asking what's wrong, 
 - Weaker match than B: the clip came back smaller (672x1216) and tighter, with darker hair and a different board drawing. Size, color and board fixed free. Dad's and the boy's hair still lighten slightly at the join (about 4 s).
 - Rough pitch check: dad's line is lower than in the kept video (about 129 vs 173 Hz). The owner must judge by ear. Fallback: one more $0.25 take.
 - Lesson: results vary from take to take, so allow for one spare opening per format.
+
+**Hook C take 1 rejected by the owner (2026-12-29): the boy's first line sounds British.** Do not post it. "Natural American accent" once at the top of the prompt is not enough.
+
+**Hook C take 2, draft (needs a yes, $0.25).** Same settings and opening picture. Changes from take 1:
+- Line is now "Daddy, we gotta talk about your wife." ("gotta" is an American way of speaking).
+- Accent written next to each line: `the boy, an American kid born and raised in Ohio, says in a strong Midwestern American accent, with hard American R sounds, never British: "Daddy, we gotta talk about your wife."` and `Dad, also from Ohio, same accent, light mid-pitched voice, sighs: "What's wrong with the new toy?"`
+- Added: `Dad keeps looking at the boy and does not look down.`
+- Use this accent wording in every future prompt.

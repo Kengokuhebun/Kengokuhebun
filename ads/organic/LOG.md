@@ -30,3 +30,4 @@
 - 2026-12-29: 1A version 2 made as one shot and kept by the owner. $2.63 spent in total, $3.13 left. Hooks B and C drafted, not made. Nothing posted.
 - 2026-12-29: 1A hook B made and joined to the kept video, $0.25. $2.88 spent in total, $2.88 left. Waiting for the owner to listen. Nothing posted.
 - 2026-12-29: Hook B kept. 1A hook C made and joined, $0.25. $3.13 spent in total, $2.63 left. Dad's voice may not match; waiting for the owner. Nothing posted.
+- 2026-12-29: 1A hook C take 1 rejected, boy sounds British. Take 2 prompt drafted, waiting for a yes on $0.25.
