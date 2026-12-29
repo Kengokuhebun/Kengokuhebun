@@ -156,3 +156,8 @@ One continuous 15-second phone video, no cuts, camera stays in place with slight
 13 to 15 seconds: Dad bursts out laughing. Mom keeps drawing. The boy turns and stares at the camera.
 Sound: quiet room and their voices. No music. Look: ordinary phone footage, neutral colors, natural skin.
 ```
+
+**Opening pictures made (2026-12-29, $0.09, total spent $1.88):** `stills/1A-v2/`. Owner approved $0.84, at most $0.96, for 3 pictures plus one Muse video. The owner picks the picture before the video is made.
+- 1: recommended. Mom's hand is on the correct side of the board. Edges dimmed by hand.
+- 2: board turned too far away, edges still lit.
+- 3: best view of the boy's face, but mom draws on the back of the panel. Edges dimmed by hand.
