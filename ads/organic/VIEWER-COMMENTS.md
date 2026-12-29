@@ -39,6 +39,12 @@ These are other sellers' boards. Ours may or may not share the faults.
 | Slow delivery, dead units | "took three weeks to arrive then two out of the three don't work" |
 | Gets hot, scratches | one comment each |
 
+**Second pass, 32 more board videos and reviews (366 comments):** the same complaints came back.
+- Erasing: "There is a thick white cloudy film left behind when wiping it" (Crayola board), "Comes off very easy, meanwhile struggling to wipe it down".
+- Glow: "the lights never worked the way they show us".
+- Scratches: "sceeen scratches easy". One seller warns that paper towel scratches it. **Tell buyers to use only the soft cloth.**
+- **Replacement markers:** asked under at least five videos ("Two of mine got lost", "can you order more markers?"). That fits our marker packs selling: 27 of our first 48 orders added one. Idea for the main chat: a refill email a few weeks after delivery.
+
 Questions people ask: Where do I buy it? Does it need special markers? What happens when the ink runs out? Does it run from a power bank? Does it need charging?
 
 ## 3. Test on our real board before filming
