@@ -70,4 +70,4 @@ Draw our own dinosaur or rocket, never a famous character (several of theirs do)
 
 ## Suggested order
 22, S7, S8, 21, 9, 10, S6, 12, S4, 20, 14, 15, then the rest. The first four are the cheapest to make: one place, few faces.
-**The list, pace and checks for the first 20 are in TEST-PROTOCOL.md**, which replaces the order above where they differ.
+**Round 1 is in TEST-PROTOCOL.md: 8 formats x 3 hooks, all on the winning angle.** Ideas not used there wait for round 2, which replaces the order above where they differ.

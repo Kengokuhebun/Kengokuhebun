@@ -1,6 +1,6 @@
 # Batch 1 scripts (draft 1, 2026-12-29). Written only: nothing generated, nothing spent
 
-**Plan changed (see SELLER-LEAGUE.md):** post one version of each of the 8 ideas first, using hook 1. Make hook versions only of ideas that work. All for the two buyers with sales behind them: the dinner-time mum (A1) and the failed-toys mum (A2).
+**Round 1 now follows TEST-PROTOCOL.md:** 8 formats x 3 hooks, all on the "it was never you" angle. Where hooks or lines differ, that file wins. S2, S3, S5 and S8 wait for round 2.
 
 **Rules for every one**
 - One family, one kitchen, one light, home-video look (changed from storybook, see SELLER-LEAGUE.md section 4). Never "a customer". AI label on.

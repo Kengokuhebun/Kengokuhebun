@@ -48,7 +48,7 @@ Captions of one word at a time, sunset colours on every video, and the flip is a
 8. Mute test: the story still makes sense with sound off.
 9. **Something is already wrong in frame one.** Shop scenes can also win (Mistleglow 85M), but we never fake a real store's shelves.
 10. **On-screen text names the buyer, not the child.** It doesn't raise views [checked, SELLER-LEAGUE.md]; the bet is better clicks.
-11. **Ideas before hooks.** Shop and concept explain about 41% of the view gap, line type about 2% [checked]. Post one version of several different ideas. Make hook versions only of an idea that has worked.
+11. **Ideas before hooks.** Shop and concept explain about 41% of the view gap, line type about 2% [checked]. Test several formats first. Round 1 gives each format 3 hooks, so each gets 3 tries (owner's plan, TEST-PROTOCOL.md).
 12. **When repeating a winner, change the scene**, not one word. Near-copies died for steerpal.
 13. **Hours passing in one place** is a format worth testing first (CozeeBed, osephice, steerpal). An unmoving camera gave no boost by itself in 27 shops, so the situation matters, not the camera [checked].
 14. **No screaming or crying child.** It drew views and jokes, not buyers [checked, VIEWER-COMMENTS.md].
