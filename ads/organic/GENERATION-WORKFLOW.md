@@ -109,3 +109,14 @@ The owner said to build part B from the pictures we already have, so the photo c
 - Files: `stills/1A/board-front.jpg` and `stills/1A/scene-B-dark-kitchen.jpg` (use these, not the Revana originals). Old versions in `stills/1A/old/`. $0.24 spent so far.
 - **Open before posting:** the box photo shows a plain wedge stand with no feet visible. Check which stand customers get.
 - Part B prompt change: "beside her on the table stands the board, white block and feet behind the clear panel, one line of rainbow light along the bottom edge only, the other edges dark and clear."
+
+## Part A results, one take each, same prompt (2026-12-29)
+Owner kept mum as the joke. Judged on pictures only: nobody has checked the voices or exact words yet.
+| Model | Cost | Time to make | Good | Not so good |
+|---|---|---|---|---|
+| **Muse Video 2 (picked on looks)** | $0.40 | About 8 min or more | Over-the-shoulder shots, slow push in, boy holds out his hand and stares | First shot stays wide for 3 seconds |
+| Seedance 2.0 Mini | $0.40 | About 8 min or more | Cuts to the boy's face at 1.7 seconds, stronger opening | He folds his arms again after "Five pounds"; his close-up shows a doorway that isn't in our room picture |
+| MiniMax H3 | $0.40 | Under 2 min | Fastest, faces steady | First shot lasts 5 seconds; boy's mouth still open at the end |
+
+**Lesson for the next prompt:** cut to the speaker's face within 2 seconds.
+Part B is being made on Muse with the boy's voice from part A as a sound reference.
