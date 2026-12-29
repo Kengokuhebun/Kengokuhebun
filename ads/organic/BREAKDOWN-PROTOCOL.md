@@ -65,7 +65,9 @@ Same idea as section 5 of our ad specs, but timed in seconds. One row per beat:
 Then write: the formula line (HOOK 2s > ... > PAYOFF 3s), where each open question starts and is answered, cuts per 10 seconds, and when the product first appears.
 **Needs the full video.** A title, 4 preview frames or an AI summary is not enough: mark those "no beat map".
 
-**Status: none of the organic videos studied so far has a full beat map.** The first round used steps 1 to 8, often from preview frames or titles. "Bad news, Daddy" was built from Meta AI's descriptions, not from watching the Reels.
+**Status: 42 full TikToks are mapped in [beat-maps](beat-maps/README.md). The 37 YouTube videos and all Instagram Reels from the first round are not.** The first round used steps 1 to 8, often from preview frames or titles.
+
+**How to do one:** full video, frames every 0.25s for 3 seconds then every 0.5 to 0.75s, timed transcript checked against captions, cuts counted by eye. Always map a flop from the same account next to the hit. Say what you could not see or hear. Delete the video afterwards.
 
 ## Step 7: Take the structure
 "[Avatar] in [moment] believes [X], then [turn] shows [Y], and [object] makes it happen." Then write the Glowling version.

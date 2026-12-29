@@ -21,6 +21,8 @@ A 15 second video can't carry all five. **Each carries the desire, one lead beat
 **Never claim:** it replaces screens, holds attention, calms, or gets used every day. No invented customer, prices or results.
 
 ## 2. The 8 formats and 3 hooks
+**Proposed changes after 42 full beat maps (waiting for the owner's yes): [beat-maps/README.md](beat-maps/README.md).** Formats 1, 2 and 3 have the best evidence; 6 has none in full; 8 would become "Write back".
+
 Hook types come from the ad: **A failed toys, B 5:40 pm, C the desire.** Only the first shot and first line change.
 
 | # | Format (evidence) | Lead beat and story | A: failed toys | B: 5:40 pm | C: the desire |

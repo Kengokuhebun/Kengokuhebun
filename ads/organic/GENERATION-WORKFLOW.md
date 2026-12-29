@@ -118,7 +118,7 @@ Owner kept mum as the joke. Judged on pictures only: nobody has checked the voic
 | Seedance 2.0 Mini | $0.40 | About 8 min or more | Cuts to the boy's face at 1.7 seconds, stronger opening | He folds his arms again after "Five pounds"; his close-up shows a doorway that isn't in our room picture |
 | MiniMax H3 | $0.40 | Under 2 min | Fastest, faces steady | First shot lasts 5 seconds; boy's mouth still open at the end |
 
-**Lesson for the next prompt:** cut to the speaker's face within 2 seconds.
+**Lesson for the next prompt (corrected after the beat maps):** have every speaker's face in one frame from the first second. The closest hits never cut. **New 1A script: [beat-maps/README.md](beat-maps/README.md).** It replaces the prompts above once approved.
 Part B is being made on Muse with the boy's voice from part A as a sound reference.
 
 ## Owner's rules from the first tryout (2026-12-29)

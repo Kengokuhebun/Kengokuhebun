@@ -26,3 +26,4 @@
 - 2026-12-29: Board and kitchen picture remade to match the winning ad, bottom light only. $0.24 spent in total.
 - 2026-12-29: 1A opening made on 3 models, $1.20. Muse picked on looks. Kitchen part started on Muse. $1.44 spent, plus $0.35 quoted.
 - 2026-12-29: 1A kitchen part made, $1.79 spent. Owner rules: American voices, no orange tint. Beat map step added; none done yet for organic videos.
+- 2026-12-29: Research redone. 42 full TikToks beat-mapped (hits and flops) in beat-maps/. YouTube and Instagram still not covered. New 1A and a "Write back" format drafted. Nothing generated or spent. Downloads deleted.
