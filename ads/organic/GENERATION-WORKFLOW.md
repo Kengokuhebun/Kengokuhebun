@@ -180,3 +180,8 @@ Only the first 4 to 5 seconds change. Both must end on dad asking what's wrong, 
 
 **How:** Muse, 5 s, from opening picture 1, then join to the kept video at 4.4 s. Quoted $0.25 each, $0.50 for both.
 **Risks:** Muse cannot be told which frame to end on, so there will be a small jump at the join. The boy's and dad's voices may not match the kept part. Make B first and check the join before paying for C. Fallback: a full new take at $0.75.
+
+**Hook B made (2026-12-29, $0.25, total spent $2.88, balance $2.88):** `clips/1A-v2/1A-hookB-v2-take1.mp4`, 15.2 s. All lines word for word.
+- The new clip had glowing board edges and mom's marker vanished. Fixed free: mom and the board come from the kept video for the whole clip; only the boy and dad come from the new opening. The join is smoothed over 4 frames. Script: `tools/join_hook.py` (paths and frame numbers are set for hook B).
+- Voice pitch is close between the two parts (boy about 296 vs 314 Hz, dad 165 vs 173 Hz, rough measure). The owner still has to judge by ear.
+- Reuse this method for every hook B and C made with a still camera.
