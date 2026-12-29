@@ -48,7 +48,7 @@ Each format has worked for someone. Our angle inside them is untested.
 | Glam Up, app (same page) | Each format 2 to 3 weeks, then only the winner | Not stated | Founder's claim |
 
 **They agree on:** copy proven formats, test several, remake the winner many times, wait longer than feels comfortable.
-**They disagree on pace.** Stores with more hits posted slightly less than stores with none, and our own YouTube sample did best at about 1 a day (only 10 shops). So 2 a day is to **learn faster**, not because more posts win.
+**They disagree on pace.** Stores with more hits posted slightly less than stores with none, and our own YouTube sample did best at about 1 a day (only 10 shops). An earlier source in PLAYBOOK.md also says each video's odds drop past about 40 posts a month. So 2 a day is to **learn faster**, not because more posts win.
 Winners only: we don't see the people who did the same and failed.
 
 ## 4. How it runs
