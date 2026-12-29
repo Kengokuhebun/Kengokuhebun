@@ -64,19 +64,23 @@
 | 7 | Grandma | Mixed. The video call opening matches the 1.3M hit; warm endings match C's flops | Keep the call and the telling on mom. End on the angry glowing portrait, not a hug |
 | 8 | Plain glow | Weak | Replace with **Write back**, below |
 
-## New 1A (draft, one shot, about 15s)
-Boy in front, dad big at the left edge in side view, **mom behind them at the table, bent over the glowing board from the first frame**. Neutral daylight, American home and voices. Our own words and characters.
+## New 1A (script approved by the owner 2026-12-29, one shot, about 15s)
+The shock is that he actually likes this toy: the winning ad's "one toy he picks up himself". Boy in front, dad big at the left edge in side view, **mom behind them at the table, bent over the glowing board from the first frame, his dinosaur already on it**. Neutral light, dim enough for the glow. American home and voices.
 
-| # | Beat | Seconds | What we see | Words | Job |
+| # | Beat | Seconds | Who | Words | What we see |
 |---|---|---|---|---|---|
-| 1 | Telling on mom | 0.3-2.8 | Boy to dad, dead serious. Mom drawing behind | Boy: "Daddy, bad news. Mommy bought another toy." | Trouble at once |
-| 2 | Dad bites | 3.0-4.2 | Dad sighs | Dad: "What's wrong with this one?" | Asks our question |
-| 3 | Stare | 4.2-5.4 | Boy just looks at him | (nothing) | Makes the next line land |
-| 4 | First joke | 5.4-7.4 | One open palm | Boy: "Nothing. That's the problem." | Turns the failed toys round |
-| 5 | Reveal | 7.6-9.4 | Points behind without turning. Dad looks | Boy: "She won't give it back." | Eyes go to the board |
-| 6 | Second joke | 9.8-11.2 | Mom doesn't look up, tongue out | Mom: "Five more minutes." | She is caught |
-| 7 | Topper | 11.6-13.2 | Boy still flat | Boy: "She said that yesterday." | Biggest laugh, about 88% |
-| 8 | Reaction | 13.2-15 | Dad cracks up, mom adds the tail, boy doesn't smile | (laughter) | Ends on the glow and his face |
+| 1 | Telling on mom | 0.3-2.8 | Boy | "Daddy, bad news. Mommy bought another toy." | Dead serious. Mom drawing behind |
+| 2 | Dad bites | 3.0-4.2 | Dad | "What's wrong with this one?" | Tired sigh |
+| 3 | Stare | 4.2-5.2 | Boy | (silent) | Just looks at him |
+| 4 | Surprise | 5.2-6.4 | Boy | "Nothing. I like it." | Flat, almost annoyed |
+| 5 | Shock | 6.6-7.6 | Dad | "You like it?" | Eyes widen |
+| 6 | Reveal | 7.9-9.7 | Boy | "But she won't give it back." | Points behind without turning |
+| 7 | Caught | 10.0-11.2 | Mom | "Five more minutes." | Doesn't look up, adds a hat to his dinosaur |
+| 8 | Topper | 11.6-13.0 | Boy | "She said that yesterday." | Still not smiling |
+| 9 | Reaction | 13.0-15.0 | Dad | (laughs) | Mom finishes the hat, boy stares at us |
+
+**If it feels rushed:** cut beat 8 first. **Hooks B and C** change the first line, and dad's question must be rewritten to fit. Not locked yet.
+**Dropped:** "Five bucks". It could be its own video.
 
 ## New format 8: Write back (draft, about 14s, real board, phone, free)
 Dark room, board, one hand and a pen. Acted by us, no "customer".

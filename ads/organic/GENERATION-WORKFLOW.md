@@ -118,7 +118,7 @@ Owner kept mum as the joke. Judged on pictures only: nobody has checked the voic
 | Seedance 2.0 Mini | $0.40 | About 8 min or more | Cuts to the boy's face at 1.7 seconds, stronger opening | He folds his arms again after "Five pounds"; his close-up shows a doorway that isn't in our room picture |
 | MiniMax H3 | $0.40 | Under 2 min | Fastest, faces steady | First shot lasts 5 seconds; boy's mouth still open at the end |
 
-**Lesson for the next prompt (corrected after the beat maps):** have every speaker's face in one frame from the first second. The closest hits never cut. **New 1A script: [beat-maps/README.md](beat-maps/README.md).** It replaces the prompts above once approved.
+**Lesson for the next prompt (corrected after the beat maps):** have every speaker's face in one frame from the first second. The closest hits never cut. **New 1A script: [beat-maps/README.md](beat-maps/README.md).** It replaces the prompts above; new prompts are at the end of this file.
 Part B is being made on Muse with the boy's voice from part A as a sound reference.
 
 ## Owner's rules from the first tryout (2026-12-29)
@@ -132,3 +132,27 @@ Part B is being made on Muse with the boy's voice from part A as a sound referen
 **New 1A lines:** "Daddy, bad news. Mommy bought another toy." / "What's wrong with this one?" / "Five bucks." / "She won't give it back." / "Five more minutes."
 
 **Part B result ($0.35):** room stayed dark, board kept its shape, edges stayed mostly unlit. Total spent $1.79. Voices not checked by ear. Rough cut: `clips/1A/rough-cut-uk-voices.mp4`.
+
+## 1A version 2: one shot (script approved 2026-12-29, not made yet)
+Script and seconds: [beat-maps/README.md](beat-maps/README.md). This replaces parts A and B above.
+
+**Opening picture** (references: boy, dad and mom sheets, board)
+```
+Vertical phone photo of a lived-in American living room open to a dining table, late on a grey afternoon, dim neutral light from a window. Neutral white balance, whites look white, natural skin.
+Front centre: the five-year-old boy in blue striped pyjamas stands facing the man, serious. Left edge, large, in side view: the man on the couch in a grey sweater, looking at the boy. Behind them, between their faces and clearly visible: the woman sits at the table, bent over a clear drawing board, holding one marker.
+The board matches the reference exactly: clear panel leaning gently back, white block stand behind it with two flat feet, light along the bottom edge only, a green dinosaur drawing that glows. Child's eye level, slightly off-centre, ordinary phone quality. No text, no logos.
+```
+**Video**
+```
+One continuous 15-second phone video, no cuts, camera stays in place with slight natural shake. It opens directly on the first frame. All three people stay in frame the whole time. American accents.
+0 to 3 seconds: the boy looks at Dad and says, very seriously: "Daddy, bad news. Mommy bought another toy."
+3 to 4 seconds: Dad sighs, tired: "What's wrong with this one?"
+4 to 5 seconds: the boy silently stares at him.
+5 to 6.5 seconds: the boy says, flatly: "Nothing. I like it."
+6.5 to 7.5 seconds: Dad's eyes widen, shocked: "You like it?"
+8 to 9.5 seconds: the boy points behind him without turning: "But she won't give it back."
+10 to 11 seconds: Mom, at the table, doesn't look up, distracted: "Five more minutes."
+11.5 to 13 seconds: the boy, still not smiling: "She said that yesterday."
+13 to 15 seconds: Dad bursts out laughing. Mom keeps drawing. The boy turns and stares at the camera.
+Sound: quiet room and their voices. No music. Look: ordinary phone footage, neutral colors, natural skin.
+```
