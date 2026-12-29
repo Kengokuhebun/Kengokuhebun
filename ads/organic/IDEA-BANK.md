@@ -20,6 +20,13 @@ Written only. Nothing made or spent. "Based on" means that situation got views f
 | 19 | **Dog's portrait.** Child orders the dog to sit still | Very serious dog, very serious artist | The drawing is a potato. The dog approves | Our bet: strong pet shops, no drawing proof |
 | 20 | **What we think / what it is.** "What parents think we sell" / "What we actually sell" | A plain clear sheet on a table | Lights off, it fills with colour | cutebear.indiaa 3M; SketchIgo 237K |
 
+**21. Grandma says yes** (added from INSTAGRAM-LEADS.md)
+- **First frame:** a small boy on a video call, very serious. "Grandma. We need to talk about your daughter."
+- **Middle:** he lists his complaints. The crayons were taken away. The wall was "one time". Mum listens from the doorway.
+- **Turn:** grandma arrives with the board. Lights off. He draws mum with an angry face, glowing.
+- **Last line:** mum looks at it. "Is that me?" Grandma: "It's very good."
+- Based on: 180K, 12K and 9K likes for grandma taking the child's side. The board is our addition, so it's a bet. AI label on.
+
 ## Buyer lane: one after every 3 story videos
 Views and wanting were unrelated in the 62 videos we checked (VIEWER-COMMENTS.md), so these exist to sell, not to go viral. Best filmed for real on a phone once a board is in hand: cheapest, and the glow is honest.
 

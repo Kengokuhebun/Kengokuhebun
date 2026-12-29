@@ -13,3 +13,4 @@
 - 2026-12-29: Read public comments on 25 videos (VIEWER-COMMENTS.md). Board owners complain about weak glow, erasing and film. Added a 5-step board test. Nothing generated, posted or spent.
 - 2026-12-29: Wider comment check (62 videos): views and wanting unrelated. Added a buyer lane to IDEA-BANK.md. Nothing generated, posted or spent.
 - 2026-12-29: Shot list for a plain phone-filmed board video added (IDEA-BANK.md, B3). Nothing generated, posted or spent.
+- 2026-12-29: First Instagram leads via Meta AI (INSTAGRAM-LEADS.md). Added idea 21, Grandma says yes. Nothing generated, posted or spent.
