@@ -30,6 +30,15 @@ Views and wanting were unrelated in the 62 videos we checked (VIEWER-COMMENTS.md
 | B3 | **Black outline to full glow.** Tracing one friendly dinosaur, start to finish, no talking | Plain LED board demo: 17% |
 | B4 | **"Sorry, I have plans." The plans:** mum, blanket, tea, drawing | Dozyden: 14% |
 
+### Shot list for B3 (film this first, on a phone, with a real board)
+Taken from the most-viewed plain board videos we found (127K to 4.5M; 4 frames each looked at).
+1. **0 to 2s:** the clear board lying on a plain black-and-white line drawing. No glow yet.
+2. **2 to 4s:** peel the film, if ours has one. Two of the videos show this, and it teaches buyers to do it.
+3. **4 to 10s:** light on, close-up of a hand tracing in one bright colour, then a second.
+4. **10 to 14s:** slide the paper away, stand the board up, dim the room. Hold the finished drawing.
+
+Draw our own dinosaur or rocket, never a famous character (several of theirs do). Real footage needs no AI label. It is not proven to sell: we only know people ask where to buy.
+
 ## Rules for all 20
 - Home-video look, 11 to 15 seconds, text on screen from the first frame.
 - AI label on. Never a "customer", never a promise about behaviour, sleep or screens.
