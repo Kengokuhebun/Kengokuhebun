@@ -2,6 +2,17 @@
 
 Copy the structure, never the footage, characters or exact words. Label realistic AI. No "replaces the iPad", no calming claims, no fake customer reviews, no marker claims until confirmed.
 
+## Top priority: F0 The forgiven object (added after studying @zuni.hr)
+**Structure:** something left behind, "your" hands, a confession, "it was never X", a small act that puts it right. 25 to 45 seconds. Full recipe in PLAYBOOK.md.
+
+| Story | Confession | Flip | Payoff | Hook lines |
+|---|---|---|---|---|
+| **The wiped dinosaur** | "I wiped you off every night at 5:40. I needed the table." | He was never in the way. He was waiting for tomorrow. | A small hand draws him again; the tail glows | We wiped him off every single night. / He was never in the way. / He came back every time. |
+| **The toy cupboard** | A parent opens the cupboard of forgotten toys: "I thought I kept choosing wrong." | It was never you. They were all waiting for somebody to start. | The toys gather round the board as a dinosaur lights up | The toys know why he stopped playing. / It was never you. / Nobody opened this cupboard for a year. |
+| **The last drawing** | A teenager's old board, one faded dinosaur still on it | He didn't outgrow it. He was saving it. | He switches it on for his little sister | He's 15 now. He never wiped it off. / Nobody was allowed to clean this. / Eight years. Same dinosaur. |
+
+Original characters only.
+
 | Code | Structure | Glowling version | Payoff (last 2 to 3 s) | Hook lines to test |
 |---|---|---|---|---|
 | F1 Baby acts like an adult | Adult does a normal thing; small child does the same, more seriously | Mum presents on a work call; toddler presents a glowing dinosaur to his toys | Toddler wipes the board: "Next slide." | Mum had a meeting. So did he. / The 3-year-old has a presentation at 5:40. / Nobody told him it wasn't a real meeting. |
@@ -12,7 +23,8 @@ Copy the structure, never the footage, characters or exact words. Label realisti
 
 Held for later: F6 Which one wins, F7 Pain then trick (cartoon narrator, not a fake parent), F8 Drawing comes alive.
 
-## Batch 1: 5 formats x 3 hooks = 15 videos
+## Batch 1: 5 formats x 3 hooks = 15 videos (F0 replaces F4)
+This compares hooks and formats. It is too few to judge the account; plan 30 to 60 posts.
 One body per format, only the hook changes. Post the 3 versions of a format on different days.
 
 ## Batch 2: niches (best batch 1 format, only the drawing/world changes)

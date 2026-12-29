@@ -20,6 +20,16 @@
 | 14 | [Are you so tired of kids interrupting?](https://www.tiktok.com/@busytoddler/video/7069128857395334446) (TikTok; 33.8K likes, 2,988 saves) | 629K | 37 | Label on screen at the start; pain question; "I totally get it"; delays the trick; a child's hand appears and proves it | F7 Pain then trick |
 | 15 | [Turning A Kid's Drawing Into Real Life](https://www.youtube.com/shorts/MxRpi8BEN4Q) | 189.7M | 64 | Title only; huge creator, so discount the number | F8 Drawing comes alive |
 
+### AI-made TikToks, checked with sampled frames (and transcript where available)
+| Video | Views | Sec | Likes / saves / shares | Format |
+|---|---|---|---|---|
+| [The box said FRAGILE the whole time](https://www.tiktok.com/@zuni.hr/video/7722178122937912594) | 5.7M (28x its middle video) | 44 | 951K / 178K / 149K | F0 |
+| [We never let him reach the top](https://www.tiktok.com/@zuni.hr/video/7720393211633536263) | 3.8M (19x) | 59 | 722K / 86K / 104K | F0 |
+| [He was never bad at flying. It was my thumb](https://www.tiktok.com/@zuni.hr/video/7722942432366595346) | 1.1M (5x) | 30 | 132K / 20K / 8K | F0 |
+| [He never wanted the candy](https://www.tiktok.com/@zuni.hr/video/7717715917555256584) | 853K (4x) | 40 | 118K / 24K / 14K | F0 |
+| [Mother-in-law at the door](https://www.tiktok.com/@byflorss/video/7701418121961164064) | 5.5M (10x) | 26 | 474K / 40K / 12K | Tiny rom-com |
+| [The other boyfriend](https://www.tiktok.com/@byflorss/video/7703338217667415328) | 3.7M (7x) | 23 | 302K / 24K / 12K | Tiny rom-com |
+
 ## What stands out
 1. **Family comedy beats product content.** Skits above: mostly 20M to 330M. Best glow-board videos found: 1.7M to 15M. Toy brands' recent TikToks mostly get hundreds to a few thousand views (Yoto median about 1,700; TibaToes about 260; Lovevery's last 8 were 200 to 540).
 2. **Glow videos start ordinary, then reveal.** Paper or box first, glow last. That is the open loop.
