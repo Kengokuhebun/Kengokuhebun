@@ -161,3 +161,8 @@ Sound: quiet room and their voices. No music. Look: ordinary phone footage, neut
 - 1: recommended. Mom's hand is on the correct side of the board. Edges dimmed by hand.
 - 2: board turned too far away, edges still lit.
 - 3: best view of the boy's face, but mom draws on the back of the panel. Edges dimmed by hand.
+
+**Video take 1 made (2026-12-29, $0.75, total spent $2.63, balance $3.13):** `clips/1A-v2/1A-hookA-v2-take1.mp4`, started from opening picture 1. First 0.45 s of silence trimmed; the untouched file is next to it.
+- Checked: all lines word for word (computer transcript), one shot, no cuts, board shape and bottom-only light hold for the whole clip, no orange tint.
+- Small faults: dad's face slides partly out of frame for about a second while laughing; the dinosaur's hat floats a little behind its head; mom starts a second small shape near the end; mom glances up on her line; almost no stare before "Nothing."
+- Not checked: accents, tone and voice quality. Only the owner can judge those by ear.
