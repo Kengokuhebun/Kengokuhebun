@@ -20,6 +20,16 @@ Public YouTube comments, up to about 180 per video, sorted by a word search and 
 - **23 of 62 videos have someone warning about scams or bad orders.** Trust on our page matters.
 - Hours-passing videos get reach but little wanting (CozeeBed 3 to 6%, steerpal 2%). Pair S7 with plain glow videos.
 
+### Same pattern on TikTok (small sample)
+Per 1,000 views, videos over 5K views. Typical: 1.1 shares, 3.2 saves.
+| Video | Views | Shares | Saves |
+|---|---|---|---|
+| @thelightboard, flirty message on the board | 910K | 0.7 | 2.3 |
+| Luminoxboard, plain demo, "gift for your kids" | 12.2K | **9.3** | 3.3 |
+| Luminoxboard, plain demo | 9.7K | **6.7** | 4.3 |
+
+Not every plain demo did this: another Luminoxboard one got 1.2 shares.
+
 - **A child screaming or crying gets views and jokes, not buyers.** Top comments quote the scream or ask "Where do we buy it? ChatGPT or Gemini?"
 - Product clearly in use, nobody acting: people ask for the price.
 - A few commenters under the toy videos say they are children (one says seven). We can't tell how many viewers are.
