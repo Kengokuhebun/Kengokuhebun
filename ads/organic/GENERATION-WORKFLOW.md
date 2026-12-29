@@ -166,3 +166,17 @@ Sound: quiet room and their voices. No music. Look: ordinary phone footage, neut
 - Checked: all lines word for word (computer transcript), one shot, no cuts, board shape and bottom-only light hold for the whole clip, no orange tint.
 - Small faults: dad's face slides partly out of frame for about a second while laughing; the dinosaur's hat floats a little behind its head; mom starts a second small shape near the end; mom glances up on her line; almost no stare before "Nothing."
 - Not checked: accents, tone and voice quality. Only the owner can judge those by ear.
+
+**Owner kept take 1 (2026-12-29).** It is hook A, finished. Nothing posted.
+
+### 1A hooks B and C (draft, waiting for the owner's yes)
+Only the first 4 to 5 seconds change. Both must end on dad asking what's wrong, so the kept video carries on from "Nothing. I like it." (4.4 s in the original file).
+
+| Hook | Boy | Dad | Pull |
+|---|---|---|---|
+| A (made) | "Daddy, bad news. Mommy bought another toy." | "What's wrong with this one?" | Bad news |
+| B | "Daddy, I counted. This is toy number nine." | "And what's wrong with nine?" | Toys that failed before |
+| C | "Daddy, we need to talk about your wife." | "What's wrong with the new toy?" | Someone is in trouble |
+
+**How:** Muse, 5 s, from opening picture 1, then join to the kept video at 4.4 s. Quoted $0.25 each, $0.50 for both.
+**Risks:** Muse cannot be told which frame to end on, so there will be a small jump at the join. The boy's and dad's voices may not match the kept part. Make B first and check the join before paying for C. Fallback: a full new take at $0.75.

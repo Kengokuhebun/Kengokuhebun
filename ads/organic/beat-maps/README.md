@@ -79,7 +79,7 @@ The shock is that he actually likes this toy: the winning ad's "one toy he picks
 | 8 | Topper | 11.6-13.0 | Boy | "She said that yesterday." | Still not smiling |
 | 9 | Reaction | 13.0-15.0 | Dad | (laughs) | Mom finishes the hat, boy stares at us |
 
-**If it feels rushed:** cut beat 8 first. **Hooks B and C** change the first line, and dad's question must be rewritten to fit. Not locked yet.
+**If it feels rushed:** cut beat 8 first. **Hooks B and C** are drafted at the end of GENERATION-WORKFLOW.md.
 **Dropped:** "Five bucks". It could be its own video.
 
 ## New format 8: Write back (draft, about 14s, real board, phone, free)
