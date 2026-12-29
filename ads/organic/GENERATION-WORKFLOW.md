@@ -185,3 +185,8 @@ Only the first 4 to 5 seconds change. Both must end on dad asking what's wrong, 
 - The new clip had glowing board edges and mom's marker vanished. Fixed free: mom and the board come from the kept video for the whole clip; only the boy and dad come from the new opening. The join is smoothed over 4 frames. Script: `tools/join_hook.py` (paths and frame numbers are set for hook B).
 - Voice pitch is close between the two parts (boy about 296 vs 314 Hz, dad 165 vs 173 Hz, rough measure). The owner still has to judge by ear.
 - Reuse this method for every hook B and C made with a still camera.
+
+**Owner kept hook B. Hook C made (2026-12-29, $0.25, total spent $3.13, balance $2.63):** `clips/1A-v2/1A-hookC-v2-take1.mp4`. All lines word for word. Script: `tools/join_hook_c.py`.
+- Weaker match than B: the clip came back smaller (672x1216) and tighter, with darker hair and a different board drawing. Size, color and board fixed free. Dad's and the boy's hair still lighten slightly at the join (about 4 s).
+- Rough pitch check: dad's line is lower than in the kept video (about 129 vs 173 Hz). The owner must judge by ear. Fallback: one more $0.25 take.
+- Lesson: results vary from take to take, so allow for one spare opening per format.
