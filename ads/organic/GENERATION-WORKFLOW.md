@@ -200,3 +200,25 @@ Only the first 4 to 5 seconds change. Both must end on dad asking what's wrong, 
 - Use this accent wording in every future prompt.
 
 **Hook C take 2 made (2026-12-29, $0.25, total spent $3.38, balance $2.38):** `clips/1A-v2/1A-hookC-v2-take2.mp4`, 15.2 s. Joined with `tools/join_hook.py` (same frame numbers as B). Much closer match: same faces and hair, dad's rough pitch 174 vs 173 Hz. One computer transcript heard "gotta", another "we've got to". The owner must judge the accent. `1A-hookC-v2-take1.mp4` is rejected: do not post.
+
+## Format 3: Rainy Sunday (plan, waiting for the owner's yes)
+**Why next:** best evidence of any format while selling a product (1.4M and 662K, beat-maps/E.md). No talking, so no accent or voice problem. Only the first text changes between hooks, so all 3 come from one set of clips.
+**Rules from the beat maps:** camera never moves, new time label about every 2 s, board always in view and never named, ends with mom still drawing. Neutral grey light, light on the board's bottom edge only. American home.
+
+| Sec | Time label | Picture |
+|---|---|---|
+| 0-3 | (hook text) | Rain on the window, toys all over the floor, girl upside down on the couch, mom beside her. Blank board on the low table |
+| 3-5 | 2pm | Girl at the table, one small shape glowing |
+| 5-7 | 4pm | Greyer outside, three shapes, mom leaning in |
+| 7-9 | 6pm | Dusk, mom has a marker too |
+| 9-12 | 8pm | Dark. Mom still drawing, girl asleep on her shoulder |
+
+| Hook | First text |
+|---|---|
+| A | Rainy Sunday. Every toy is already on the floor. |
+| B | Rainy Sunday. The iPad's dead. |
+| C | Watch who's still drawing at 8pm. |
+
+**Order:** one base picture, owner's OK, then the other times made from it so the room stays the same, then 5 clips of 4 s cut down, text added in editing.
+**Price (quoted):** 6 pictures $0.18, up to $0.42. 5 clips $1.00. Total about $1.18, up to $1.42, for 3 videos.
+**After that:** format 5, returns desk (one shot, two people talking, like 1A), about $1.35 for 3. Balance won't cover both with room for a remake.
