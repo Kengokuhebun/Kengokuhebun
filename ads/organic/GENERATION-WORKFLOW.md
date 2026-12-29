@@ -120,3 +120,15 @@ Owner kept mum as the joke. Judged on pictures only: nobody has checked the voic
 
 **Lesson for the next prompt:** cut to the speaker's face within 2 seconds.
 Part B is being made on Muse with the boy's voice from part A as a sound reference.
+
+## Owner's rules from the first tryout (2026-12-29)
+**1. American by default.** Main target is the US. American accents, homes and words: Mommy, bucks, cookies, couch. No British radiators, "pounds" or "Mummy".
+**2. No orange tint.** The living room picture was warm because our prompt asked for "one warm lamp" and "magnolia walls".
+- Picture prompt: "neutral white balance, whites look white, natural skin, plain white ceiling light or window light". Leave out: warm, golden, cosy, amber, magnolia, sunset.
+- Fix the still first. The video copies its colour.
+- In editing, cool each clip on its own before joining. For part A: red 0.90, green 0.97, blue 1.22, colour strength 0.88.
+- Sources: [yellow tint explained](https://www.popularai.org/p/chatgpts-piss-filter-why-ai-images), [lighting words cause it](https://help.apiyi.com/en/nano-banana-edit-red-cast-troubleshooting-en.html), [correct each clip first](https://hackernoon.com/color-mismatch-is-why-your-ai-generated-video-looks-fake-next-to-real-footage). Mostly tool sellers; no proof it raises views.
+
+**New 1A lines:** "Daddy, bad news. Mommy bought another toy." / "What's wrong with this one?" / "Five bucks." / "She won't give it back." / "Five more minutes."
+
+**Part B result ($0.35):** room stayed dark, board kept its shape, edges stayed mostly unlit. Total spent $1.79. Voices not checked by ear. Rough cut: `clips/1A/rough-cut-uk-voices.mp4`.

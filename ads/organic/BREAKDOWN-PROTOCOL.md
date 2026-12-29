@@ -56,6 +56,17 @@ A well-known study of news articles (Berger and Milkman, 2012) linked high-energ
 | Product role | none / prop / causes the change |
 | Product timing | At what second is it first seen, and first used? Never named in the first line |
 
+## Step 6B: Beat map (added 2026-12-29, required before we copy a structure)
+Same idea as section 5 of our ad specs, but timed in seconds. One row per beat:
+
+| # | Beat | Seconds | % of video | What we see | Exact words (spoken and on screen) | Job | Feeling | What pulls you to the next beat |
+|---|---|---|---|---|---|---|---|---|
+
+Then write: the formula line (HOOK 2s > ... > PAYOFF 3s), where each open question starts and is answered, cuts per 10 seconds, and when the product first appears.
+**Needs the full video.** A title, 4 preview frames or an AI summary is not enough: mark those "no beat map".
+
+**Status: none of the organic videos studied so far has a full beat map.** The first round used steps 1 to 8, often from preview frames or titles. "Bad news, Daddy" was built from Meta AI's descriptions, not from watching the Reels.
+
 ## Step 7: Take the structure
 "[Avatar] in [moment] believes [X], then [turn] shows [Y], and [object] makes it happen." Then write the Glowling version.
 
