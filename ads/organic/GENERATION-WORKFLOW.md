@@ -94,3 +94,10 @@ Muse and still prices are quoted; the other two are worked out from their per-se
 3. MUM (for part B). Same layout. The same woman in her mid thirties. Not based on any real person. Shoulder-length brown hair in a loose bun, cream dressing gown over a white t-shirt.
 4. ROOM, made from 1 and 2. Vertical phone photo of a lived-in family living room in the evening, one warm lamp on. The boy stands on the left beside the sofa, arms folded. The man sits on the right holding a plain white mug. Child's eye level, slightly off-centre, a few toys on the floor, ordinary phone quality. No text, no logos.
 ```
+
+## Tryout progress (2026-12-29)
+The owner said to build part B from the pictures we already have, so the photo condition is dropped.
+- Made 6 pictures with Nano Banana 2, $0.18 spent. Copies in `stills/1A/`. Full-size originals are in Revana: boy gen_168be1e824a348e08c9f, dad gen_83f6db178e60484a8569, mum gen_0e1e88328aab4ff9ae86, board gen_4d3a754e6b2446fd9ff6, scene A gen_83d4be1511f54411839d, scene B gen_cc7f04c2d20646f593fc.
+- Board built from the owner's box photo (parts) and an existing ad picture (glow only). Use only the front view: the close-ups made the stand too long.
+- **Guesses, not checked against a real lit board:** how bright the lines and edges glow, how the stand looks from the front, light colour.
+- Next: owner checks the faces, then part A on 3 models, then part B on the best. Spending stops at $2.55 in total.

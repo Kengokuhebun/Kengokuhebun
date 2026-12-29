@@ -22,3 +22,4 @@
 - 2026-12-29: Owner approved round 1. Added required retention check before each new group; posting now runs days 1 to 16. GROUP-1-SHOTS.md drafted. Nothing made or spent.
 - 2026-12-29: Researched prompting and workflows. GENERATION-WORKFLOW.md added; 1A split into two parts. Nothing made or spent.
 - 2026-12-29: Owner approved tryout up to $2.55, conditional on board photos. Part A picture prompts written. Nothing spent.
+- 2026-12-29: Tryout pictures made for 1A, $0.18 spent. No video yet.
