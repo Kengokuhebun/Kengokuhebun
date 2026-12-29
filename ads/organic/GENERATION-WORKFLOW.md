@@ -1,0 +1,86 @@
+# How we generate a video (2026-12-29)
+
+Nothing generated yet. Built from the makers' guides and creators' published workflows.
+
+## How good is the evidence?
+| Source | What it is | Trust |
+|---|---|---|
+| [Meta's Muse Video 2 guide](https://dev.meta.ai/docs/skills/muse-video-2-guide.md) | The maker's own rules | High |
+| [OpenArt's 15 test clips](https://openart.ai/blog/muse-video-2-prompt-guide/) | One try per prompt, misses shown. Sells access to the model | Good |
+| [Voyager co-founder's 63 second film](https://voyager.so/blog/how-to-make-an-ai-short-film) | 11 shots, $12.84, every prompt and cost | Good on method, not a shop. Sells a tool |
+| [Store workflow after Kevin Martins](https://www.get-ryze.ai/blog/organic-ai-dropshipping) | Stills first, then animate, about half real footage for complex products | Fair. He sells a course; written up by a software seller |
+| [Seedance 2 prompt guide](https://fal.ai/learn/tools/seedance-2-0-prompting-guide), [storyboard method](https://www.pletor.ai/blog/how-to-direct-ai-video-ads-with-a-storyboard-the-gpt-image-2-seedance-2-method) | Tool companies | Fair |
+| [Kids roasting parents prompt](https://aipromptingstore.com/https-aipromptingstore-com-how-to-make-viral-kids-roasting-parents-ai-videos/) | Closest format to ours. Sells prompts, no proof of results | Weak |
+
+**Not found:** a shop founder with checked sales who shares full prompts. Muse Video 2 came out on Dec 16, 2026, so nobody has a long record with it.
+
+## What they agree on
+1. **Pictures first, video second.** Fix faces, room and product in cheap stills ($0.03 to $0.05 each here), then animate.
+2. **Short clips.** Meta: about 10 seconds follows the prompt best. Split dialogue scenes.
+3. **One action per shot, short lines.** OpenArt's five-word lines each had about 2.5 seconds and came out word for word.
+4. **Say who, where, what, camera, sound.** Plain sentences. About 100 words for one shot, 40 more per extra shot.
+5. **Name the speaker, how they say it, then the line in quotes, once.**
+6. **Give each reference picture one job.**
+7. **Describe what you want.** Naming something unwanted can make it appear.
+8. **Captions and hook text in editing,** never in the prompt.
+
+## What matters most for our board
+- **Muse brightens dark scenes** (Meta's guide). Our glow needs the dark, so the dark shot must start from a still that is already dark.
+- **Small props change or vanish.** Use a board sheet: front, side, stand and cable close-ups, lit in the dark, from the owner's photos. Name the board in every shot.
+- **Hand-offs fail** (Voyager's one failed shot). Never show money or pens passing between hands. Cut away.
+- **Extra glasses, beards and watches appear.** Reference pictures reduce it.
+- **"No music" failed in 1 of 14 clips.** Listen to every clip.
+
+## Our steps
+| # | Step | Gate |
+|---|---|---|
+| 1 | Beat sheet, read aloud with a timer | Every line fits its shot |
+| 2 | Family sheet: boy, dad, mum, each front, side and three-quarter. Same words and clothes every time | Owner likes the faces |
+| 3 | Board sheet from the owner's real photos | Matches PRODUCT-REFERENCE.md |
+| 4 | One opening still per scene, phone-photo look | Would you believe it's a phone photo? |
+| 5 | Animate in parts of 10 seconds or less | Quote and yes first |
+| 6 | Check: faces, hands, each line once, board shape, darkness, music | Redo only the part that failed |
+| 7 | Join, hook text, captions, level the sound, AI label | Watch once with sound off |
+
+**Make the hook part separately.** Our 3 hooks change only the opening, so hooks B and C reuse the rest and cost about half.
+Change one thing per retry. Results vary, so one bad take doesn't prove a bad prompt.
+
+## 1A rewritten: Bad news, Daddy
+The old plan put 6 beats, 3 rooms and a money hand-over in one 15 second clip. Now two parts, no hand-over.
+References: @Image1 boy sheet, @Image2 dad sheet, @Image3 mum sheet, @Image4 board sheet, @Image5 living room still, @Image6 dark kitchen still. Attach only those used and renumber for each part. Other models name references differently.
+
+**Part A, 8 seconds, the hook**
+```
+An 8-second home video filmed on a phone in a lived-in living room in the evening, one warm lamp on. The clip opens directly on @Image3, which is the room and framing.
+Leo from @Image1, a five-year-old boy in blue striped pyjamas, stands on the left beside the sofa with his arms folded. Dad from @Image2, a man in his thirties in a grey jumper, sits on the right holding a white mug.
+0 to 3.5 seconds: medium shot of both. Leo looks straight at Dad and says, very seriously, like a tiny lawyer: "Daddy, bad news. Mummy bought another toy."
+3.5 to 5.5 seconds: close-up of Dad. He lowers the mug and says, worried: "What's wrong with this one?"
+5.5 to 8 seconds: close-up of Leo. He slowly holds out one open, empty palm and says, flatly: "Five pounds."
+Camera: handheld phone at a child's eye level, slight natural shake.
+Sound: quiet room, a clock ticking, their voices. No music.
+Look: ordinary phone footage, natural skin, slightly messy room.
+```
+
+**Part B, 7 seconds, the reveal**
+```
+A 7-second home video filmed on a phone in a dark house at night. The clip opens directly on @Image4, a dark kitchen lit only by the glowing drawing on the board.
+Mum from @Image1, a woman in her thirties in a dressing gown, sits alone at the kitchen table holding one marker. In front of her stands the clear drawing board from @Image2, upright in its white stand, with a green dinosaur drawing that glows. The drawing is the only light in the room.
+0 to 2.5 seconds: medium shot. Mum colours the dinosaur's tail, tongue out, completely absorbed.
+2.5 to 5 seconds: the doorway. Leo from @Image3, in blue striped pyjamas, stands in the dark with his arms folded and says, tired: "She won't give it back."
+5 to 7 seconds: back to Mum. She keeps her eyes on the drawing and says, distracted: "Five more minutes."
+Camera: handheld phone, slight natural shake.
+Sound: a fridge hum, the marker squeaking, their voices. No music.
+Look: ordinary phone footage in low light, deep shadows.
+```
+Hook text in editing: none needed, the line is the hook. Captions on.
+
+## Tryout, cheaper than before
+| Step | Expected |
+|---|---|
+| About 8 stills (family, board, 2 scenes) | $0.24 to $0.40 |
+| Part A on Muse Video 2, Seedance 2.0 Mini and MiniMax H3 | about $1.20, up to about $1.55 |
+| Part B on the winner | about $0.35, up to $0.59 |
+| **Total** | **about $1.80, up to about $2.55** |
+
+Muse and still prices are quoted; the other two are worked out from their per-second rate. Quote again before buying.
+**Pick the winner on:** natural child's face and voice, every line once, no extra props, phone look. Part B then tests the dark and the board. If the dark fails, try it on the runner-up.

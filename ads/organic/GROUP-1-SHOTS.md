@@ -3,7 +3,7 @@
 The times are what we match against the retention graph (TEST-PROTOCOL.md section 5). Not made yet.
 **Every video:** home-video look, same family, generic tablet with no logo, board as in PRODUCT-REFERENCE.md, drawings and text added in editing, AI label on. No claim that it replaces screens or keeps a child busy.
 
-## 1A. Bad news, Daddy (15s)
+## 1A. Bad news, Daddy (15s, replaced by GENERATION-WORKFLOW.md)
 | Sec | Picture | Line |
 |---|---|---|
 | 0-3 | Boy of 5 in pyjamas, arms folded, beside dad on the sofa | "Daddy, bad news. Mummy bought another toy." |
@@ -83,5 +83,6 @@ Balance $5.76. The 7 AI videos, one try each, no remakes:
 | Seedance 2.5, 720p | $23.73 |
 | Muse Video 2, 720p | $5.65, up to $9.56 if backup routes are used |
 
-**Plan: a tryout first.** Make 1A on Muse Video 2, Seedance 2.0 Mini and MiniMax H3: $2.25, up to $2.84. Check faces, voices, the board and the hands; use the best for the other 6. Expect remakes, so budget above one try each.
-Needs the owner's yes and the photo of the lit board. Quote again before buying.
+**The tryout and the rewritten 1A prompt are now in GENERATION-WORKFLOW.md:** stills first, then two short parts, about $1.80, up to about $2.55.
+**Still to do:** the other 6 AI scripts need the same treatment (parts of 10 seconds or less, one action per shot, no hand-overs) after the tryout. 1A above is replaced by that version.
+Needs the owner's yes and the photos of the board.

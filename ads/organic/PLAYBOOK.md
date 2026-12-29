@@ -107,6 +107,7 @@ The highest-viewed plush sellers often lean on sleep or anxiety claims. We can't
 | First scripts | SCRIPTS-BATCH-1.md |
 | Ideas for the first 20 posts | IDEA-BANK.md |
 | How we test them | TEST-PROTOCOL.md |
+| How we generate and prompt | GENERATION-WORKFLOW.md |
 | What viewers and board owners say | VIEWER-COMMENTS.md |
 | Instagram accounts and patterns | INSTAGRAM-LEADS.md |
 | What the real board looks like | PRODUCT-REFERENCE.md |
