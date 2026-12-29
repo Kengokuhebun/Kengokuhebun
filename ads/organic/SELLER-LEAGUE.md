@@ -44,7 +44,7 @@ One locked shot. Clock text ticks on, light outside changes, the person is still
 - **Why it suits a glow board:** ours looks better as the room gets darker.
 
 ### T2. The problem / the solution
-Glow.plushie, a draw-and-glow bear, 15M: girl ruins her teddy with marker and cries (0-5s), box (5-8s), glowing drawing in the dark (8-17s). Closest proof we have for our kind of product. Our S6 is nearly this. As a line type it passed 1M in 15% of videos vs 7.5% overall, but inside each shop it is only slightly above average.
+Glow.plushie, a draw-and-glow bear, 15M: girl ruins her teddy with marker and cries (0-5s), box (5-8s), glowing drawing in the dark (8-17s). Closest proof we have for our kind of product. Our S6 is nearly this. As a line type it passed 1M in 15% of videos vs 7.5% overall, but inside each shop it is only slightly above average. **Warning:** its comments mostly mock the crying scene and the AI; only about 3% want the toy (VIEWER-COMMENTS.md).
 
 ### T3. The board does the talking
 @thelightboard on TikTok, 2022: "my girl hasn't spoken to me all day" > he writes on the glowing board > her reply: "Pack your bags. It's over." **910K views, 9% likes**, on an account a few days old. Only hands and a board. A commenter asked "What is that board I want it".
