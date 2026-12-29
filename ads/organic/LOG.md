@@ -8,3 +8,4 @@
 - 2026-12-29: All research agents finished and reviewed. PLAYBOOK v2 compiled. Batch 1 scripts drafted (SCRIPTS-BATCH-1.md); no clips made, nothing spent.
 - 2026-12-29: Box contents photo received; PRODUCT-REFERENCE.md added. Open: are markers in every order, and what colour is the light?
 - 2026-12-29: Near-miss study (NEAR-MISS-STUDY.md), playbook v3, script S6, new scan.py channel command. Waiting on supplier reply about markers and a lit photo.
+- 2026-12-29: YouTube and TikTok study of 82 shops (SELLER-LEAGUE.md). Playbook v4: ideas before hooks, Shorts as a lead channel. Scripts S7 and S8 added. Name clash with "Glowlings" plush flagged. Nothing generated, posted or spent.

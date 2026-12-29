@@ -1,4 +1,4 @@
-# AI organic video playbook (v3, 2026-12-29)
+# AI organic video playbook (v4, 2026-12-29)
 
 Read this before writing any organic script. Tags: **[checked]** = we saw the data or page ourselves. **[reported]** = secondhand. **[our bet]** = judgement, still to be tested.
 
@@ -8,9 +8,11 @@ People share feelings and jokes, not products. Glowling posts like a small enter
 ## 2. What the numbers say
 | Fact | What we do |
 |---|---|
+| YouTube Shorts beat TikTok for most shops we compared, often by 20x or more [checked, SELLER-LEAGUE.md] | Shorts is a lead channel with Instagram and Facebook |
+| 17 of 29 shops got a 100K+ Short, typically on post 3 and always within 20 [checked; found by search, so flattering] | No 100K by post 20 on YouTube: change concept |
 | About 1 in 37 TikTok videos from tracked app accounts passes 100K; 29% of new accounts get one within 30 posts, 56% within 100 [checked: viral.app, apps not shops, sells a tool] | Judge an account after 30 to 60 posts, not 15 |
 | Per-video odds drop past about 40 posts a month [checked: same] | About 1 a day per account |
-| Fully AI videos vs similar videos: Instagram 1.12x, TikTok 0.79x, TikTok accounts under 1K followers 0.43x [checked: Virlo, Oct to Nov 2026, 404 Reels and 572 TikToks] | Lead with Instagram and Facebook Reels. TikTok gets the same videos but isn't the judge |
+| Fully AI videos vs similar videos: Instagram 1.12x, TikTok 0.79x, TikTok accounts under 1K followers 0.43x [checked: Virlo, Oct to Nov 2026, 404 Reels and 572 TikToks] | Lead with Instagram, Facebook and YouTube Shorts. TikTok gets the same videos but isn't the judge |
 | Parenting is one of 3 TikTok niches of 22 where AI beat real footage: 1.92x vs 1.28x [checked: Virlo, only 147 AI videos] | Our niche suits AI |
 | AI presenters are the weakest type: 0.54x TikTok, 0.87x Instagram [checked: Virlo] | No AI person talking to camera about the product |
 | Instagram's main signals: watch time, likes, and sends for reaching new people [reported: Buffer quoting Mosseri] | Ask "who would a parent send this to?" |
@@ -44,9 +46,11 @@ Captions of one word at a time, sunset colours on every video, and the flip is a
 6. No price or offer in the video. A short "Comment DINO" in the last 2 seconds is worth testing: the AI-looking sellers we studied use one, or a bio link.
 7. Two lanes: 12 to 15 second problem > board > payoff, and 25 to 45 second story.
 8. Mute test: the story still makes sense with sound off.
-9. **Something is already wrong in frame one.** Nobody standing, arriving or shopping.
-10. **On-screen text names the buyer, not the child.** Always have text.
-11. **Reuse the body, change the opening.** Judge a line after several videos, never one.
+9. **Something is already wrong in frame one.** Shop scenes can also win (Mistleglow 85M), but we never fake a real store's shelves.
+10. **On-screen text names the buyer, not the child.** It doesn't raise views [checked, SELLER-LEAGUE.md]; the bet is better clicks.
+11. **Ideas before hooks.** Shop and concept explain about 41% of the view gap, line type about 2% [checked]. Post one version of several different ideas. Make hook versions only of an idea that has worked.
+12. **When repeating a winner, change the scene**, not one word. Near-copies died for steerpal.
+13. **Prefer one locked shot where time passes.** It is the strongest shop format we found, and our board looks better as the room darkens.
 
 ## 5. AI craft rules
 1. Lock the look first: one family, one kitchen, one light, one approved picture of the real board.
@@ -94,6 +98,7 @@ The highest-viewed plush sellers often lean on sleep or anxiety claims. We can't
 | How to break down or score a video | BREAKDOWN-PROTOCOL.md |
 | What rivals do | COMPETITORS.md |
 | Why near misses miss | NEAR-MISS-STUDY.md |
+| What winning shops do, by numbers | SELLER-LEAGUE.md |
 | What founders claim | X-FOUNDER-NOTES.md |
 | First scripts | SCRIPTS-BATCH-1.md |
 | What the real board looks like | PRODUCT-REFERENCE.md |

@@ -44,3 +44,9 @@ YouTube and TikTok only. YouTube notes come from preview frames. Upload dates we
 ## Traffic numbers: not available yet
 SimilarWeb gave a blank bot check, Semrush had no public page, and neither MagicBoard nor HelloLuno is in the Tranco list. No numbers were estimated.
 Meta's official Ad Library API can show reach for ads delivered in the UK and EU, but the owner must confirm their identity first at facebook.com/ads/library/api.
+
+## Added later on 2026-12-29 (details in SELLER-LEAGUE.md)
+- **Glow.plushie "GLOWLINGS Draw & Glow Plush":** 15M on YouTube, and almost our brand name.
+- **Boviras LED Note Board:** 132M, probably paid (0.10% likes).
+- **TheMagicalBoard:** 40 Shorts, middle 1,300, best 15K. Quiet since March 2025.
+- **@thelightboard (TikTok, 2022):** 910K with 9% likes, the best clearly organic light-board video we found.

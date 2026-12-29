@@ -1,6 +1,6 @@
 # Batch 1 scripts (draft 1, 2026-12-29). Written only: nothing generated, nothing spent
 
-5 videos x 3 hooks = 15 posts. All for the two buyers with sales behind them: the dinner-time mum (A1) and the failed-toys mum (A2).
+**Plan changed (see SELLER-LEAGUE.md):** post one version of each of the 8 ideas first, using hook 1. Make hook versions only of ideas that work. All for the two buyers with sales behind them: the dinner-time mum (A1) and the failed-toys mum (A2).
 
 **Rules for every one**
 - One family, one kitchen, one light, slightly storybook look. Clearly fiction, never "a customer". AI label on.
@@ -88,7 +88,7 @@
 
 ---
 ## Order to make them
-S4, S3, S1, S2, S5: simplest first, so mistakes are cheap. Stop after S4 and check the board looks right.
+S7, S8, S6, S4, S3, S1, S2, S5: S7 and S8 are the cheapest and closest to proven shop formats. Stop after S7 and check the board looks right.
 
 ## Needed before making any
 1. One real photo of the board standing up and lit in a dark room (box contents photo received, see PRODUCT-REFERENCE.md).
@@ -114,3 +114,36 @@ Added after NEAR-MISS-STUDY.md. Four shots: problem, board, glow, twist. **Emoti
 **Warning:** GlowDoodle tried a draw-on-the-walls line and got 23 views. We haven't seen how that video was made.
 
 **Cheap openings to swap onto the same ending:** toys tipped across the floor; a birthday morning with a bored child; a drawing on dad's work papers.
+
+---
+## S7. Rainy Sunday (A1, about 12s, no talking) | new
+Format T1: one camera that never moves. **Emotion:** dread > calm > warmth. **Evidence:** strong for the format, none yet for a drawing board.
+
+| Sec | Picture | Text |
+|---|---|---|
+| 0-3 | Rain on a big window. Mum on the sofa, girl hanging upside down off it, bored, toys everywhere | HOOK |
+| 3-5 | Same shot. Girl at the low table with the board, one small shape glowing | 2pm |
+| 5-7 | Greyer outside. Three shapes. Mum has tea | 4pm |
+| 7-9 | Dusk. The board now lights the room | 6pm |
+| 9-12 | Dark. Mum is the one drawing. Girl is asleep on her shoulder | 8pm |
+
+**Hooks:** 1. "Rainy Sunday with a 4 year old" 2. "How to survive a rainy Sunday with a toddler" 3. "She said she was bored at 1pm"
+**Why someone sends it:** the parent ends up hogging it.
+**Truth check:** it's a joke about mum, not a promise. Never say it keeps a child busy for hours.
+**Next scenes if it works:** snow day, power cut, sleepover, grandma's house.
+
+---
+## S8. Dad's on nights (A1, dads and gift-givers, about 15s, no talking) | new
+Format T3: the board does the talking. Only hands, a kitchen table and the board. **Emotion:** missing someone > smile > lump in the throat. **Evidence:** one 910K hit, several flops.
+
+| Sec | Picture | Text |
+|---|---|---|
+| 0-3 | Dark kitchen. Small hand draws a wobbly dinosaur, glowing green | HOOK |
+| 3-5 | Door, keys and a work badge land on the table | 5:12am |
+| 5-8 | Big tired hand adds a second, larger dinosaur beside it | |
+| 8-11 | Morning. Small hand adds a third in the middle, holding both their hands | 7:30am |
+| 11-15 | Next night. Dad's hand stops. She has written: "WAKE ME UP" | 5:09am |
+
+**Hooks:** 1. "Dad works nights. This is how they talk." 2. "My daughter hasn't seen her dad since Tuesday" 3. "They haven't been awake at the same time all week"
+**Truth check:** fiction, AI label on. Never "our customer".
+**Making it:** the drawing and writing are added in editing.
