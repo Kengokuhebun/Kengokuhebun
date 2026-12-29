@@ -12,7 +12,7 @@ YouTube Shorts and TikTok. We pulled the newest videos (up to about 48 each) of 
 | Does naming the buyer get views? | No difference: 22.3% vs 22.4% pass 100K | Name them for the right clicks, not for reach |
 | Does "Comment X" help? | No clear difference: 20.3% with, 22.4% without | Optional |
 | Which line is weakest? | "The perfect gift doesn't exi-" ranks lowest inside its own shops (41 of 100, average 50) | Skip it |
-| YouTube or TikTok? | Same brand, middle video: CozeeBed 793.5K vs 9.5K; Glow.plushie 23K vs 881; MyWhipsy 8.5K vs 310. Even: gabbysgiftguide, Giftybymel | Post Shorts from day one |
+| YouTube or TikTok? | 20 brands on both, by middle video: YouTube 5x or more higher for 9 (CozeeBed 793.5K vs 9.5K), 2 to 5x for 2, about level for 8, lower for 1. Glow.plushie, checked separately: 23K vs 881 | Post Shorts from day one |
 
 **Views are lopsided:** in a typical winning shop, one video brings 45% of all its views and the top three bring 74% (46 shops). One flop means nothing; keep trying new ideas.
 
@@ -77,6 +77,12 @@ Sorted by eye from three frames each, so counts are approximate.
 **Paid or not, quick test:** the shops' big organic-looking hits mostly sit between 0.3 and 1.5% likes (middle 0.57%, 77 videos over 1M). Near 0.1% with huge views is probably advertising. Don't copy those as organic.
 
 **Drawing toys can win:** RoboArt-Lab (drawing robot) has 64M and 50M using a "guess what it's drawing" game. But a plain search for guess-the-drawing Shorts found 0 of 28 over 1M, so treat it as an idea to test.
+
+**A near-perfect experiment:** SketchIgo (3D drawing pen) used "What parents think we sell" six times: 237K once, the rest 695 to 8.4K.
+- The winner starts dull (a plain closed case), then the finished drawing fills the screen.
+- Several flops show the pen working from the first second and end on a lecture ("Keeping them away from excessive screen time"). One flop had a good reveal too, so luck also plays a part.
+- The same clip posted twice got 8.4K, then 1.5K. Don't repost.
+- **For us:** start plain, end on the glow, never preach.
 
 ## 4. Family story accounts (no product)
 SweetSaltySeniors: grandpa and baby do the same job side by side. 19 of 48 passed 1M, best 50M. Appears AI-made. Shows a fixed cast and one repeated joke can hold up. Supports S3 and S5.

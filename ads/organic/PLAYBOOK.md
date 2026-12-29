@@ -8,7 +8,7 @@ People share feelings and jokes, not products. Glowling posts like a small enter
 ## 2. What the numbers say
 | Fact | What we do |
 |---|---|
-| YouTube Shorts beat TikTok for most shops we compared, often by 20x or more [checked, SELLER-LEAGUE.md] | Shorts is a lead channel with Instagram and Facebook |
+| Of 20 shops on both, YouTube Shorts was 5x or more above TikTok for 9, 2 to 5x for 2, about level for 8, lower for 1 [checked, SELLER-LEAGUE.md] | Shorts is a lead channel with Instagram and Facebook |
 | 17 of 29 shops got a 100K+ Short, typically on post 3 and always within 20 [checked; found by search, so flattering] | No 100K by post 20 on YouTube: change concept |
 | About 1 in 37 TikTok videos from tracked app accounts passes 100K; 29% of new accounts get one within 30 posts, 56% within 100 [checked: viral.app, apps not shops, sells a tool] | Judge an account after 30 to 60 posts, not 15 |
 | Per-video odds drop past about 40 posts a month [checked: same] | About 1 a day per account |
