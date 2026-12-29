@@ -92,6 +92,7 @@ The highest-viewed plush sellers often lean on sleep or anxiety claims. We can't
 | What rivals do | COMPETITORS.md |
 | What founders claim | X-FOUNDER-NOTES.md |
 | First scripts | SCRIPTS-BATCH-1.md |
+| What the real board looks like | PRODUCT-REFERENCE.md |
 | Find and study videos | tools/scan.py |
 
 ## 10. Still unknown

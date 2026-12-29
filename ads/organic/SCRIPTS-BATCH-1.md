@@ -91,7 +91,7 @@
 S4, S3, S1, S2, S5: simplest first, so mistakes are cheap. Stop after S4 and check the board looks right.
 
 ## Needed before making any
-1. 2 or 3 clear photos of the real board, one lit in the dark.
+1. One real photo of the board standing up and lit in a dark room (box contents photo received, see PRODUCT-REFERENCE.md).
 2. A fresh Revana price and the owner's yes.
 3. Owner picks or changes scripts.
 

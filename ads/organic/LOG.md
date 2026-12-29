@@ -6,3 +6,4 @@
 - 2026-12-29: X founder posts reviewed through search (X-FOUNDER-NOTES.md). All claims unverified.
 - 2026-12-29: Niche demand check reviewed and added to NICHES.md. One agent (single-product sellers) still running.
 - 2026-12-29: All research agents finished and reviewed. PLAYBOOK v2 compiled. Batch 1 scripts drafted (SCRIPTS-BATCH-1.md); no clips made, nothing spent.
+- 2026-12-29: Box contents photo received; PRODUCT-REFERENCE.md added. Open: are markers in every order, and what colour is the light?
