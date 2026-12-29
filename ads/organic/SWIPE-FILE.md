@@ -30,6 +30,14 @@
 | [Mother-in-law at the door](https://www.tiktok.com/@byflorss/video/7701418121961164064) | 5.5M (10x) | 26 | 474K / 40K / 12K | Tiny rom-com |
 | [The other boyfriend](https://www.tiktok.com/@byflorss/video/7703338217667415328) | 3.7M (7x) | 23 | 302K / 24K / 12K | Tiny rom-com |
 
+### Dino Says: a real screen-free toy seller (preview frames only)
+| Video | Views | Sec | Scene |
+|---|---|---|---|
+| [Sorry to her brother](https://www.youtube.com/shorts/NkunJ6M9poo) | 186.2M | 16 | Girl upsets brother; uses toy to say sorry; kiss |
+| [At the door](https://www.youtube.com/shorts/DZtnSFo3DfI) | 106.2M | 19 | Crying toddler can't say what he wants; toy; mum's shocked face |
+| [Drive-thru, version 1](https://www.youtube.com/shorts/qt_ZdI1aba8) | 94.1M | 15 | Child orders from the back seat |
+| [Drive-thru, version 2](https://www.youtube.com/shorts/szaNdJRmddk) | 46.7M | 14 | Same scene, new shirt and car |
+
 ## What stands out
 1. **Family comedy beats product content.** Skits above: mostly 20M to 330M. Best glow-board videos found: 1.7M to 15M. Toy brands' recent TikToks mostly get hundreds to a few thousand views (Yoto median about 1,700; TibaToes about 260; Lovevery's last 8 were 200 to 540).
 2. **Glow videos start ordinary, then reveal.** Paper or box first, glow last. That is the open loop.

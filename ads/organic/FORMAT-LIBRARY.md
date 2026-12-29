@@ -13,6 +13,15 @@ Copy the structure, never the footage, characters or exact words. Label realisti
 
 Original characters only.
 
+## Second priority: F9 The small win (from Dino Says, see AVATAR-MAP.md)
+**Structure:** one line naming the parent and moment; child stuck or upset in an ordinary place; the product changes the moment; someone's face reacts. 14 to 25 seconds, 3 to 4 shots.
+
+| Sub-avatar | Line on screen | Board's job | Reaction |
+|---|---|---|---|
+| A1 | POV: it's 5:40, dinner isn't ready and he's asking for the iPad | He draws what he wants for dinner; it glows | Mum reads the "order" and laughs |
+| A4 | POV: you're feeding the baby and your 4-year-old needs you too | She draws the baby and holds it up | Mum's face |
+| A3 | POV: your call starts in 2 minutes and he wants to help | He draws a glowing "do not disturb" monster for the door | The boss sees it on camera |
+
 | Code | Structure | Glowling version | Payoff (last 2 to 3 s) | Hook lines to test |
 |---|---|---|---|---|
 | F1 Baby acts like an adult | Adult does a normal thing; small child does the same, more seriously | Mum presents on a work call; toddler presents a glowing dinosaur to his toys | Toddler wipes the board: "Next slide." | Mum had a meeting. So did he. / The 3-year-old has a presentation at 5:40. / Nobody told him it wasn't a real meeting. |
