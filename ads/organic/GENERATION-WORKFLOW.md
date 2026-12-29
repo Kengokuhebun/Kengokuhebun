@@ -198,3 +198,5 @@ Only the first 4 to 5 seconds change. Both must end on dad asking what's wrong, 
 - Accent written next to each line: `the boy, an American kid born and raised in Ohio, says in a strong Midwestern American accent, with hard American R sounds, never British: "Daddy, we gotta talk about your wife."` and `Dad, also from Ohio, same accent, light mid-pitched voice, sighs: "What's wrong with the new toy?"`
 - Added: `Dad keeps looking at the boy and does not look down.`
 - Use this accent wording in every future prompt.
+
+**Hook C take 2 made (2026-12-29, $0.25, total spent $3.38, balance $2.38):** `clips/1A-v2/1A-hookC-v2-take2.mp4`, 15.2 s. Joined with `tools/join_hook.py` (same frame numbers as B). Much closer match: same faces and hair, dad's rough pitch 174 vs 173 Hz. One computer transcript heard "gotta", another "we've got to". The owner must judge the accent. `1A-hookC-v2-take1.mp4` is rejected: do not post.
