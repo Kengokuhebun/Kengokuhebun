@@ -16,3 +16,4 @@
 - 2026-12-29: First Instagram leads via Meta AI (INSTAGRAM-LEADS.md). Added idea 21, Grandma says yes. Nothing generated, posted or spent.
 - 2026-12-29: Second Instagram run (30 Reels, dates verified). "Bad news" structure is the clear leader. Added idea 22. Nothing generated, posted or spent.
 - 2026-12-29: Third Instagram run, product sellers (30 Reels, dates verified). Same hook ranged from 32 to 760K likes. Nothing generated, posted or spent.
+- 2026-12-29: TEST-PROTOCOL.md added: round 1 is 12 videos, round 2 is 8. Not started.

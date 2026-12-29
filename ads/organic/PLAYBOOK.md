@@ -78,7 +78,7 @@ Compare against our own middle video, at the same age. Change one thing at a tim
 | They stay, then drop | Story problem | Move the turn earlier |
 | Watched but not sent | No feeling | New ending |
 | Sent but no clicks | Board isn't wanted | Make the board matter more |
-| Beats our middle by 3x | Winner | Make 5 versions |
+| Beats our middle by 3x | Winner | Make 3 new scenes in round 2 (TEST-PROTOCOL.md) |
 | 10% or more of comments ask where, how much or "I want one" (typical is 5%) | Buyers are watching | Make more, even if views are ordinary |
 
 ## 8. What the swarm taught us
@@ -105,7 +105,8 @@ The highest-viewed plush sellers often lean on sleep or anxiety claims. We can't
 | What winning shops do, by numbers | SELLER-LEAGUE.md |
 | What founders claim | X-FOUNDER-NOTES.md |
 | First scripts | SCRIPTS-BATCH-1.md |
-| 20 ideas for the first 20 posts | IDEA-BANK.md |
+| Ideas for the first 20 posts | IDEA-BANK.md |
+| How we test them | TEST-PROTOCOL.md |
 | What viewers and board owners say | VIEWER-COMMENTS.md |
 | Instagram accounts and patterns | INSTAGRAM-LEADS.md |
 | What the real board looks like | PRODUCT-REFERENCE.md |

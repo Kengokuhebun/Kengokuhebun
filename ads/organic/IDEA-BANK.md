@@ -70,4 +70,4 @@ Draw our own dinosaur or rocket, never a famous character (several of theirs do)
 
 ## Suggested order
 22, S7, S8, 21, 9, 10, S6, 12, S4, 20, 14, 15, then the rest. The first four are the cheapest to make: one place, few faces.
-**Check at post 10:** anything 3x our middle? Make 5 versions. **Check at post 20:** nothing near 100K on Shorts? Change direction, not wording.
+**The list, pace and checks for the first 20 are in TEST-PROTOCOL.md**, which replaces the order above where they differ.
