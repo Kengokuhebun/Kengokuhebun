@@ -1,6 +1,6 @@
 # Near-miss study: why 500K videos aren't 5M videos (2026-12-29)
 
-Method: true channel pages, so hits, middles and flops from the **same seller** sit side by side. 58 videos viewed as 4 preview frames each: no sound, and pacing not visible. Views are not sales. All four sellers below look AI-made; none is confirmed.
+Method: true channel pages, so hits, middles and flops from the **same seller** sit side by side. 70 videos viewed as 4 preview frames each: no sound, and pacing not visible. Views are not sales. All four sellers below look AI-made; none is confirmed.
 
 ## 1. The best evidence: one toy, one seller, 34 videos
 Littlesnuggco sells a ladybird floor projector. We checked 34 of its newest 48 Shorts. The other 14 are all under 100K.
