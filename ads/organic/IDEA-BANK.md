@@ -27,6 +27,21 @@ Written only. Nothing made or spent. "Based on" means that situation got views f
 - **Last line:** mum looks at it. "Is that me?" Grandma: "It's very good."
 - Based on: 180K, 12K and 9K likes for grandma taking the child's side. The board is our addition, so it's a bet. AI label on.
 
+**22. Bad news, Daddy** (test first; structure from INSTAGRAM-LEADS.md, about 15s)
+| Time | Picture | Line |
+|---|---|---|
+| 0 to 2s | Boy of about 5 in pyjamas, arms folded, at dad's side of the sofa | "Daddy. I have bad news. Mummy's been lying to you." |
+| 2 to 5s | Dad slowly puts his mug down | "...About what?" |
+| 5 to 8s | Boy holds out his hand | "Five pounds." |
+| 8 to 11s | Dad pays. They creep down a dark hall to a glow under the kitchen door | "Every night. After I go to sleep." |
+| 11 to 14s | Door opens. Mum, alone, tongue out, colouring a glowing dinosaur on his board | Mum: "...I can explain." |
+| Last | Boy pockets the money | "She used my green." |
+
+- Why: bad news > a price > a harmless truth. The board **is** the answer, so the story fails without it.
+- Emotion: worry > suspicion > relief and laughing. Targets the parent who'd secretly want a turn.
+- Our bet: no one has shown this works with a product in it. AI label on. Glow added in editing to match a real photo.
+- Don't repeat it with new words. If it wins, keep "bad news > price > harmless truth" and change the secret and the room.
+
 ## Buyer lane: one after every 3 story videos
 Views and wanting were unrelated in the 62 videos we checked (VIEWER-COMMENTS.md), so these exist to sell, not to go viral. Best filmed for real on a phone once a board is in hand: cheapest, and the glow is honest.
 
@@ -54,5 +69,5 @@ Draw our own dinosaur or rocket, never a famous character (several of theirs do)
 - Use £ or $ to match the audience the owner picks.
 
 ## Suggested order
-S7, S8, 9, 10, S6, 12, S4, 20, 14, 15, then the rest. The first four are the cheapest to make: one place, few faces.
+22, S7, S8, 21, 9, 10, S6, 12, S4, 20, 14, 15, then the rest. The first four are the cheapest to make: one place, few faces.
 **Check at post 10:** anything 3x our middle? Make 5 versions. **Check at post 20:** nothing near 100K on Shorts? Change direction, not wording.

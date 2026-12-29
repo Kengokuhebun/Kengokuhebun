@@ -14,3 +14,4 @@
 - 2026-12-29: Wider comment check (62 videos): views and wanting unrelated. Added a buyer lane to IDEA-BANK.md. Nothing generated, posted or spent.
 - 2026-12-29: Shot list for a plain phone-filmed board video added (IDEA-BANK.md, B3). Nothing generated, posted or spent.
 - 2026-12-29: First Instagram leads via Meta AI (INSTAGRAM-LEADS.md). Added idea 21, Grandma says yes. Nothing generated, posted or spent.
+- 2026-12-29: Second Instagram run (30 Reels, dates verified). "Bad news" structure is the clear leader. Added idea 22. Nothing generated, posted or spent.

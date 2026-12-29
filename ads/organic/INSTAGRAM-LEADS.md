@@ -19,3 +19,26 @@
 1. New idea 21 in IDEA-BANK.md: **Grandma says yes**.
 2. Give the child a complaint and one dry line. Sweetness alone isn't enough.
 3. Check with the real view counts once Meta's official lookup works.
+
+---
+# Second run: babies who talk back (30 Reels, 8 accounts)
+**Checked:** the posting date hidden inside all 30 Reel links matches the date Muse gave, so the links are real. Likes are Muse's figures, not checked. The Reels were not watched. Muse was asked for the most-liked ones, so this shows winners, not the odds. Follower counts and paid boosts unknown.
+
+## One joke beats everything
+| Opening | Reels | Likes | Middle |
+|---|---|---|---|
+| **"Daddy, I have bad news"** (mostly "Mommy has a boyfriend") | 6 | 8.7M, 2.4M, 1.2M, 610K, 320K, 31K | **905K** |
+| All other talk-back Reels | 24 | 1.1K to 1.6M | 120K |
+
+**Why it seems to work (our reading):** bad news in the first second > dad must know > the child sells the answer ("business is business") > it was harmless (in the 8.7M one, the boyfriend is dad). This is the same turn as our winning ad: the thing you believed was wrong.
+
+**It wears out.** @little_leo01 used it four or five times: 2.4M (27 Oct), 610K (15 Nov), 320K (10 Dec), 31K (12 Dec). Newer posts have had less time, which explains part of it. @little_milo11 took the same joke three weeks after leo01 and got 8.7M, then 1.2M on the repeat. **Borrow the structure, not the words.**
+
+## What was weak
+- Plain complaints about cookies or food: 20K, 4.4K, 2K, 1.1K. Two did better (240K, 150K), each ending on a threat or a deal.
+- Grandma refusing to help: 97K and 4.4K. Grandma on the child's side: 370K and 180K. Fits the first run, but few videos.
+
+## Limits for us
+- **None of the 30 sells a product**, so this proves attention, not buyers (see VIEWER-COMMENTS.md).
+- Our child should look 4 to 6, not a baby: the board is for older children.
+- No affair joke. It doesn't suit a children's brand and it's already worn out.
