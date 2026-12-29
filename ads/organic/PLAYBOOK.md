@@ -58,7 +58,7 @@ Captions of one word at a time, sunset colours on every video, and the flip is a
 3. One action per shot. Join short clips; don't ask for one long one.
 4. Hands do simple things. No close-up of fingers drawing details.
 5. Never let AI write words or draw the glowing art from scratch; add text and the drawing in editing where possible [our bet].
-6. Stylised or slightly dreamy hides AI flaws better than fake "real phone footage" [our bet].
+6. **Home-video look, not glossy or cartoon** [checked by eye, small sample; replaces our earlier storybook bet]. Ordinary room, natural light, camera standing back, one small moment. Always with the AI label on, and never presented as a real customer.
 7. Reject a clip for: melting hands, extra fingers, a board that changes shape, gibberish text, a face that changes.
 
 ## 6. Safety rules

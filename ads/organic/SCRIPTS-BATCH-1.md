@@ -3,7 +3,7 @@
 **Plan changed (see SELLER-LEAGUE.md):** post one version of each of the 8 ideas first, using hook 1. Make hook versions only of ideas that work. All for the two buyers with sales behind them: the dinner-time mum (A1) and the failed-toys mum (A2).
 
 **Rules for every one**
-- One family, one kitchen, one light, slightly storybook look. Clearly fiction, never "a customer". AI label on.
+- One family, one kitchen, one light, home-video look (changed from storybook, see SELLER-LEAGUE.md section 4). Never "a customer". AI label on.
 - No offer, price or product name in the video. Link in bio.
 - Glowing art and all text are added in editing. AI doesn't draw them.
 - Markers are sold separately: never say or suggest they are included.
@@ -117,7 +117,7 @@ Added after NEAR-MISS-STUDY.md. Four shots: problem, board, glow, twist. **Emoti
 
 ---
 ## S7. Rainy Sunday (A1, about 12s, no talking) | new
-Format T1: one camera that never moves. **Emotion:** dread > calm > warmth. **Evidence:** strong for the format, none yet for a drawing board.
+Format T1: one camera that never moves. **Emotion:** dread > calm > warmth. **Evidence:** strong for the format, none yet for a drawing board. An AI video of a toddler at a rainy window got 43M (Dr.Kinnza), which helps the opening. We found no proof for the parent-hogs-it twist: that is our bet.
 
 | Sec | Picture | Text |
 |---|---|---|

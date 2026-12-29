@@ -70,6 +70,19 @@ Sorted by eye from three frames each, so counts are approximate.
 SweetSaltySeniors: grandpa and baby do the same job side by side. 19 of 48 passed 1M, best 50M. Appears AI-made. Shows a fixed cast and one repeated joke can hold up. Supports S3 and S5.
 Dad turning a wall scribble into art: 342M (real footage). Supports S6's twist.
 
+**But that account is the exception.** Of 14 family channels that tag their videos as AI, the typical one gets **250 views a video**, and only 0.6% of videos pass 1M. Being AI and being about family is no advantage by itself.
+
+| | Channels that get views | Channels that don't |
+|---|---|---|
+| Look | Home video: ordinary room, natural light | Glossy, perfect lighting, or cartoon |
+| Camera | Standing back, watching | Face close to the lens |
+| Moment | One small thing seen by accident | A performed scene, often in a public place |
+| Examples | SweetSaltySeniors (middle 410K), Dr.Kinnza (80K, best 43M) | GlobalHeros (51), thetinytoons (48), VexlunoTV7 (12) |
+
+All 45 top shop videos were realistic too, none cartoon. **Caution:** 8 channels judged by eye, and several weak ones speak to a different country, so language may explain part of it.
+
+**TikTok again weaker:** @grandpaandbaby posts the same "baby copies grandpa" idea there and peaks at 904 views.
+
 ## 5. Outside check: Instagram
 [Ryze's study](https://www.get-ryze.ai/blog/organic-ai-dropshipping) of 990 reels from 33 shops. Ryze sells a marketing tool and picked shops that had hits.
 - 6.2% passed 1M and 18.5% passed 100K, close to our YouTube numbers.
