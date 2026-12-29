@@ -50,7 +50,7 @@ Captions of one word at a time, sunset colours on every video, and the flip is a
 10. **On-screen text names the buyer, not the child.** It doesn't raise views [checked, SELLER-LEAGUE.md]; the bet is better clicks.
 11. **Ideas before hooks.** Shop and concept explain about 41% of the view gap, line type about 2% [checked]. Post one version of several different ideas. Make hook versions only of an idea that has worked.
 12. **When repeating a winner, change the scene**, not one word. Near-copies died for steerpal.
-13. **Prefer one locked shot where time passes.** It is the strongest shop format we found, and our board looks better as the room darkens.
+13. **Hours passing in one place** is a format worth testing first (CozeeBed, osephice, steerpal). An unmoving camera gave no boost by itself in 27 shops, so the situation matters, not the camera [checked].
 
 ## 5. AI craft rules
 1. Lock the look first: one family, one kitchen, one light, one approved picture of the real board.

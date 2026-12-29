@@ -14,10 +14,22 @@ YouTube Shorts and TikTok. We pulled the newest videos (up to about 48 each) of 
 | Which line is weakest? | "The perfect gift doesn't exi-" ranks lowest inside its own shops (41 of 100, average 50) | Skip it |
 | YouTube or TikTok? | Same brand, middle video: CozeeBed 793.5K vs 9.5K; Glow.plushie 23K vs 881; MyWhipsy 8.5K vs 310. Even: gabbysgiftguide, Giftybymel | Post Shorts from day one |
 
+**Views are lopsided:** in a typical winning shop, one video brings 45% of all its views and the top three bring 74% (46 shops). One flop means nothing; keep trying new ideas.
+
 A typical shop's middle video gets about 8,700 views. 16% of videos pass 100K, 6% pass 1M.
 
+### Surface tricks we tested, shop by shop
+Each row compares videos inside the same shop, so a strong product can't skew it.
+| Feature | Better in | Verdict |
+|---|---|---|
+| Camera never moves | 13 of 27 shops | No boost by itself |
+| Ends in the dark | 11 of 22 shops | No boost by itself |
+| Names the buyer, "Comment X", line type | see above | Little or none |
+
+**Reading:** no single trick carries a video. The product and the situation do. Use the formats below because they are clear, cheap and suit our board, not because they are magic.
+
 ## 2. The three formats worth copying
-### T1. Time passes, camera doesn't move (best fit for us)
+### T1. Hours pass in one place (best fit for us)
 One locked shot. Clock text ticks on, light outside changes, the person is still there.
 | Shop | Views | Line |
 |---|---|---|
@@ -46,7 +58,7 @@ Sorted by eye from three frames each, so counts are approximate.
 |---|---|---|
 | Opens in a store | 14 of 45 | Allowed only as an honest version: a made-up store, no brand names, our board never on the shelf. Best example: a child being dragged down an aisle by her feet (Scoopsy, 6M), then the product at home |
 | Opens on a problem, or "X vs Y" | 10 of 45 | S6, S4 |
-| **Pays off with something glowing, mostly in a dark room** | about 10 of 45 | Our strongest natural ending. Make at least a third of each video dark with the glow filling the frame |
+| **Pays off with something glowing, mostly in a dark room** | about 10 of 45 | Natural for us, but **not a proven advantage**: about 20% of all the shop videos end dark too |
 | Gift being opened or given | about 6 of 45 | Birthdays now, not Christmas |
 | Hours passing in one place | 3 of 45, including the biggest | S7 |
 | Has on-screen text | nearly all | Keep it |
@@ -90,11 +102,14 @@ All 45 top shop videos were realistic too, none cartoon. **Caution:** 8 channels
 - It found "Comment X" posts did better (23.6% vs 12.7% past 100K). Ours didn't, so unsettled.
 - One seller's 300K views gave 700 visits and 3 orders. Prices $25 to $45, middle $32. Ours fits.
 
-## 6. Rules and links
+## 6. Next selling moment
+Valentine's looks weak for a glow board: handmade cards do well, but 0 of 10 glowing or personalised gift Shorts found passed 1M. Snow days and birthdays look better. Snow day is a natural second scene for S7 in January.
+
+## 7. Rules and links
 - YouTube: links in Shorts comments and descriptions can't be clicked. The profile link can ([YouTube Help](https://support.google.com/youtube/answer/13748639?hl=en)).
 - YouTube: label realistic AI. The label alone doesn't cut reach ([YouTube](https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/)).
 - TikTok profile link: reported to need 1,000 followers or a verified business account.
 - Not to copy: fake shelves in real stores (Walmart, Target), famous characters, health or speech claims.
 
-## 7. Name clash to check
+## 8. Name clash to check
 Glow.plushie sells a "GLOWLINGS Draw & Glow Plush", launched around October 2026. That is one letter from our name, in a neighbouring product. A web search found no trademark record, which does **not** mean none exists. Owner to check the USPTO and UK IPO registers.

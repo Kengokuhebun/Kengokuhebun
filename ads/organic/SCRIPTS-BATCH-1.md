@@ -117,7 +117,7 @@ Added after NEAR-MISS-STUDY.md. Four shots: problem, board, glow, twist. **Emoti
 
 ---
 ## S7. Rainy Sunday (A1, about 12s, no talking) | new
-Format T1: one camera that never moves. **Emotion:** dread > calm > warmth. **Evidence:** strong for the format, none yet for a drawing board. An AI video of a toddler at a rainy window got 43M (Dr.Kinnza), which helps the opening. We found no proof for the parent-hogs-it twist: that is our bet.
+Format T1: one camera that never moves. **Emotion:** dread > calm > warmth. **Evidence:** big hits from 3 shops with this situation; an unmoving camera alone gave no boost. None yet for a drawing board. An AI video of a toddler at a rainy window got 43M (Dr.Kinnza), which helps the opening. We found no proof for the parent-hogs-it twist: that is our bet.
 
 | Sec | Picture | Text |
 |---|---|---|
