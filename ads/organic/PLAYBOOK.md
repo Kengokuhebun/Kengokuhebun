@@ -71,7 +71,7 @@ Captions of one word at a time, sunset colours on every video, and the flip is a
 - No reposts, copy-paste across accounts, bots or bought followers.
 
 ## 7. How we judge a video
-Compare against our own middle video, at the same age. Change one thing at a time.
+Compare against our own middle video, at the same age. Change one thing at a time. **Before any new version or group, do the retention check in TEST-PROTOCOL.md section 5.**
 | Signal | Meaning | Next |
 |---|---|---|
 | People leave in 3 seconds | Hook problem | New first shot, same body |

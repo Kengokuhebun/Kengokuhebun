@@ -1,6 +1,6 @@
 # Testing protocol, round 1 (v3, 2026-12-29)
 
-**24 videos = 8 winning formats x 3 hooks, 2 a day for 12 days, made in groups of 8.** Written only. Nothing is made without the owner's yes on price.
+**24 videos = 8 winning formats x 3 hooks, 2 a day in three groups of 8, with a retention check before each new group.** Plan approved by the owner 2026-12-29. Nothing is made without a separate yes on price.
 v2 was wrong twice: it used only the ad's "it wasn't you" line, and 1 video a day was slower than what stores like ours do.
 
 ## 1. The angle, from the full breakdown of L1 (28 purchases)
@@ -54,14 +54,17 @@ Winners only: we don't see the people who did the same and failed.
 ## 4. How it runs
 | Stage | Days | What |
 |---|---|---|
-| Warm up | 3 days | Use each new account normally: watch and like parenting and toy videos. Common founder advice, unproven |
+| Warm up | 3 days before | Use each new account normally: watch and like parenting and toy videos. Common founder advice, unproven |
 | Group 1 | 1 to 4 | All 8 formats, hooks mixed |
-| Group 2 | 5 to 8 | All 8 formats, next hook |
-| Group 3 | 9 to 12 | All 8 formats, last hook |
-| Double down | 13 to 24 | About 24 remakes of the best 2 formats: new scene, same structure |
+| **Retention check 1** | 5 to 6 | Section 5. The last videos reach 48 hours, then diagnose, fix, price group 2 |
+| Group 2 | 7 to 10 | All 8 formats, next hook |
+| **Retention check 2** | 11 to 12 | Same, then price group 3 |
+| Group 3 | 13 to 16 | All 8 formats, last hook |
+| **Retention check 3** | 17 to 18 | Same, then pick the winners |
+| Double down | 19 to 32 | About 24 remakes of the best 2 formats, in groups of 8 with the same check between groups |
 
 - Two different formats each day, about 6 hours apart. Same video on Instagram, Facebook, YouTube Shorts and TikTok.
-- **Pay for one group of 8 at a time.** Quote, yes, make, check, then the next.
+- **No retention check, no new group.** Then quote, yes, make 8, post.
 - Hooks rotate so no hook always goes first:
 
 | Format | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
@@ -72,15 +75,61 @@ Winners only: we don't see the people who did the same and failed.
 
 - Same length, look, family and call to action. One line of text at the start, about 7 words (the middle length in that store study). AI label on AI videos. No boosting during the test.
 
-## 5. What we decide, and when
-Compare at the same age, within one platform. Track views, watch time, shares, saves, buying comments, clicks, orders.
+## 5. Retention check (required before any new version or group)
+**Rule: nothing new is generated until every video in the last group has a diagnosis card.** A clear 48-hour winner can be remade early, but only after its own card.
+
+### Step 1. Collect, 48 hours after posting
+| Platform | Numbers | Who gets them |
+|---|---|---|
+| Instagram | 3-second skip rate, average watch time, views, reach, shares, saves, comments | Claude, through Windsor (fields exist; untested until we have a post) |
+| Instagram | Second-by-second retention graph | Owner: screenshot from the Reel's insights |
+| YouTube Shorts | Viewed vs swiped away, average % watched, retention graph | Owner: screenshot from YouTube Studio |
+| TikTok | Average watch time, watched full video, retention graph | Owner: screenshot from the video's analytics |
+| Facebook | Whatever retention figures the Reel's insights show | Owner: screenshot. Not yet checked what it offers |
+
+To save time: Instagram and YouTube graphs for all 8, the others only for the best 2 and worst 2.
+
+### Step 2. Is there enough to read?
+Under about 300 views on a platform, don't diagnose. At 300 views a skip rate can be off by about 6 points either way from luck alone. Write "not enough views" and check again at 7 days.
+
+### Step 3. Match every drop to the shot plan
+Every script has a second-by-second beat sheet. Mark the steepest drop, any flat stretch and any bump (rewatching), then name the exact shot or line at that second.
+Compare with **our own middle video of similar length on the same platform**. Don't use blog benchmarks; YouTube publishes no official ones for Shorts. For the first group, compare the 8 with each other.
+
+### Step 4. Diagnose
+| What the graph shows | Likely cause | The one fix |
+|---|---|---|
+| High skip rate, or big fall in seconds 0 to 3 | First frame or first line | New first shot and line. Keep the body |
+| Good start, falls at 3 to 6 | The opening promised something the next shot didn't deliver | Get to the problem sooner; cut setup |
+| Steady slide through the middle | Too slow, no open question | Cut 2 to 3 seconds; add a turn |
+| Sharp drop at one second | That shot or line: AI glitch, confusing cut, bad voice | Replace that shot only |
+| Drop when the board appears | Feels like an advert | Make the board solve the problem in the story |
+| Drop just before the end | People sense it's over | End on the glow or last joke; cut what follows |
+| Bump, or over 100% watched | They rewatch that moment | Move it earlier, or build the next version around it |
+| Good retention, few views | Hook and story work for the few who saw it | Same video structure, new scene. Don't "fix" it |
+| Good retention, few shares | No feeling at the end | New ending |
+| Good retention, no buying comments or clicks | Entertaining, but the board isn't wanted | Give the glow more time |
+
+A graph shows **where** people leave, not **why**. The cause is our best guess, so watch the video at that second and read the comments before deciding.
+
+### Step 5. Write the card
+`Video | platform | views | skip rate | average watched | steepest drop (second) | what is on screen then | likely cause | sure / guess | ONE fix | keep, fix or drop`
+
+### Step 6. Fix one thing, then make
+- One change per new version, so we know what worked. Log old and new side by side.
+- The same fault in 3 or more of the 8 is **our** problem, not the format's: change it for the whole next group.
+- Same fault after the fix: drop that shot or idea. Don't try a third time.
+- Group 2 and 3 already change the hook. If we also fix the body, note it, because that format's hooks can no longer be compared fairly.
+
+## 6. What we decide, and when
+Compare at the same age, within one platform. Track views, retention, shares, saves, buying comments, clicks, orders.
 
 | When | Check | Do |
 |---|---|---|
-| 48 hours after each post | 3x our middle, or several "where do I buy?" comments | Add one remake to the next group. Don't wait for day 12 |
-| End of groups 1 and 2 | Labels, links, removals, a format failing for a fixable reason | Fix it. Don't drop a format after one try |
-| Day 14 | Middle of each format's 3 videos; middle of each hook's 8 | Keep the best 2 formats and best hook. Small gaps are luck |
+| 48 hours after each post | 3x our middle, or several "where do I buy?" comments | Do its retention card, then remake it in the next group |
+| Between groups | Section 5, plus labels, links, removals | Fix, then price the next group. Don't drop a format after one try |
+| Day 18 | Middle of each format's 3 videos; middle of each hook's 8; retention cards | Keep the best 2 formats and best hook. Small gaps are luck |
 | About 48 videos | Any 100K video, steady buying comments, or orders? | Yes: keep going. None of them: change the angle or formats |
 
-Views alone don't pick a winner: in our 62-video comment study, views and wanting the product were unrelated. Choose the format people ask to buy over the one that only gets watched.
+Views alone don't pick a winner: in our 62-video comment study, views and wanting the product were unrelated. High retention doesn't prove buying either. Choose the format people ask to buy over the one that only gets watched.
 A profile link can't show which video made a sale, so orders are matched by day and are a hint only.
