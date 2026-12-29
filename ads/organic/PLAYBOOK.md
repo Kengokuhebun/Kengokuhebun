@@ -43,7 +43,7 @@ Captions of one word at a time, sunset colours on every video, and the flip is a
 3. **One turn** halfway: the thing you believed was wrong.
 4. The board **causes** the turn or the payoff. If the story works without it, rewrite.
 5. Last frame flows back to the first where possible.
-6. No price or offer in the video. A short "Comment DINO" in the last 2 seconds is worth testing: the AI-looking sellers we studied use one, or a bio link.
+6. No price or offer in the video. Say "tap our name for the link", because links in Shorts comments and descriptions can't be tapped [checked]. A short "Comment DINO" in the last 2 seconds is worth testing: the AI-looking sellers we studied use one, or a bio link.
 7. Two lanes: 12 to 15 second problem > board > payoff, and 25 to 45 second story.
 8. Mute test: the story still makes sense with sound off.
 9. **Something is already wrong in frame one.** Shop scenes can also win (Mistleglow 85M), but we never fake a real store's shelves.

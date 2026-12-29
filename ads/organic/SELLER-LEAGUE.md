@@ -12,6 +12,7 @@ YouTube Shorts and TikTok. We pulled the newest videos (up to about 48 each) of 
 | Does naming the buyer get views? | No difference: 22.3% vs 22.4% pass 100K | Name them for the right clicks, not for reach |
 | Does "Comment X" help? | No clear difference: 20.3% with, 22.4% without | Optional |
 | Which line is weakest? | "The perfect gift doesn't exi-" ranks lowest inside its own shops (41 of 100, average 50) | Skip it |
+| How often to post? | More isn't better. About 1 a day did best (27% past 100K, only 10 shops); over 4 a day got 13%. Time of day made no difference | One good post a day |
 | YouTube or TikTok? | 20 brands on both, by middle video: YouTube 5x or more higher for 9 (CozeeBed 793.5K vs 9.5K), 2 to 5x for 2, about level for 8, lower for 1. Glow.plushie, checked separately: 23K vs 881 | Post Shorts from day one |
 
 **Views are lopsided:** in a typical winning shop, one video brings 45% of all its views and the top three bring 74% (46 shops). One flop means nothing; keep trying new ideas.

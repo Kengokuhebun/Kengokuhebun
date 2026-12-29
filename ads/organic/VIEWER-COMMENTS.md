@@ -15,7 +15,7 @@ Public YouTube comments, up to about 180 per video, sorted by a word search and 
 ### Wider check: 62 top videos from 38 shops
 - Typical video: 5% of comments want the product, 5% talk about AI.
 - **Bigger views don't mean more wanting.** The 10M+ giants mostly sit at 1 to 6%.
-- **Light and glow products do well here:** 6 of the 13 highest are light effects (floor projector, moon light, glow and laser games). The plain LED board demo (17%) would rank about 4th.
+- **Light products can do well here:** 4 of the 13 highest are light effects (floor projector, moon light, two light-up games). Checked by eye. The plain LED board demo (17%) would rank about 4th.
 - AI talk lowers wanting only slightly (4.1% where it's heavy, 5.1% where it isn't).
 - **23 of 62 videos have someone warning about scams or bad orders.** Trust on our page matters.
 - Hours-passing videos get reach but little wanting (CozeeBed 3 to 6%, steerpal 2%). Pair S7 with plain glow videos.
