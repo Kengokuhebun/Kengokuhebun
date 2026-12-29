@@ -75,3 +75,13 @@ The times are what we match against the retention graph (TEST-PROTOCOL.md sectio
 | 8-10 | Room light goes off; the drawing glows | |
 | 10-12 | One last stroke: the tail | |
 **Free, but only works if the real board glows well on camera.** Owner films it. Any adult hands are fine.
+
+## Price (quoted 2026-12-29, nothing bought)
+Balance $5.76. The 7 AI videos, one try each, no remakes:
+| Option | Price |
+|---|---|
+| Seedance 2.5, 720p | $23.73 |
+| Muse Video 2, 720p | $5.65, up to $9.56 if backup routes are used |
+
+**Plan: a tryout first.** Make 1A on Muse Video 2, Seedance 2.0 Mini and MiniMax H3: $2.25, up to $2.84. Check faces, voices, the board and the hands; use the best for the other 6. Expect remakes, so budget above one try each.
+Needs the owner's yes and the photo of the lit board. Quote again before buying.
