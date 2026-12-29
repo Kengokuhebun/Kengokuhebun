@@ -1,4 +1,4 @@
-# AI organic video playbook (v1, 2026-12-29)
+# AI organic video playbook (v2, 2026-12-29)
 
 Read this before writing any organic script. Tags: **[checked]** = we saw the data or page ourselves. **[reported]** = secondhand. **[our bet]** = judgement, still to be tested.
 
@@ -70,5 +70,32 @@ Compare against our own middle video, at the same age. Change one thing at a tim
 | Sent but no clicks | Board isn't wanted | Make the board matter more |
 | Beats our middle by 3x | Winner | Make 5 versions |
 
-## 8. Still unknown
-No AI organic brand with proven sales was found. X blocked direct reading. Instagram accounts not studied yet: needs our own account and Meta permission.
+## 8. What the swarm taught us
+| Lesson | Evidence | How sure |
+|---|---|---|
+| **Sell to one person, not everyone.** | Dino Says (one toy, one mum) has a middle of 222K among the Shorts we found. Gadget shops selling everything sit at 376 (@mavigadget) and 1,314 (@homegadgetshaven) on TikTok, with a rare hit | Medium: different platforms, and search favours big videos |
+| **Don't hold up the product and talk.** GlowDoodle's AI-looking version of our own ad tops out at 6.1K | COMPETITORS.md | Medium: few videos, dates unknown |
+| **Glow is a reveal, not an opener** | Working glow board videos: 1.7M to 15M | Medium |
+| **Child copies adult is the most repeated comedy format** | 9+ videos over 1M | Medium: mostly read from titles |
+| **Secret set-up, then reveal** suits birthdays and fairy doors | NICHES.md | Medium for views, none for sales |
+| **One idea, one lead emotion, indirect opening** for people who don't know us | Great Leads | Strong principle |
+| **Comfort before correcting:** "it was never you" | Master Document and our winning ad | Strongest: it has sales behind it |
+
+The highest-viewed plush sellers often lean on sleep or anxiety claims. We can't, so don't use their view counts as our target.
+
+## 9. Which file does what
+| Need | File |
+|---|---|
+| Who to target | AVATAR-MAP.md, NICHES.md |
+| Which structure | FORMAT-LIBRARY.md, SWIPE-FILE.md |
+| How to break down or score a video | BREAKDOWN-PROTOCOL.md |
+| What rivals do | COMPETITORS.md |
+| What founders claim | X-FOUNDER-NOTES.md |
+| First scripts | SCRIPTS-BATCH-1.md |
+| Find and study videos | tools/scan.py |
+
+## 10. Still unknown
+- We found **no AI organic brand with proven sales**. Dino Says has views; its sales are unknown.
+- No competitor traffic numbers. SimilarWeb and Semrush gave us nothing.
+- Instagram accounts are unstudied until our account is linked and Meta permissions are added.
+- X posts were read through search summaries only.

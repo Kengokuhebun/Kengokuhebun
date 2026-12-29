@@ -32,7 +32,9 @@ Original characters only.
 
 Held for later: F6 Which one wins, F7 Pain then trick (cartoon narrator, not a fake parent), F8 Drawing comes alive.
 
-## Batch 1: 5 formats x 3 hooks = 15 videos (F0 replaces F4)
+## Batch 1: 5 videos x 3 hooks = 15 posts
+Full scripts are in SCRIPTS-BATCH-1.md (F0 twice, F9, F3, F1). F2 and F5 wait.
+
 This compares hooks and formats. It is too few to judge the account; plan 30 to 60 posts.
 One body per format, only the hook changes. Post the 3 versions of a format on different days.
 
