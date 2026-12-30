@@ -35,3 +35,4 @@
 - 2026-12-29: 1A hook C take 2 kept. Format 1A complete: hooks A, B, C. 3 of 24 videos made. $3.38 spent, $2.38 left. Nothing posted.
 - 2026-12-29: Format 3 Rainy Sunday, 3 videos cut (hooks A, B, C), $1.39. Waiting for the owner's OK. Nothing posted.
 - 2026-12-29: Owner: Rainy Sunday is good, but the board must be A4 size. 2pm test made at the right size, $0.03.
+- 2026-12-30: Rainy Sunday at A4 size: all 5 pictures ready, opening clip fixed for free. $0.12 spent. 4 clips still to make.

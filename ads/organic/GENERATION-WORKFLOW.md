@@ -246,3 +246,9 @@ Lesson: with two reference pictures, the model copied the board angle of the sec
 Test at the right size: board shrunk by hand to 57% in the start picture (`tools/shrink_board.py`, rough background), then 2pm made from it: `stills/3/a4/2pm.jpg` (gen_3dda1ab89abe4d80874d), $0.03. Format 3 so far $1.42, all of what was approved; total spent $4.80, balance $0.96. In "Bad news, Daddy" the board is about 1.3 times too big (rough measure), small and in the background.
 
 Lesson: fix the size by hand in one picture first, then build the others from it.
+
+**A4 redo, filmed closer (2026-12-30, owner said yes to about $0.89).** Pictures in `stills/3/a4/`: 4pm gen_08ae3cb60d424a80b8ff, 6pm gen_90af466e8541472786d0 (rejected: mom sat behind the board) then gen_90649c3a04c34ed08bc3 (kept), 8pm gen_a0489589778a4d679b8f. 4 x $0.03 = $0.12, one more than planned. Balance $0.84 by count. Still to make: 4 clips, $0.80, so the redo comes to $0.92, $0.03 over the quote.
+
+The opening clip was fixed by hand for free (`tools/a4_opening.py`): big board covered with clean pieces of the lined-up pictures, small blank board added, then cropped closer. Clip: `clips/3/parts-a4/start.mp4`.
+
+Lesson: when someone must change sides of the table, say "MOVE her to the left side, first remove her completely from the right" in its own request. Buried in a longer request it was ignored.
