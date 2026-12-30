@@ -283,3 +283,7 @@ Lesson: the model will not turn a board it has already drawn. Place it by hand f
 
 **Cheaper way to make it:** same total seconds, but the hardest part first. Body with the drawing 10 s ($0.50), then three 5 s openings ($0.25 each). A fault in one part then costs only that part.
 Rechecked the 6 kept videos: hands are in front of the board in all Rainy Sunday shots, accents American in "Bad news, Daddy" A, B and C.
+
+**Returns desk picture v2 (2026-12-30), waiting for the owner:** `stills/5/start-v2.jpg`. Three tries at $0.03 = $0.09 (gen_5fe986d766134ae883f9 rejected: her hand behind the panel; gen_4aa2d3b3dccb4c1080e0 rejected: right shape, but the stand's feet were lost; gen_1135900587d44df4b5bb used as the base: hand in front, right stand, but board 0.87 wide to 1 tall). Board then widened by hand, free, with `tools/returns_widen_board.py`: now 1.19 to 1 on screen while turned, finger in front of the edge. Small leftover: a soft blurred patch on mom's jeans seen through the panel.
+Lesson: the model keeps the old camera and shrinks the board's width even when told not to. Measure the corners every time; fix the shape by hand instead of buying more tries.
+Total spent $6.65, balance about $9.11.
