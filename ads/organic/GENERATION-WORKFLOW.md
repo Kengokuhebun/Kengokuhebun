@@ -278,3 +278,8 @@ Estimate about $1.35 for 3; get a fresh quote first. Balance $0.04, top-up neede
 Lesson: the model will not turn a board it has already drawn. Place it by hand first, then ask only for clean-up.
 
 **Returns desk opening A made (2026-12-30), waiting for the owner's OK:** `clips/5/5-hookA-v1.mp4` (gen_5328366312834eecb923), 15 s, $0.75, took over 10 minutes. All 6 lines correct and in order (transcribed), board holds still and stays blank until she draws, only the bottom edge lights clearly. Notes: the bottom light is a little blue; she points loosely when she says "This one does nothing", not clearly at the board; 2.5 s without talking between "Nothing?" (8.3 s) and "Till you start it" (10.8 s) while she draws. For B and C: join at about 3.4 s, before "Not your fault, ma'am" (3.9 s); C needs its own reply line, so its join comes at about 5.4 s. Total spent $6.56, balance $9.20.
+
+**Returns desk opening A REJECTED by the owner (2026-12-30).** Not for posting. (1) She draws behind the board: the panel's edge shows over her hand. Cause: in the picture the girl sits further from the camera than the board, so she can only reach it from behind. (2) Board shape: on screen 155 wide by about 170 tall, but A4 on its side is wide. Also missed in review: a green dot glows before the marker touches, the side edges light up, the pointing is vague. The review passed it; new rules in REVIEW-CHECKLIST.md.
+
+**Cheaper way to make it:** same total seconds, but the hardest part first. Body with the drawing 10 s ($0.50), then three 5 s openings ($0.25 each). A fault in one part then costs only that part.
+Rechecked the 6 kept videos: hands are in front of the board in all Rainy Sunday shots, accents American in "Bad news, Daddy" A, B and C.

@@ -42,3 +42,4 @@
 - 2026-12-30: $10 top-up. Returns desk picture ready, $0.09, waiting for owner's OK.
 - 2026-12-30: Owner approved the returns desk picture. Opening A video started (gen_5328366312834eecb923, 15 s, $0.75).
 - 2026-12-30: Returns desk opening A made, $0.75, waiting for owner's OK on accents.
+- 2026-12-30: Owner rejected returns desk A (draws behind the board, board shape off). Review checklist written, listening tool added (kie.ai, about 1 cent a clip).
