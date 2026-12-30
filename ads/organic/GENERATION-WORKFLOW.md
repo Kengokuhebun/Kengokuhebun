@@ -258,3 +258,17 @@ Lesson: when someone must change sides of the table, say "MOVE her to the left s
 Final videos, 13.2 s each, **kept by the owner (2026-12-30)**: `clips/3/3-hookA-v2.mp4`, `3-hookB-v2.mp4`, `3-hookC-v2.mp4`. The v1 files (board too big) are not for posting. Cut with `tools/rainy_edit_a4.py`. The 2pm rain came out almost silent, so one steady rain track from the 4pm clip runs under the whole video. Use this for every video cut from several clips.
 
 Format 3 total $2.34 ($1.42 first version and size test, $0.92 A4 redo). Total spent $5.72, balance $0.04.
+
+## Format 5, returns desk: American script (draft 2026-12-30, waiting for the owner's OK)
+One locked shot, about 15 s, both faces in frame. US living room. A girl of 6 in an oversized blazer and glasses sits behind a kid-size desk with a pile of toys beside it. Mom stands at the desk like a customer. Board is A4, lying on the girl's side, front towards her, filmed from beside her. The girl stays unimpressed to the end.
+
+| Sec | Picture | Line |
+|---|---|---|
+| 0-3 | Mom at the desk | A: "Hi. I'd like to return eleven toys." B: "Hi. I'd like to return an iPad. It's too good." C: "Hi. Do you have one he'll pick up himself?" |
+| 3-5 | Girl looks over her glasses, stamps a form | A and B: "Not your fault, ma'am." C: "One moment, ma'am." |
+| 5-8 | Girl stands the blank board on the desk | "This one does nothing." |
+| 8-10 | Mom, puzzled | "Nothing?" |
+| 10-13 | Girl draws one line, it lights up | "Till you start it." |
+| 13-15 | Mom reaches for the marker, girl moves it away | "Take a number." |
+
+Estimate about $1.35 for 3; get a fresh quote first. Balance $0.04, top-up needed.
