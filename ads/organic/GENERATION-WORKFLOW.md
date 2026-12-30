@@ -272,3 +272,7 @@ One locked shot, about 15 s, both faces in frame. US living room. A girl of 6 in
 | 13-15 | Mom reaches for the marker, girl moves it away | "Take a number." |
 
 Estimate about $1.35 for 3; get a fresh quote first. Balance $0.04, top-up needed.
+
+**Returns desk picture (2026-12-30), waiting for the owner's OK:** `stills/5/start.jpg` (gen_a2935d7f20d349e1b466). 3 tries, $0.09: the first (gen_740bda35e7744dcf8ecd) showed the board from behind, an edit (gen_d09a71555c174a8cac58) did not turn it, then the right board was placed by hand (`tools/returns_place_board.py`) and the model cleaned it up. Total spent $5.81, balance $9.95 after a $10 top-up. Next: one 15 s clip $0.75 plus two 5 s openings $0.25 each = $1.25 (backup routes could cost more, so cap each at the quote).
+
+Lesson: the model will not turn a board it has already drawn. Place it by hand first, then ask only for clean-up.

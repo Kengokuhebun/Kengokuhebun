@@ -39,3 +39,4 @@
 - 2026-12-30: Rainy Sunday A4 version: 3 videos cut, waiting for owner's OK. $0.80 spent, balance $0.04.
 - 2026-12-30: Owner kept all 3 Rainy Sunday A4 videos. 6 of 24 done, nothing posted.
 - 2026-12-30: Owner approved the returns desk script. Waiting for a top-up.
+- 2026-12-30: $10 top-up. Returns desk picture ready, $0.09, waiting for owner's OK.
