@@ -257,4 +257,4 @@ Lesson: when someone must change sides of the table, say "MOVE her to the left s
 
 Final videos, 13.2 s each, waiting for the owner's OK: `clips/3/3-hookA-v2.mp4`, `3-hookB-v2.mp4`, `3-hookC-v2.mp4`. The v1 files (board too big) are not for posting. Cut with `tools/rainy_edit_a4.py`. The 2pm rain came out almost silent, so one steady rain track from the 4pm clip runs under the whole video. Use this for every video cut from several clips.
 
-Format 3 total $2.37 ($1.42 first version, $0.03 size test, $0.92 A4 redo). Total spent $5.72, balance $0.04.
+Format 3 total $2.34 ($1.42 first version and size test, $0.92 A4 redo). Total spent $5.72, balance $0.04.
