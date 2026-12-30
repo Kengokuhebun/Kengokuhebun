@@ -255,6 +255,6 @@ Lesson: when someone must change sides of the table, say "MOVE her to the left s
 
 **A4 clips made and cut (2026-12-30).** 2pm gen_1a5bec75ad5c486e92f0, 4pm gen_69993bb00e6041faabe5, 6pm gen_88c99605e4f64a739c37, 8pm gen_b931d645f7854d4eb4bd. 4 x $0.20 = $0.80, all kept on the first try. Checked at 2 frames a second and zoomed on the board: size, place and drawings hold still. No speech.
 
-Final videos, 13.2 s each, waiting for the owner's OK: `clips/3/3-hookA-v2.mp4`, `3-hookB-v2.mp4`, `3-hookC-v2.mp4`. The v1 files (board too big) are not for posting. Cut with `tools/rainy_edit_a4.py`. The 2pm rain came out almost silent, so one steady rain track from the 4pm clip runs under the whole video. Use this for every video cut from several clips.
+Final videos, 13.2 s each, **kept by the owner (2026-12-30)**: `clips/3/3-hookA-v2.mp4`, `3-hookB-v2.mp4`, `3-hookC-v2.mp4`. The v1 files (board too big) are not for posting. Cut with `tools/rainy_edit_a4.py`. The 2pm rain came out almost silent, so one steady rain track from the 4pm clip runs under the whole video. Use this for every video cut from several clips.
 
 Format 3 total $2.34 ($1.42 first version and size test, $0.92 A4 redo). Total spent $5.72, balance $0.04.
