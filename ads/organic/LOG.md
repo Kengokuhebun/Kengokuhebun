@@ -44,3 +44,4 @@
 - 2026-12-30: Returns desk opening A made, $0.75, waiting for owner's OK on accents.
 - 2026-12-30: Owner rejected returns desk A (draws behind the board, board shape off). Review checklist written, listening tool added (kie.ai, about 1 cent a clip).
 - 2026-12-30: Returns desk picture v2 made ($0.09), board widened by hand. Waiting for owner.
+- 2026-12-30: Returns desk drawing part started ($0.50).
