@@ -301,3 +301,14 @@ Total spent $6.65, balance about $9.11.
 **Returns desk A finished (2026-12-30), waiting for the owner:** `clips/5/5-hookA-v2.mp4`, 13.8 s. Took up to 39 minutes to make (B and C under 8). Cut at 4.6 s, because a pale smudge shows beside her finger from about 4.67 s. Passes the same checks as B and C; the stamp leaves no mark here either. Format 5 cost: v1 $0.75 and its pictures, then picture $0.09 + drawing part $0.50 + openings $0.75. Total spent $7.90, balance about $7.86.
 
 **Owner kept returns desk A (2026-12-31).** Format 5 complete. 9 of 24 videos kept.
+
+## Format 4, The wall: American script (draft 2026-12-31, waiting for the owner's yes)
+No talking, like Rainy Sunday. One body, three opening texts. About 13 s. Dim late afternoon light throughout, so no light has to be switched off.
+| Sec | Picture | Text |
+|---|---|---|
+| 0-4 | Boy of 5 on tiptoe finishes a huge green crayon dinosaur on the living room wall. A new easel with blank paper stands beside him, untouched. Mom stands in the doorway, holding a dish towel, frozen | A "I bought him an easel. He chose the wall." B "5:40. I'm cooking. He found a crayon." C "He just wanted somewhere to draw." |
+| 4-8 | Same dinosaur, now on the clear board on the coffee table: the last line glows green. His hand is in front of the panel | |
+| 8-13 | Mom, beside him, smiles at it, then looks back: dad is at the wall adding a party hat to the crayon dinosaur. Dad freezes | |
+Changed from 4A: no shot of mom putting the board together (hand-overs go wrong), lights stay the same.
+Board rules: drawer nearer the camera than the board, board turned 25 to 30 degrees, wider than tall, A4 size, bottom light only.
+Cost: 3 pictures at $0.03 (up to $0.18 with retries) + 13 s of clips at $0.05 = $0.65. About $0.75, up to $0.85 for all 3 videos.

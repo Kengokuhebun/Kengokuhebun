@@ -51,3 +51,4 @@
 - 2026-12-30: Owner KEPT returns desk B and C. 8 of 24 done.
 - 2026-12-30: Returns desk A finished and reviewed. Waiting for owner.
 - 2026-12-31: Owner KEPT returns desk A. Format 5 complete, 9 of 24 done.
+- 2026-12-31: Format 4 (The wall) American script drafted. Waiting for owner.
