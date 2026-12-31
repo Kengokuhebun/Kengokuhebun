@@ -28,3 +28,8 @@ Why: on 2026-12-30 the owner found two faults in the returns desk video that the
 
 ## 4. Report
 Say what failed first, then what passed, then what could not be checked.
+
+## 5. Zoom rule (added 2026-12-31 after the first check missed faults in 4 of 5 formats)
+- Crop to the board at full size, one picture a second, on every clip AND after every hand fix.
+- Look for: lines that grow with no marker, a drawing that slides, edges that light up later, smears from my own fixes.
+- A quiet line more than 10 dB under the others fails.

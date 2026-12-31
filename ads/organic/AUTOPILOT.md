@@ -49,3 +49,15 @@ Accents: every line in the 6 talking videos was heard as American by the listeni
 - Fix the board's height by squeezing empty rows; dim lit edges with `tools/dim_edges.py`.
 - A drawing on the panel must not move with the head behind it: cut before it does.
 - Look at the last join at full size: the 1.14 crop left a sliver of door frame on the right edge until it was moved.
+
+## Recheck (2026-12-31): the first check missed real faults
+Fixed by hand, no Revana credits. v2 files replace v1 (v1 is in git history). Fix code: `tools/recheck_fixes.py`.
+| Format | Missed the first time | Now |
+|---|---|---|
+| 4 Wall | Grass grew by itself under the dinosaur; board's top and right edges looked lit | v2: grass removed, edges dimmed |
+| 6 Too quiet | Smeared band across mom's hair; drawings slid with the dog and with mom; mom's shot too pink | v2: band softened, both shots cut before the slide, color closer. Still a soft patch in the hair under the hat and a small step in the board's top edge |
+| 7 Grandma | Board's left edge glowed pink; odd lettering behind the boy; Grandma about 15 dB too quiet | v2: edge cleaned, lettering blurred, Grandma and "Is that me?" raised |
+| 8 Write back | Child's hand flipped the marker in a fake way | v2: that part removed. Hands still trace finished letters |
+| 2 Rabbit | Nothing new | v1 stays |
+Kept 9: no change made. Flags: "Bad news, Daddy" has a rainbow stand block, all others white; Rainy Sunday's board is about as tall as wide; its opening C "Watch who's still drawing at 8pm" is close to a how-long-it-lasts claim.
+Accents: all 9 talking videos plus one rabbit opening heard again; every line American, about 70 of 100 sure (Returns desk B 60 to 65).

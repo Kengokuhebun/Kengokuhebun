@@ -54,3 +54,4 @@
 - 2026-12-31: Format 4 (The wall) American script drafted. Waiting for owner.
 - 2026-12-31: Owner away for the day, gave permission to finish all videos with the Revana credits. AUTOPILOT.md written, scripts for 4, 7, 2, 6, 8 set.
 - 2026-12-31: All 15 remaining videos made (formats 4, 7, 2, 6, 8) for $4.88, balance $3.98. Reviewed, waiting for the owner to pick. Table and faults in AUTOPILOT.md. Nothing posted.
+- 2026-12-31: Owner asked for a full recheck of all 24. Formats 4, 6, 7, 8 had faults the first check missed; fixed by hand as v2, no credits spent. Details in AUTOPILOT.md. Waiting for the owner to pick.
