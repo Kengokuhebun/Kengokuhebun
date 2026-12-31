@@ -52,3 +52,4 @@
 - 2026-12-30: Returns desk A finished and reviewed. Waiting for owner.
 - 2026-12-31: Owner KEPT returns desk A. Format 5 complete, 9 of 24 done.
 - 2026-12-31: Format 4 (The wall) American script drafted. Waiting for owner.
+- 2026-12-31: Owner away for the day, gave permission to finish all videos with the Revana credits. AUTOPILOT.md written, scripts for 4, 7, 2, 6, 8 set.
