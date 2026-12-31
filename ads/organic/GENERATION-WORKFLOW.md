@@ -299,3 +299,5 @@ Total spent $6.65, balance about $9.11.
 **Owner kept returns desk B and C (2026-12-30).** 8 of 24 videos kept.
 
 **Returns desk A finished (2026-12-30), waiting for the owner:** `clips/5/5-hookA-v2.mp4`, 13.8 s. Took up to 39 minutes to make (B and C under 8). Cut at 4.6 s, because a pale smudge shows beside her finger from about 4.67 s. Passes the same checks as B and C; the stamp leaves no mark here either. Format 5 cost: v1 $0.75 and its pictures, then picture $0.09 + drawing part $0.50 + openings $0.75. Total spent $7.90, balance about $7.86.
+
+**Owner kept returns desk A (2026-12-31).** Format 5 complete. 9 of 24 videos kept.
