@@ -26,7 +26,7 @@ The times are what we match against the retention graph (TEST-PROTOCOL.md sectio
 ## 3C. Rainy Sunday (12s, no talking, camera never moves)
 | Sec | Picture | Text |
 |---|---|---|
-| 0-3 | Rain on a big window, girl upside down on the sofa, mum beside her | "Watch who's still drawing at 8pm." |
+| 0-3 | Rain on a big window, girl upside down on the sofa, mum beside her | "Watch who takes over." |
 | 3-5 | Girl at the low table, one small shape glowing | 2pm |
 | 5-7 | Greyer outside, three shapes, mum leans in | 4pm |
 | 7-9 | Dusk, the board lights the room | 6pm |

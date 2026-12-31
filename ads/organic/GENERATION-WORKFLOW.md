@@ -217,7 +217,7 @@ Only the first 4 to 5 seconds change. Both must end on dad asking what's wrong, 
 |---|---|
 | A | Rainy Sunday. Every toy is already on the floor. |
 | B | Rainy Sunday. The iPad's dead. |
-| C | Watch who's still drawing at 8pm. |
+| C | Watch who takes over. |
 
 **Order:** one base picture, owner's OK, then the other times made from it so the room stays the same, then 5 clips of 4 s cut down, text added in editing.
 **Price (quoted):** 6 pictures $0.18, up to $0.42. 5 clips $1.00. Total about $1.18, up to $1.42, for 3 videos.

@@ -8,7 +8,8 @@ FONT=os.environ.get('FONT')
 # clip, start in clip, length on screen
 CUTS=[('start',0.0,3.0),('2pm',1.3,2.1),('4pm',1.3,2.3),('6pm',0.9,2.4),('8pm',0.6,3.4)]
 GAIN={'start':-4,'2pm':6,'4pm':-4,'6pm':-1,'8pm':-4}  # dB; one steady rain bed (from the 4pm clip) runs under everything
-HOOKS={'A':['Rainy Sunday.','Every toy is already','on the floor.'],'B':['Rainy Sunday.',"The iPad's dead."],'C':["Watch who's still",'drawing at 8pm.']}
+HOOKS={'A':['Rainy Sunday.','Every toy is already','on the floor.'],'B':['Rainy Sunday.',"The iPad's dead."],'C':["Watch who",'takes over.']}
+HOOKS={k:v for k,v in HOOKS.items() if k in os.environ.get('ONLY','ABC')};VER=os.environ.get('VER','v2')
 def png(lines,size,y,path):
     im=Image.new('RGBA',(W,H));d=ImageDraw.Draw(im);f=ImageFont.truetype(FONT,size)
     for i,l in enumerate(lines):
@@ -26,7 +27,7 @@ for k,lines in HOOKS.items():
         fc.append(f'[{i}:a]aresample=48000,volume={GAIN.get(n,0)}dB,afade=t=in:d=0.04,afade=t=out:st={t-.04:.2f}:d=0.04[a{i}]')
     ins+=['-i',f'{out}/_bed.wav']
     fc.append(''.join(f'[o{i}][a{i}]' for i in range(5))+'concat=n=5:v=1:a=1[v][a0];[10:a]atrim=0:13.2,volume=-1dB,aresample=48000[bed];[a0][bed]amix=inputs=2:normalize=0[a];[a]loudnorm=I=-18:TP=-2,aresample=48000[ao]')
-    subprocess.run(['ffmpeg','-v','error','-y',*ins,'-filter_complex',';'.join(fc),'-map','[v]','-map','[ao]','-c:v','libx264','-crf','18','-preset','medium','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-movflags','+faststart',f'{out}/3-hook{k}-v2.mp4'],check=True)
+    subprocess.run(['ffmpeg','-v','error','-y',*ins,'-filter_complex',';'.join(fc),'-map','[v]','-map','[ao]','-c:v','libx264','-crf','18','-preset','medium','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-movflags','+faststart',f'{out}/3-hook{k}-{VER}.mp4'],check=True)
     for i in range(5): os.remove(f'{out}/_{k}{i}.png')
 
 os.remove(f'{out}/_bed.wav')

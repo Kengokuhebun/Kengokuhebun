@@ -29,7 +29,7 @@ Hook types come from the ad: **A failed toys, B 5:40 pm, C the desire.** Only th
 |---|---|---|---|---|---|
 | 1 | Bad news, Daddy (6 Reels, middle 905K likes, Muse) | Desire. Boy charges dad £5 for mum's secret. Glow under the door: "She won't give it back." | "Daddy, bad news. Mummy bought another toy." | "Daddy, bad news. It's 5:40 and nobody's cooking." | "Daddy, bad news. Mummy won't share my toy." |
 | 2 | Object confesses (24 videos, middle 524K) | Failed toys, told by the old rabbit (script S1) | "Most of us lasted one morning." | "Every night at 5:40, we hear her sigh." | "Today he picked a toy. It wasn't us." |
-| 3 | Hours pass (321M, 25M) | Small moment. Rainy Sunday, 2pm to 8pm; mum ends up drawing (S7) | "Rainy Sunday. Every toy is already on the floor." | "Rainy Sunday. The iPad's flat." | "Watch who's still drawing at 8pm." |
+| 3 | Hours pass (321M, 25M) | Small moment. Rainy Sunday, 2pm to 8pm; mum ends up drawing (S7) | "Rainy Sunday. Every toy is already on the floor." | "Rainy Sunday. The iPad's flat." | "Watch who takes over." |
 | 4 | Problem, then answer (24M, 15M) | Why it's different. He draws on the wall; now he has a board (S6) | "I bought him an easel. He chose the wall." | "5:40. I'm cooking. He's found a pen." | "He just wanted somewhere to draw." |
 | 5 | Child acts like an adult (9+ over 1M) | Failed toys. Tiny returns desk: "Not your fault, madam." | "I'd like to return eleven toys." | "I'd like to return an iPad. It's too good." | "Do you have one he'll pick himself?" |
 | 6 | Too quiet (4 over 1M) | 5:40 pm. Mum expects disaster, finds a glow (S4) | "Eleven toys on the floor. No child." | "5:40. Dinner's on. It's gone quiet." | "He went and got it himself." |

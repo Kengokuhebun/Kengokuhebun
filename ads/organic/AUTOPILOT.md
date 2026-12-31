@@ -61,3 +61,5 @@ Fixed by hand, no Revana credits. v2 files replace v1 (v1 is in git history). Fi
 | 2 Rabbit | Nothing new | v1 stays |
 Kept 9: no change made. Flags: "Bad news, Daddy" has a rainbow stand block, all others white; Rainy Sunday's board is about as tall as wide; its opening C "Watch who's still drawing at 8pm" is close to a how-long-it-lasts claim.
 Accents: all 9 talking videos plus one rabbit opening heard again; every line American, about 70 of 100 sure (Returns desk B 60 to 65).
+
+**Line-up (owner, 2026-12-31): keep Wall, Grandma, Rabbit; hold Too quiet and Write back. Rainy Sunday C now says "Watch who takes over." (`clips/3/3-hookC-v3.mp4`). See POSTING-PLAN.md.**
