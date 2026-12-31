@@ -312,3 +312,5 @@ No talking, like Rainy Sunday. One body, three opening texts. About 13 s. Dim la
 Changed from 4A: no shot of mom putting the board together (hand-overs go wrong), lights stay the same.
 Board rules: drawer nearer the camera than the board, board turned 25 to 30 degrees, wider than tall, A4 size, bottom light only.
 Cost: 3 pictures at $0.03 (up to $0.18 with retries) + 13 s of clips at $0.05 = $0.65. About $0.75, up to $0.85 for all 3 videos.
+
+**Formats 4, 7, 2, 6, 8 (2026-12-31):** made while the owner was away. Scripts, costs, faults and lessons are in AUTOPILOT.md. Joined with `tools/join_clips.py`.

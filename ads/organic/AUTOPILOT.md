@@ -19,12 +19,12 @@ Owner: "complete all the videos ... i give u permission to generate using the re
 **4 The wall** (no talking, about 13 s): boy finishes a crayon dinosaur on the wall, untouched easel beside him, mom frozen (4 s). Then the same dinosaur on the board: he draws the last line, mom smiles; behind them dad is adding a party hat to the one on the wall (9 s). Texts: A "I bought him an easel. He chose the wall." B "5:40. I'm cooking. He found a crayon." C "He just wanted somewhere to draw."
 
 **7 Grandma** (about 15 s): we are Grandma's phone; she is only a voice. The board shows an angry glowing portrait of mom from the start.
-Openings: A Boy "Grandma, Mommy bought another toy." Mom "I always pick the wrong ones." B Boy "Grandma, I asked for the iPad, and now Mommy's sad." Mom "I'm just trying to cook dinner." C Boy "Grandma, tell Mommy it's my turn." Mom "I'm almost done."
+Openings: A Boy "Grandma, Mommy bought another toy." Mom "I always pick the wrong ones." B Boy "Grandma, I asked for the iPad, and now Mommy's sad." Mom "I'm just trying to cook dinner." C Boy "Grandma, I'm working right now." Mom "He got it out himself." (changed: the first idea made mom the one drawing)
 Body: Grandma "What does this one do?" Boy "Nothing. I drew Mommy." Mom "Is that me?" Grandma "That's a good one."
 
 **2 Forgotten toys** (about 18 s): an old knitted rabbit with one ear, in the closet, talks to us.
 Openings: A "Most of us lasted one morning." B "Every night at 5:40, we hear her sigh." C "Today he picked a toy. It wasn't us."
-Body: "The blocks got a weekend. I made it to lunch. We all came finished. The new one came empty." Then the table: the boy has drawn the rabbit with both ears. "And he gave me my ear back."
+Body: "The blocks got a weekend. I made it to lunch. We all came finished. The new one came empty." Then the real rabbit sits behind the board and the boy draws its missing ear on the panel. "And he gave me my ear back."
 
 **6 Too quiet** (no talking, about 13 s): mom freezes at the stove. Cut: the dog sits behind the clear board wearing a glowing mustache and top hat, the boy adds a monocle. Cut: mom sits behind the board wearing them, the dog watches. Texts: A "Eleven toys on the floor. No child." B "5:40. Dinner's on. It's too quiet." C "He went and got it himself."
 
@@ -32,3 +32,20 @@ Body: "The blocks got a weekend. I made it to lunch. We all came finished. The n
 
 ## Expected cost
 4: $0.74. 7: $1.31. 2: $1.42. 6: $0.77. 8: $0.72. Together about $4.96, which leaves about $3.90 for second tries.
+
+## Result (2026-12-31): all 15 made, none seen by the owner yet
+| Format | Files | Length | Cost | Pictures, clips | My view | Known faults |
+|---|---|---|---|---|---|---|
+| 4 Wall | clips/4 | 13.0 s | $0.71 | 2, 2 | Trust | Small extra squiggle under the drawn dinosaur; the table is light in shot 1 and dark in shot 2; mom ends stern, not smiling |
+| 7 Grandma | clips/7 | 13.5 s | $1.29 | 3, 4 | Trust | Book covers behind are blurred on purpose; Grandma sounds like a phone speaker |
+| 2 Rabbit | clips/2 | 16.7 to 17.5 s | $1.39 | 3, 5 | Trust | Rabbit's mouth barely moves on the last line; a thin dark mark under the board for about 1.5 s |
+| 6 Too quiet | clips/6 | 11.5 s | $0.80 | 5, 3 | Less sure | A wrong white foot was removed by hand; faint specks at the sleeve edge; no full example of this format in the research |
+| 8 Write back | clips/8 | 11.0 s | $0.69 | 3, 3 | Less sure | The hands trace finished letters instead of writing them; marker flips in the child's hand |
+Total $4.88. Balance $3.98 (checked with Revana). Grandma took 3 pictures, one over the limit: tries 1 and 2 had the board back to front, so the shot was changed.
+Accents: every line in the 6 talking videos was heard as American by the listening model, 50 to 75 out of 100 sure. Least sure: Grandma's "What does this one do?" (50 to 60).
+
+## Lessons
+- Never give the picture model a failed picture as reference; build on a picture whose board is already right.
+- Fix the board's height by squeezing empty rows; dim lit edges with `tools/dim_edges.py`.
+- A drawing on the panel must not move with the head behind it: cut before it does.
+- Look at the last join at full size: the 1.14 crop left a sliver of door frame on the right edge until it was moved.
